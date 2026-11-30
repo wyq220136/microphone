@@ -4,22 +4,66 @@
 `ESP32S3-ICS` 仅用于兼容既有电脑端配置，不代表目标芯片型号。
 
 固件从 ICS-43434 以 16 kHz、32 位 I2S 槽采集。当前`DECIMATION_FACTOR=1`，
-逐点转换、去直流并进行腔体 EQ，输出 16 kHz、单声道、PCM24，不经过降采样FIR。
+逐点转换、去直流、可选瞬态抑制、预衰减、腔体 EQ 和因果均衡后输出
+16 kHz、单声道、PCM24，再打包发送；默认不经过滑动平均或降采样 FIR。
 倍率改回`2`时保留原五抽头低通和2:1降采样路径，输出采样率为I2S采样率的一半。
 
 腔体 EQ 默认启用，对应 `strong_both` 试听方案：70 Hz 二阶 Butterworth 高通、
 50 Hz 四阶 Butterworth 高通，以及 1.5 kHz +3 dB / 3 kHz +6 dB 两级高架（S=1）。
-高架之后增加 350 Hz PEQ，带宽 300 Hz、中心削减 -6 dB，与离线 350 Hz 试听版一致。
-带宽指半增益（-3 dB）两频点间距，当前约 230.6–530.6 Hz，Q 约 1.162。
+高架之后增加 350 Hz PEQ，当前带宽 200 Hz、中心削减 -6 dB。
+带宽指半增益（-3 dB）两频点间距。
 共六个二阶节逐点运行，状态跨数据包保留，仅在新录音开始时重置，不需要整段缓存。
 PEQ 系数仅在启动时计算一次，额外状态占 8 字节；逐采样路径无动态内存分配。
-`cfg.h` 中 `AudioConfig::ENABLE_CAVITY_EQ=false` 可恢复原 DSP；
+`cfg.h` 中 `AudioConfig::ENABLE_CAVITY_EQ=false` 关闭腔体 EQ；
 `ENABLE_CAVITY_PEQ=false` 仅关闭新增 PEQ、保留现有高通和高架。
 `CAVITY_PEQ_CENTER_HZ`、`CAVITY_PEQ_BANDWIDTH_HZ`、`CAVITY_PEQ_GAIN_DB`
 分别调整中心频率、带宽和增益，修改后重新编译；增益范围为 -24 至 0 dB。
 `CAVITY_EQ_PRE_GAIN=0.2511886432f` 为固定 -12 dB 预衰减，给最高 +9 dB 提升留出余量，
-因此整体音量会降低。仅在最后转换到 PCM24 时限幅，不做整段 LUFS 匹配或动态增益。
+新增因果均衡启用时还会提前施加 -9 dB 预衰减，两者合计 -21 dB。
+仅在全部均衡完成后转换到 PCM24 时限幅，不做整段 LUFS 匹配。
 系数针对 16 kHz I2S 采集，EQ 位于可选降采样之前；改变采集率须重新设计系数或关闭 EQ。
+
+新增发送前均衡默认 `SINGLEMIC_CAUSAL_EQ_MODE=1`，采用五个实时双二阶 IIR：
+100 Hz 二阶高通、180 Hz/Q2/-6 dB PEQ、2 kHz/Q1/+6 dB 峰值增强、
+4.5 kHz/+9 dB 高频搁架、6 kHz 二阶低通。原有腔体 EQ/350 Hz PEQ 保留。
+在 `cfg.h` 的中文参数区调整频点、Q、增益和预衰减；IIR 系数仅启动时计算。
+
+`SINGLEMIC_CAUSAL_EQ_MODE` 的可选值：
+
+| 值 | 实现 |
+| --- | --- |
+| 0 | 旁路新增均衡及其额外预衰减；原腔体 EQ 独立保留 |
+| 1 | 默认五个双二阶 IIR，无需前视，群延迟随频率变化 |
+| 2 | 257 点最小相位设计 FIR |
+| 3 | 513 点最小相位设计 FIR |
+| 4 | 513 点线性相位 FIR，16 kHz 下固定群延迟 16 ms |
+
+这些模式是替代选择，不会同时叠加 IIR 和 FIR。FIR 系数与 IIR 对应同一幅频目标。
+修改频点/Q/增益后，FIR 模式必须运行 `python tools/generate_causal_fir.py`
+重新生成 `causal_fir_coefficients.h`（需要 NumPy/SciPy），否则编译检查会拒绝陈旧系数。
+IIR 模式只需修改配置并重新编译，不需要运行生成器。
+
+本次直接处理新采集信号，关闭旧滑均，因此不加入离线分析中用于已录音频的 MA3
+逆补偿；不能把针对已录音频的八节附加补偿直接照搬到无滑均的新采集链。
+所有处理逐点进行，固定内存、跨数据包保留状态，只有新录音开始时清零。
+输入/输出采样数、包长、序号、CRC、压缩选择和蓝牙队列流程均保持原有约定。
+
+`ENABLE_TRANSIENT_SUPPRESSION` 提供独立的选择性高频瞬态抑制，默认关闭。
+它位于 DC 之后、全部 EQ/预衰减之前，阈值对应归一化 PCM 满幅；未触发时原样通过。
+`TRANSIENT_*` 参数控制分支频率、突发阈值、最低触发幅度、背景跟踪、建立/恢复时间、
+最长连续事件及最大削减量，均有中文单位说明。固件在幅度域平滑增益，
+避免逐采样计算 log/pow；这与离线 dB 域平滑版本不保证逐样本完全相同。
+它不能恢复丢失语音，也不能保证不误伤合法辅音，需开启后用新录音比较。
+
+旧滑动平均默认关闭；兼容实现保留，窗口参数当前为 3 点。
+如需恢复旧行为，先将新增均衡模式设为 0，再启用 `ENABLE_MOVING_AVERAGE`。
+它使用固定环形缓存和 64 位滚动和，不改变输出点数或传输格式。状态跨数据包保留，
+新录音开始时补零重置，开头不足一个窗口时仍除以完整窗口长度。
+在 `cfg.h` 的中文参数区修改 `ENABLE_MOVING_AVERAGE` 开关和
+`MOVING_AVERAGE_WINDOW_SAMPLES` 窗口长度（1–64 点，1 点等同旁路），修改后重新编译。
+同时关闭新增均衡、瞬态抑制、腔体 EQ 和滑动平均可恢复原 DC 转换路径。
+16 kHz 下，4/5 点窗口的群延迟约为 0.094/0.125 ms，首个频谱零点分别为 4/3.2 kHz；
+它会削弱高频瞬态，也会削弱语音高频细节，与高架增强的叠加效果需通过录音比较。
 
 传输层可在编译时选择：
 
@@ -34,8 +78,12 @@ PEQ 系数仅在启动时计算一次，额外状态占 8 字节；逐采样路�
 singlemic/
 ├── singlemic.ino                 Arduino入口
 ├── cfg.h                         引脚、音频、协议和传输配置
+├── build_opt.h                   固定使用 -Os 发布优化（编译参数文件）
 ├── app_controller.h/.cpp         录音工作流协调
 ├── I2SSampler.h/.cpp             I2S采集
+├── causal_audio_filter.h/.cpp    发送前因果 IIR/FIR、可选高频瞬态抑制
+├── causal_fir_coefficients.h     FIR 系数及配置一致性检查
+├── tools/                       FIR 系数生成器及主机 DSP 验证
 ├── audio_processor.h/.cpp        PCM24 DSP与降采样
 ├── packet_protocol.h/.cpp        公共包头、CRC与无损压缩
 ├── active_transport.h            编译时传输选择
@@ -72,8 +120,11 @@ ESP32-S3目标，因为ESP32-S3没有本方案所需的经典蓝牙SPP控制器�
 
 ## Arduino-ESP32 3.3.12 构建与丢包验证
 
-当前按 3.3.12 构建验证。Arduino IDE 中关闭 Sketch/项目菜单的
-`Optimize for Debugging`（为调试优化），使用发布优化 `-Os`，CPU 240 MHz，
+当前按 3.3.12 构建验证。项目通过 `build_opt.h` 固定使用发布优化 `-Os`，
+该文件是 ESP32 构建系统读取的编译参数文件，不是 C++ 头文件，不要在源码中 include。
+其参数在 IDE 的优化参数之后传入，因此覆盖 `Optimize for Debugging` 带来的 `-Og`。
+Arduino IDE 中也建议关闭 Sketch/项目菜单的 `Optimize for Debugging`（为调试优化），
+避免菜单状态与实际使用的发布优化不同。CPU 240 MHz，
 Core Debug Level=None。不要把 IDE 版本与 Boards Manager 中的 ESP32 核心版本混淆。
 当前工程使用 `ESP32-WROOM-DA Module`（`esp32da`）构建；板型应与实际模块匹配。
 
@@ -124,7 +175,11 @@ SPP TX: batch_max_packets=4 batch_max_bytes=976 retry_ms=5
 ICS-43434
   -> I2S 16 kHz / 32-bit slot
   -> DC blocker
+  -> optional selective HF transient suppression (default: off)
+  -> causal EQ pre-gain (-9 dB, when enabled)
   -> optional cavity EQ (-12 dB pre-gain + HP + high shelves + PEQ)
+  -> causal EQ: 5 SOS IIR (default), or minimum/linear-phase FIR
+  -> PCM24 clipping (legacy moving average: default off)
   -> factor=1: one-to-one; factor=2: anti-alias FIR + 2:1 decimation
   -> 16 kHz / mono / PCM24
   -> START + DATA... + END packet FIFO
@@ -212,9 +267,9 @@ PCM24逐样本无损保留；静态码表不保证对所有声音都能压缩，
 ## 临时固定PCM24隔离测试
 
 当前`cfg.h`默认使用`SINGLEMIC_FIXED_PCM_TEST=0`，启用真实I2S采样和麦克风DSP。
-使用板载另一组麦克风：SCK/BCLK=GPIO5、WS=GPIO18、DATA=GPIO19，选择右声道，
+使用板载另一组麦克风：SCK/BCLK=GPIO5、WS=GPIO18、DATA=GPIO19，选择左声道，
 显式禁用未使用的MCLK输出。当前16kHz采集，倍率1逐点处理，输出16kHz单声道PCM24。
-启动日志应包含`BCLK=5 WS=18 SD=19, channel=RIGHT MCLK=disabled`。
+启动日志应包含`BCLK=5 WS=18 SD=19, channel=LEFT MCLK=disabled`。
 
 需要隔离测试时，将宏改为`1`重新编译：不初始化或读取I2S，不启动I2S DMA/中断/时钟，
 也不执行麦克风DSP。仅该测试模式会打印
@@ -273,7 +328,7 @@ raw PCM24和各兼容压缩格式在解码后共用此转换；蓝牙包和固�
 
 ### 本轮软件边界保护与定位
 
-- 当前麦克风引脚：BCLK=GPIO5、WS=GPIO18、SD=GPIO19，接收右声道，禁用MCLK输出；
+- 当前麦克风引脚：BCLK=GPIO5、WS=GPIO18、SD=GPIO19，接收左声道，禁用MCLK输出；
   Key1=GPIO12、Key2=GPIO13。代码调整仅在 `singlemic` 内。
 - I2S 读取接口从数组推导真实容量，驱动调用前拒绝超容量请求及字节数乘法溢出；
   应用层先校验传输帧数不超过 76，再计算输入采样数。原有返回 chunk 长度检查仍保留，

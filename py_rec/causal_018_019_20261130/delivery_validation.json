@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "evaluated_recording_method_pairs": 20,
+  "delivery_main_wavs": 40,
+  "audio_sha256_verified": true,
+  "source_and_firmware_unchanged": true,
+  "catalogue_local_links": 66,
+  "all_links_exist": true,
+  "cpp_compiled_on_host": true,
+  "cli_vs_batch_sha256_equal": true,
+  "pdf_glyph_floor_pass": true
+}

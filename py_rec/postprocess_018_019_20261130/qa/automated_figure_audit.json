@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "candidate_panels": 286,
+  "pdfs": 6,
+  "minimum_pdf_font_pt": 5.6,
+  "curve_contact_pages": 6,
+  "warnings_reviewed": {
+    "no_tiff": "This is an audio diagnostic delivery, PNG300 and editable vector summaries are intentional.",
+    "raster_dpi": "300 dpi is sufficient for the requested diagnostic PNGs; summary PDF/SVG remain vector.",
+    "width_detection": "Main figures explicitly use WIDTH=183/25.4 inches; validator does not resolve the variable.",
+    "log_guard": "PSD db() clamps to 1e-30 and response log clamps to 1e-15; helpers imported from audio_core.",
+    "display_limits": "Shape figures show -70 to +55 dB; whole-file PSD shows -140 to -25 dBFS/Hz. Values outside display remain in complete spectral CSVs.",
+    "no_ci": "One observation per utterance/candidate; no independent held-out samples or fabricated uncertainty."
+  }
+}

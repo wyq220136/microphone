@@ -24,9 +24,20 @@
 #error "SINGLEMIC_ENABLE_HUFFMAN must be 0 or 1"
 #endif
 
+// 发送前因果均衡器：0=旁路；1=双二阶 IIR（默认，计算量小）；
+// 2=257 点最小相位 FIR；3=513 点最小相位 FIR；4=513 点线性相位 FIR。
+// IIR/FIR 是同一目标频响的替代实现，只选择一种，不串联重复增强。
+// 可直接改此值，或用编译参数 -DSINGLEMIC_CAUSAL_EQ_MODE=2 覆盖。
+#ifndef SINGLEMIC_CAUSAL_EQ_MODE
+#define SINGLEMIC_CAUSAL_EQ_MODE 1
+#endif
+#if SINGLEMIC_CAUSAL_EQ_MODE < 0 || SINGLEMIC_CAUSAL_EQ_MODE > 4
+#error "SINGLEMIC_CAUSAL_EQ_MODE must be 0..4"
+#endif
+
 namespace I2SConfig {
 // 板载另一组麦克风：SCK/BCLK=GPIO5，WS=GPIO18，DATA=GPIO19。
-constexpr int BCLK_PIN = 17;
+constexpr int BCLK_PIN = 5;
 constexpr int WS_PIN = 18;
 constexpr int DATA_PIN = 19;
 constexpr i2s_port_t PORT = I2S_NUM_1;
@@ -38,7 +49,7 @@ constexpr uint32_t READ_TIMEOUT_MS = 25;
 }
 
 namespace IOConfig {
-constexpr int USER_KEY_1 = 14;
+constexpr int USER_KEY_1 = 12;
 constexpr int USER_KEY_2 = 13;
 constexpr uint32_t KEY_DEBOUNCE_MS = 35;
 // Key1: hold once for 3 seconds to open a 2-minute discovery window.
@@ -59,7 +70,8 @@ constexpr uint8_t BYTES_PER_SAMPLE = 3;
 constexpr int RAW_SHIFT = 8;
 constexpr int DC_BLOCK_SHIFT = 8;
 // 腔体录音补偿：70 Hz 二阶 + 50 Hz 四阶高通，两级高频高架及可选 PEQ。
-// 关闭后恢复原 DSP；预衰减 -12 dB，为最高 +9 dB 的高频提升预留余量。
+// 此开关只控制原腔体 EQ；新增因果均衡和瞬态处理各有独立开关。
+// 预衰减 -12 dB，为最高 +9 dB 的高频提升预留余量。
 constexpr bool ENABLE_CAVITY_EQ = true;
 constexpr float CAVITY_EQ_PRE_GAIN = 0.2511886432f;
 // PEQ 接在高架之后；参数与离线 350 Hz 试听版一致，修改后重新编译。
@@ -67,7 +79,7 @@ constexpr float CAVITY_EQ_PRE_GAIN = 0.2511886432f;
 // ENABLE_CAVITY_PEQ=false 仅旁路 PEQ；总开关关闭时也会旁路 PEQ。
 constexpr bool ENABLE_CAVITY_PEQ = true;
 constexpr float CAVITY_PEQ_CENTER_HZ = 350.0f;
-constexpr float CAVITY_PEQ_BANDWIDTH_HZ = 300.0f;
+constexpr float CAVITY_PEQ_BANDWIDTH_HZ = 200.0f;
 constexpr float CAVITY_PEQ_GAIN_DB = -6.0f;
 static_assert(CAVITY_PEQ_CENTER_HZ > 0.0f &&
                   CAVITY_PEQ_CENTER_HZ < I2SConfig::CAPTURE_SAMPLE_RATE / 2.0f,
@@ -82,6 +94,91 @@ static_assert(!ENABLE_CAVITY_EQ ||
               "Cavity EQ coefficients require 16 kHz capture and PCM24 input");
 static_assert(CAVITY_EQ_PRE_GAIN > 0.0f && CAVITY_EQ_PRE_GAIN <= 1.0f,
               "Cavity EQ pre-gain must be in (0, 1]");
+
+// ==================== 滑动窗口平均滤波（修改后重新编译） ====================
+// 位置：去直流、腔体 EQ/PEQ 之后，可选降采样 FIR 之前。
+// 算法：当前点与前 N-1 点等权平均，逐点输出，不改变采样率或数据包长度。
+// 开关：true=启用；false=完全旁路，保持加入本滤波器之前的输出。
+// 与 ENABLE_CAVITY_EQ 相互独立，关闭腔体 EQ 后仍可单独使用滑动平均。
+// 新方案默认关闭滑均，避免在语音高频内引入梳状零点。
+// 如需恢复旧滑均，须先将 SINGLEMIC_CAUSAL_EQ_MODE 设为 0。
+constexpr bool ENABLE_MOVING_AVERAGE = false;
+// 窗口长度 N，单位为采集采样点（不是毫秒或数据包），允许 1~64，建议先比较 4/5。
+// N=1 等同旁路；兼容窗口为 N=3，默认旁路。N=4/5 的群延迟约为 0.094/0.125 ms。
+// 窗口越长通常平滑越强，也越容易削弱辅音和高频细节；它不能只针对爆点。
+// 等权平均具有频谱零点：16 kHz 下 N=4 首个零点为 4 kHz，N=5 为 3.2 kHz。
+// 历史跨数据包保留；新录音时清零补齐历史，开头 N-1 点按完整窗口平均。
+constexpr size_t MOVING_AVERAGE_WINDOW_SAMPLES = 3;
+static_assert(MOVING_AVERAGE_WINDOW_SAMPLES >= 1 &&
+                  MOVING_AVERAGE_WINDOW_SAMPLES <= 64,
+              "Moving average window must contain 1 to 64 capture samples");
+
+// ==================== 采集后、发送前的因果补偿 ====================
+// 实际顺序：去直流 -> 可选瞬态抑制 -> 固定预衰减 -> 原腔体 EQ/350 Hz PEQ
+// -> 新增因果 IIR/FIR -> PCM24 限幅 -> 可选降采样 -> 打包发送。
+// 所有状态跨包保留，仅新录音时重置；无需完整录音或未来数据。
+constexpr int CAUSAL_EQ_MODE = SINGLEMIC_CAUSAL_EQ_MODE;
+// 额外预衰减 -9 dB，与原腔体 EQ 的 -12 dB 合计 -21 dB，给新增增强留余量。
+// 此增益在滤波之前施加；MODE=0 时不施加。增大可提高音量，也增加削波风险。
+constexpr float CAUSAL_EQ_PRE_GAIN = 0.3548133892f;
+// 以下参数针对 16 kHz 采集率，均追加在原腔体 EQ 之后。
+// 高通/低通均为二阶 Butterworth；单位 Hz。
+constexpr float CAUSAL_HIGHPASS_HZ = 100.0f;
+constexpr float CAUSAL_LOWPASS_HZ = 6000.0f;
+// 低频隆起削减：中心频率 Hz、Q（越大覆盖越窄）、中心增益 dB。
+constexpr float CAUSAL_PEQ_CENTER_HZ = 180.0f;
+constexpr float CAUSAL_PEQ_Q = 2.0f;
+constexpr float CAUSAL_PEQ_GAIN_DB = -6.0f;
+// 清晰度频段峰值增强：中心频率 Hz、Q、中心增益 dB。
+constexpr float CAUSAL_PRESENCE_HZ = 2000.0f;
+constexpr float CAUSAL_PRESENCE_Q = 1.0f;
+constexpr float CAUSAL_PRESENCE_GAIN_DB = 6.0f;
+// 高频搁架：转折频率 Hz、最终高频增益 dB；搁架斜率固定 S=1。
+constexpr float CAUSAL_SHELF_HZ = 4500.0f;
+constexpr float CAUSAL_SHELF_GAIN_DB = 9.0f;
+// 已关闭滑均，因此本链不再加入 MA3 逆补偿。直接采集输入不需要补偿不存在的滑均。
+// IIR 参数仅在启动时换算系数；采样循环不计算 sin/cos/pow，也不动态分配内存。
+// FIR 使用预生成系数：修改上面频点/Q/增益后，须运行 tools/generate_causal_fir.py。
+static_assert(CAUSAL_EQ_MODE == 0 || !ENABLE_MOVING_AVERAGE ||
+                  MOVING_AVERAGE_WINDOW_SAMPLES == 1,
+              "Causal EQ targets no moving average: disable it or select MODE=0");
+static_assert(CAUSAL_EQ_PRE_GAIN > 0.0f && CAUSAL_EQ_PRE_GAIN <= 1.0f,
+              "Causal EQ pre-gain must be in (0, 1]");
+static_assert(CAUSAL_PEQ_GAIN_DB >= -24 && CAUSAL_PEQ_GAIN_DB <= 24 &&
+                  CAUSAL_PRESENCE_GAIN_DB >= -24 && CAUSAL_PRESENCE_GAIN_DB <= 24 &&
+                  CAUSAL_SHELF_GAIN_DB >= -24 && CAUSAL_SHELF_GAIN_DB <= 24,
+              "Causal EQ gains must be within -24..24 dB");
+static_assert(CAUSAL_HIGHPASS_HZ > 0 && CAUSAL_HIGHPASS_HZ < CAUSAL_LOWPASS_HZ &&
+                  CAUSAL_LOWPASS_HZ < 8000 && CAUSAL_PEQ_CENTER_HZ > 0 &&
+                  CAUSAL_PEQ_CENTER_HZ < 8000 && CAUSAL_PRESENCE_HZ > 0 &&
+                  CAUSAL_PRESENCE_HZ < 8000 && CAUSAL_SHELF_HZ > 0 &&
+                  CAUSAL_SHELF_HZ < 8000 && CAUSAL_PEQ_Q > 0 && CAUSAL_PRESENCE_Q > 0,
+              "Causal EQ frequencies/Q outside the 16 kHz design range");
+static_assert((CAUSAL_EQ_MODE == 0 && !ENABLE_CAVITY_EQ) ||
+                  I2SConfig::CAPTURE_SAMPLE_RATE == 16000,
+              "Causal/cavity EQ requires 16 kHz capture");
+
+// ==================== 选择性高频瞬态抑制（独立于 IIR/FIR） ====================
+// 仅异常触发时暂时削减高频残差；未触发时原样通过，不连续平均整段波形。
+// 默认关闭：现有样本未证明它稳定提高识别率；如爆点明显可开启后比较新录音。
+// 检测器位于去直流之后、所有 EQ/预衰减之前，阈值对应归一化满幅 PCM。
+constexpr bool ENABLE_TRANSIENT_SUPPRESSION = false;
+constexpr float TRANSIENT_SPLIT_HZ = 2200.0f;      // 高频检测/处理分支起始频率 Hz。
+constexpr float TRANSIENT_THRESHOLD_DB = 15.0f;    // 高频幅度超过历史背景多少 dB 才触发。
+constexpr float TRANSIENT_FLOOR_DBFS = -30.0f;     // 绝对触发下限 dBFS，越低越敏感。
+constexpr float TRANSIENT_BACKGROUND_MS = 30.0f;  // 历史高频背景跟踪时常 ms。
+constexpr float TRANSIENT_ATTACK_MS = 0.08f;      // 触发后增益下降建立时间 ms。
+constexpr float TRANSIENT_RELEASE_MS = 4.0f;      // 增益恢复时间 ms，过长会压低辅音。
+constexpr float TRANSIENT_MAX_EVENT_MS = 3.0f;    // 一次连续超阈值最多处理时长 ms。
+constexpr float TRANSIENT_MAX_CUT_DB = 9.0f;      // 高频残差最大削减 dB，0=不削减。
+static_assert(TRANSIENT_SPLIT_HZ > 0 && TRANSIENT_SPLIT_HZ < 8000 &&
+                  TRANSIENT_THRESHOLD_DB > 0 && TRANSIENT_FLOOR_DBFS < 0 &&
+                  TRANSIENT_BACKGROUND_MS > 0 && TRANSIENT_ATTACK_MS > 0 &&
+                  TRANSIENT_RELEASE_MS > 0 && TRANSIENT_MAX_EVENT_MS > 0 &&
+                  TRANSIENT_MAX_EVENT_MS <= 100 && TRANSIENT_MAX_CUT_DB >= 0 &&
+                  TRANSIENT_MAX_CUT_DB <= 24,
+              "Invalid transient suppression parameters");
+
 constexpr size_t ANTI_ALIAS_TAPS = 5;
 static_assert(ANTI_ALIAS_TAPS == 5,
               "Decimation FIR requires exactly five taps");
@@ -118,7 +215,7 @@ enum class Mode : uint8_t {
 };
 
 constexpr Mode MODE = static_cast<Mode>(SINGLEMIC_TRANSPORT_MODE);
-constexpr char DEVICE_NAME[] = "ESP32S3-ICS";
+constexpr char DEVICE_NAME[] = "ESP32HHHH";
 }
 
 // Shared wire format. Keep this BLE-MTU-sized so both transports emit the

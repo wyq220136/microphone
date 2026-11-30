@@ -1,0 +1,9 @@
+Purpose: compare offline candidate spectra and measured ASR / quality tradeoffs without implying recovery of lost speech.
+Archetype: quantitative grid; hero comparisons are paired within each recording.
+Backend: saved Python preference. New plotting source; no external figure template.
+Dimensions: 183 mm wide, 90–170 mm tall; 8 pt minimum main text, 300 dpi PNG; summary PDF/SVG editable text.
+Spectra: 1024-point periodic Hann, 256-sample hop, 16 kHz. Fixed analysis windows selected on original audio: exclude every window touching >=76 consecutive exact zeros, then keep the louder 60% by 100–7000 Hz power. The same windows are used for all unchanged-timeline candidates; changed-timeline ASR compaction uses its own windows and is explicitly marked. Log spectral shape is anchored by mean log power at 500–2000 Hz. Complete selected-frame PSD data exported.
+GT prior: median anchored log PSD of seven independent older outside recordings; not time-aligned, not a clean reference of these sentences. Difference is descriptive, not a measured cavity transfer function.
+Metrics: measured exported WAVs, CER against supplied paragraph, same numeral normalization; model quality is DNSMOS, not human MOS. No statistically independent test set, no significance tests or fabricated confidence intervals. Each recording is one observation. Shortlist gets second ASR and full one-second DNSMOS reference windows.
+Panels: source gap/waveform and spectrum evidence; each candidate original-versus-output spectra; summary CER/MOS tradeoff; shortlisted magnitude responses. All evaluated candidates retained, including inferior controls.
+Risks: alignment loss, phonetic variation in older GT, ASR overfitting to two clips, magnitude-only FFT rendering is offline and noncausal, bounded inverse cannot restore the MA3 null at 5.333 kHz, gap compaction changes time/content delivery.

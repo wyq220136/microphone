@@ -1,0 +1,792 @@
+[
+  {
+    "kind": "fade",
+    "label": "Original + gap-edge fade 2 ms",
+    "eq": {},
+    "fade_ms": 2,
+    "id": "fade_da73340a5c"
+  },
+  {
+    "kind": "fade",
+    "label": "Original + gap-edge fade 4 ms",
+    "eq": {},
+    "fade_ms": 4,
+    "id": "fade_e90da2c7cc"
+  },
+  {
+    "kind": "fade",
+    "label": "Original + gap-edge fade 8 ms",
+    "eq": {},
+    "fade_ms": 8,
+    "id": "fade_08a9ab5a45"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 0.5/-6",
+    "eq": {},
+    "strength": 0.5,
+    "floor_db": -6,
+    "id": "wiener_5aa4666d23"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 0.5/-12",
+    "eq": {},
+    "strength": 0.5,
+    "floor_db": -12,
+    "id": "wiener_59e522c88e"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 1.5/-6",
+    "eq": {},
+    "strength": 1.5,
+    "floor_db": -6,
+    "id": "wiener_45706eb65c"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 1.5/-12",
+    "eq": {},
+    "strength": 1.5,
+    "floor_db": -12,
+    "id": "wiener_96fab183f7"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 0.25",
+    "eq": {},
+    "wet": 0.25,
+    "id": "gtcrn_3a5016e41f"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 0.5",
+    "eq": {},
+    "wet": 0.5,
+    "id": "gtcrn_9fe407749f"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 0.75",
+    "eq": {},
+    "wet": 0.75,
+    "id": "gtcrn_99f79226d9"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 1.0",
+    "eq": {},
+    "wet": 1.0,
+    "id": "gtcrn_b5d70f96e1"
+  },
+  {
+    "kind": "declick",
+    "label": "Original + isolated impulse removal",
+    "eq": {},
+    "id": "declick_31c1fd84df"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Original gap compaction 0 ms",
+    "eq": {},
+    "crossfade_ms": 0,
+    "id": "compact_256dad48e1"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Original gap compaction 4 ms",
+    "eq": {},
+    "crossfade_ms": 4,
+    "id": "compact_fbabd4b324"
+  },
+  {
+    "kind": "fade",
+    "label": "Joint EQ + gap-edge fade 2 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "fade_ms": 2,
+    "id": "fade_fdf8f80832"
+  },
+  {
+    "kind": "fade",
+    "label": "Joint EQ + gap-edge fade 4 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "fade_ms": 4,
+    "id": "fade_b7e82281dc"
+  },
+  {
+    "kind": "fade",
+    "label": "Joint EQ + gap-edge fade 8 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "fade_ms": 8,
+    "id": "fade_5e96213ed2"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 0.5/-6",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 0.5,
+    "floor_db": -6,
+    "id": "wiener_8e383e72d2"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 0.5/-12",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 0.5,
+    "floor_db": -12,
+    "id": "wiener_84dad52ee1"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 1.5/-6",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 1.5,
+    "floor_db": -6,
+    "id": "wiener_106a0555bb"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 1.5/-12",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 1.5,
+    "floor_db": -12,
+    "id": "wiener_edc6a2ec08"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 0.25",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 0.25,
+    "id": "gtcrn_ce5111417f"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 0.5,
+    "id": "gtcrn_431f437c02"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 0.75",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 0.75,
+    "id": "gtcrn_111fa03835"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 1.0",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 1.0,
+    "id": "gtcrn_dbc407bda2"
+  },
+  {
+    "kind": "declick",
+    "label": "Joint EQ + isolated impulse removal",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "declick_939eeb2641"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Joint EQ gap compaction 0 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "crossfade_ms": 0,
+    "id": "compact_cdfdf380ba"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Joint EQ gap compaction 4 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "crossfade_ms": 4,
+    "id": "compact_ebe56a8e89"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 1.5/-30",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 1.5,
+    "threshold": -30,
+    "id": "compress_c0ecf65754"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 1.5/-24",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 1.5,
+    "threshold": -24,
+    "id": "compress_7695e093bc"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 2.0/-30",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 2.0,
+    "threshold": -30,
+    "id": "compress_392be3ce4a"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 2.0/-24",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 2.0,
+    "threshold": -24,
+    "id": "compress_2d25df93f0"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 3.0/-30",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 3.0,
+    "threshold": -30,
+    "id": "compress_45a86c9128"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 3.0/-24",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 3.0,
+    "threshold": -24,
+    "id": "compress_e6c8baaa91"
+  },
+  {
+    "kind": "deess",
+    "label": "Joint EQ + HF dynamics 0.25",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "amount": 0.25,
+    "id": "deess_293c6db098"
+  },
+  {
+    "kind": "deess",
+    "label": "Joint EQ + HF dynamics 0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "amount": 0.5,
+    "id": "deess_28ea6118cc"
+  },
+  {
+    "kind": "deess",
+    "label": "Joint EQ + HF dynamics 0.75",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "amount": 0.75,
+    "id": "deess_93e9ef9561"
+  },
+  {
+    "kind": "plc",
+    "label": "Synthetic short-gap pitch concealment <= 40 ms",
+    "eq": {},
+    "max_ms": 40,
+    "fade_ms": 2,
+    "id": "plc_7b089a8b86"
+  },
+  {
+    "kind": "plc",
+    "label": "Synthetic short-gap pitch concealment <= 80 ms",
+    "eq": {},
+    "max_ms": 80,
+    "fade_ms": 2,
+    "id": "plc_2151d8457f"
+  },
+  {
+    "kind": "plc",
+    "label": "Synthetic short-gap pitch concealment <= 120 ms",
+    "eq": {},
+    "max_ms": 120,
+    "fade_ms": 2,
+    "id": "plc_de5c772207"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 3/2/0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 3,
+    "delay": 2,
+    "wet": 0.5,
+    "id": "wpe_96411e7f51"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 5/3/0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 5,
+    "delay": 3,
+    "wet": 0.5,
+    "id": "wpe_9f029a02a1"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 5/3/1.0",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 5,
+    "delay": 3,
+    "wet": 1.0,
+    "id": "wpe_877f97b87a"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 8/3/0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 8,
+    "delay": 3,
+    "wet": 0.5,
+    "id": "wpe_da2cde2687"
+  }
+]

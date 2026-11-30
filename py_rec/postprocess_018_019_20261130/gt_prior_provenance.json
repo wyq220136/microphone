@@ -1,0 +1,7 @@
+{
+  "archive": "py_rec\\res_1126_spectrum_20261127\\tables\\03_spectra.csv",
+  "source_sha256": "0b561558dbf3b75d11d56ca3c9317d77c99694b22612e6c64383bf904e4d2034",
+  "retained_rows": 7175,
+  "rule": "kind == gt, all pairs and frequencies retained",
+  "local_copy_sha256": "d8e58d8ba4c2723b21d131ff4bea0a2db234a663dcc0eae442222ec013960f84"
+}

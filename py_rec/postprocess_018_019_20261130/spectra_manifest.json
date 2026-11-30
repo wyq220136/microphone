@@ -1,0 +1,717 @@
+[
+  {
+    "id": "00_original_exact",
+    "figure": "figures/candidate_00_original_exact.png",
+    "data": "spectra/00_original_exact.csv"
+  },
+  {
+    "id": "01_loudness_control",
+    "figure": "figures/candidate_01_loudness_control.png",
+    "data": "spectra/01_loudness_control.csv"
+  },
+  {
+    "id": "eq_8f7793c841",
+    "figure": "figures/candidate_eq_8f7793c841.png",
+    "data": "spectra/eq_8f7793c841.csv"
+  },
+  {
+    "id": "eq_70de11c888",
+    "figure": "figures/candidate_eq_70de11c888.png",
+    "data": "spectra/eq_70de11c888.csv"
+  },
+  {
+    "id": "eq_456571c295",
+    "figure": "figures/candidate_eq_456571c295.png",
+    "data": "spectra/eq_456571c295.csv"
+  },
+  {
+    "id": "eq_aec0e332d5",
+    "figure": "figures/candidate_eq_aec0e332d5.png",
+    "data": "spectra/eq_aec0e332d5.csv"
+  },
+  {
+    "id": "eq_e723231d2c",
+    "figure": "figures/candidate_eq_e723231d2c.png",
+    "data": "spectra/eq_e723231d2c.csv"
+  },
+  {
+    "id": "eq_e986a96ed9",
+    "figure": "figures/candidate_eq_e986a96ed9.png",
+    "data": "spectra/eq_e986a96ed9.csv"
+  },
+  {
+    "id": "eq_a365ca9aec",
+    "figure": "figures/candidate_eq_a365ca9aec.png",
+    "data": "spectra/eq_a365ca9aec.csv"
+  },
+  {
+    "id": "eq_d795057c67",
+    "figure": "figures/candidate_eq_d795057c67.png",
+    "data": "spectra/eq_d795057c67.csv"
+  },
+  {
+    "id": "eq_7182bcee7c",
+    "figure": "figures/candidate_eq_7182bcee7c.png",
+    "data": "spectra/eq_7182bcee7c.csv"
+  },
+  {
+    "id": "eq_d8fd68529b",
+    "figure": "figures/candidate_eq_d8fd68529b.png",
+    "data": "spectra/eq_d8fd68529b.csv"
+  },
+  {
+    "id": "eq_a8c45bb08a",
+    "figure": "figures/candidate_eq_a8c45bb08a.png",
+    "data": "spectra/eq_a8c45bb08a.csv"
+  },
+  {
+    "id": "eq_ab9f7d3dcd",
+    "figure": "figures/candidate_eq_ab9f7d3dcd.png",
+    "data": "spectra/eq_ab9f7d3dcd.csv"
+  },
+  {
+    "id": "eq_9504b9ecdc",
+    "figure": "figures/candidate_eq_9504b9ecdc.png",
+    "data": "spectra/eq_9504b9ecdc.csv"
+  },
+  {
+    "id": "eq_828e90ceb3",
+    "figure": "figures/candidate_eq_828e90ceb3.png",
+    "data": "spectra/eq_828e90ceb3.csv"
+  },
+  {
+    "id": "eq_cabf8a3ab1",
+    "figure": "figures/candidate_eq_cabf8a3ab1.png",
+    "data": "spectra/eq_cabf8a3ab1.csv"
+  },
+  {
+    "id": "eq_b0583a1242",
+    "figure": "figures/candidate_eq_b0583a1242.png",
+    "data": "spectra/eq_b0583a1242.csv"
+  },
+  {
+    "id": "eq_d1b09e9c0c",
+    "figure": "figures/candidate_eq_d1b09e9c0c.png",
+    "data": "spectra/eq_d1b09e9c0c.csv"
+  },
+  {
+    "id": "eq_f82ca6a800",
+    "figure": "figures/candidate_eq_f82ca6a800.png",
+    "data": "spectra/eq_f82ca6a800.csv"
+  },
+  {
+    "id": "eq_dcca2eae1e",
+    "figure": "figures/candidate_eq_dcca2eae1e.png",
+    "data": "spectra/eq_dcca2eae1e.csv"
+  },
+  {
+    "id": "eq_379479ac2f",
+    "figure": "figures/candidate_eq_379479ac2f.png",
+    "data": "spectra/eq_379479ac2f.csv"
+  },
+  {
+    "id": "eq_47d006bdde",
+    "figure": "figures/candidate_eq_47d006bdde.png",
+    "data": "spectra/eq_47d006bdde.csv"
+  },
+  {
+    "id": "eq_8041843443",
+    "figure": "figures/candidate_eq_8041843443.png",
+    "data": "spectra/eq_8041843443.csv"
+  },
+  {
+    "id": "eq_8408596e5a",
+    "figure": "figures/candidate_eq_8408596e5a.png",
+    "data": "spectra/eq_8408596e5a.csv"
+  },
+  {
+    "id": "eq_96f4f16980",
+    "figure": "figures/candidate_eq_96f4f16980.png",
+    "data": "spectra/eq_96f4f16980.csv"
+  },
+  {
+    "id": "eq_ac0c03b2de",
+    "figure": "figures/candidate_eq_ac0c03b2de.png",
+    "data": "spectra/eq_ac0c03b2de.csv"
+  },
+  {
+    "id": "eq_1c9317e6f1",
+    "figure": "figures/candidate_eq_1c9317e6f1.png",
+    "data": "spectra/eq_1c9317e6f1.csv"
+  },
+  {
+    "id": "eq_34f5efca13",
+    "figure": "figures/candidate_eq_34f5efca13.png",
+    "data": "spectra/eq_34f5efca13.csv"
+  },
+  {
+    "id": "eq_fdbaf6481c",
+    "figure": "figures/candidate_eq_fdbaf6481c.png",
+    "data": "spectra/eq_fdbaf6481c.csv"
+  },
+  {
+    "id": "eq_11359a48fa",
+    "figure": "figures/candidate_eq_11359a48fa.png",
+    "data": "spectra/eq_11359a48fa.csv"
+  },
+  {
+    "id": "eq_7bdf0a3ee9",
+    "figure": "figures/candidate_eq_7bdf0a3ee9.png",
+    "data": "spectra/eq_7bdf0a3ee9.csv"
+  },
+  {
+    "id": "eq_e80f953448",
+    "figure": "figures/candidate_eq_e80f953448.png",
+    "data": "spectra/eq_e80f953448.csv"
+  },
+  {
+    "id": "eq_982244c99a",
+    "figure": "figures/candidate_eq_982244c99a.png",
+    "data": "spectra/eq_982244c99a.csv"
+  },
+  {
+    "id": "eq_4a4f8f6f36",
+    "figure": "figures/candidate_eq_4a4f8f6f36.png",
+    "data": "spectra/eq_4a4f8f6f36.csv"
+  },
+  {
+    "id": "eq_d9d215c3da",
+    "figure": "figures/candidate_eq_d9d215c3da.png",
+    "data": "spectra/eq_d9d215c3da.csv"
+  },
+  {
+    "id": "eq_b04e809cab",
+    "figure": "figures/candidate_eq_b04e809cab.png",
+    "data": "spectra/eq_b04e809cab.csv"
+  },
+  {
+    "id": "eq_7f3872d263",
+    "figure": "figures/candidate_eq_7f3872d263.png",
+    "data": "spectra/eq_7f3872d263.csv"
+  },
+  {
+    "id": "eq_8268aa8a07",
+    "figure": "figures/candidate_eq_8268aa8a07.png",
+    "data": "spectra/eq_8268aa8a07.csv"
+  },
+  {
+    "id": "eq_f0addeb05e",
+    "figure": "figures/candidate_eq_f0addeb05e.png",
+    "data": "spectra/eq_f0addeb05e.csv"
+  },
+  {
+    "id": "eq_80ba9f5a07",
+    "figure": "figures/candidate_eq_80ba9f5a07.png",
+    "data": "spectra/eq_80ba9f5a07.csv"
+  },
+  {
+    "id": "eq_0dc69b0a9a",
+    "figure": "figures/candidate_eq_0dc69b0a9a.png",
+    "data": "spectra/eq_0dc69b0a9a.csv"
+  },
+  {
+    "id": "eq_0d0bca1a31",
+    "figure": "figures/candidate_eq_0d0bca1a31.png",
+    "data": "spectra/eq_0d0bca1a31.csv"
+  },
+  {
+    "id": "eq_96be1a57fb",
+    "figure": "figures/candidate_eq_96be1a57fb.png",
+    "data": "spectra/eq_96be1a57fb.csv"
+  },
+  {
+    "id": "eq_2b5a022c78",
+    "figure": "figures/candidate_eq_2b5a022c78.png",
+    "data": "spectra/eq_2b5a022c78.csv"
+  },
+  {
+    "id": "eq_5159b6a175",
+    "figure": "figures/candidate_eq_5159b6a175.png",
+    "data": "spectra/eq_5159b6a175.csv"
+  },
+  {
+    "id": "eq_42e8ca41b7",
+    "figure": "figures/candidate_eq_42e8ca41b7.png",
+    "data": "spectra/eq_42e8ca41b7.csv"
+  },
+  {
+    "id": "eq_acdea29d6e",
+    "figure": "figures/candidate_eq_acdea29d6e.png",
+    "data": "spectra/eq_acdea29d6e.csv"
+  },
+  {
+    "id": "eq_23155f0098",
+    "figure": "figures/candidate_eq_23155f0098.png",
+    "data": "spectra/eq_23155f0098.csv"
+  },
+  {
+    "id": "eq_a8ce44e547",
+    "figure": "figures/candidate_eq_a8ce44e547.png",
+    "data": "spectra/eq_a8ce44e547.csv"
+  },
+  {
+    "id": "eq_a9728e65e7",
+    "figure": "figures/candidate_eq_a9728e65e7.png",
+    "data": "spectra/eq_a9728e65e7.csv"
+  },
+  {
+    "id": "eq_24bee14610",
+    "figure": "figures/candidate_eq_24bee14610.png",
+    "data": "spectra/eq_24bee14610.csv"
+  },
+  {
+    "id": "eq_39a80f269b",
+    "figure": "figures/candidate_eq_39a80f269b.png",
+    "data": "spectra/eq_39a80f269b.csv"
+  },
+  {
+    "id": "eq_ff516b974e",
+    "figure": "figures/candidate_eq_ff516b974e.png",
+    "data": "spectra/eq_ff516b974e.csv"
+  },
+  {
+    "id": "eq_c0cb5c701c",
+    "figure": "figures/candidate_eq_c0cb5c701c.png",
+    "data": "spectra/eq_c0cb5c701c.csv"
+  },
+  {
+    "id": "eq_2fec14a12f",
+    "figure": "figures/candidate_eq_2fec14a12f.png",
+    "data": "spectra/eq_2fec14a12f.csv"
+  },
+  {
+    "id": "eq_034087af17",
+    "figure": "figures/candidate_eq_034087af17.png",
+    "data": "spectra/eq_034087af17.csv"
+  },
+  {
+    "id": "eq_bda1e7782a",
+    "figure": "figures/candidate_eq_bda1e7782a.png",
+    "data": "spectra/eq_bda1e7782a.csv"
+  },
+  {
+    "id": "eq_be4f92aa31",
+    "figure": "figures/candidate_eq_be4f92aa31.png",
+    "data": "spectra/eq_be4f92aa31.csv"
+  },
+  {
+    "id": "eq_4a08a19969",
+    "figure": "figures/candidate_eq_4a08a19969.png",
+    "data": "spectra/eq_4a08a19969.csv"
+  },
+  {
+    "id": "eq_f9982f65ab",
+    "figure": "figures/candidate_eq_f9982f65ab.png",
+    "data": "spectra/eq_f9982f65ab.csv"
+  },
+  {
+    "id": "eq_1717ff7561",
+    "figure": "figures/candidate_eq_1717ff7561.png",
+    "data": "spectra/eq_1717ff7561.csv"
+  },
+  {
+    "id": "eq_7217a8b10f",
+    "figure": "figures/candidate_eq_7217a8b10f.png",
+    "data": "spectra/eq_7217a8b10f.csv"
+  },
+  {
+    "id": "eq_6ee5102795",
+    "figure": "figures/candidate_eq_6ee5102795.png",
+    "data": "spectra/eq_6ee5102795.csv"
+  },
+  {
+    "id": "eq_523b841c60",
+    "figure": "figures/candidate_eq_523b841c60.png",
+    "data": "spectra/eq_523b841c60.csv"
+  },
+  {
+    "id": "eq_15b5f0e374",
+    "figure": "figures/candidate_eq_15b5f0e374.png",
+    "data": "spectra/eq_15b5f0e374.csv"
+  },
+  {
+    "id": "eq_e06fbe516a",
+    "figure": "figures/candidate_eq_e06fbe516a.png",
+    "data": "spectra/eq_e06fbe516a.csv"
+  },
+  {
+    "id": "eq_aaff0f97d7",
+    "figure": "figures/candidate_eq_aaff0f97d7.png",
+    "data": "spectra/eq_aaff0f97d7.csv"
+  },
+  {
+    "id": "eq_dccc7be509",
+    "figure": "figures/candidate_eq_dccc7be509.png",
+    "data": "spectra/eq_dccc7be509.csv"
+  },
+  {
+    "id": "eq_bc8a5947a1",
+    "figure": "figures/candidate_eq_bc8a5947a1.png",
+    "data": "spectra/eq_bc8a5947a1.csv"
+  },
+  {
+    "id": "eq_d36c98f134",
+    "figure": "figures/candidate_eq_d36c98f134.png",
+    "data": "spectra/eq_d36c98f134.csv"
+  },
+  {
+    "id": "eq_825798e13b",
+    "figure": "figures/candidate_eq_825798e13b.png",
+    "data": "spectra/eq_825798e13b.csv"
+  },
+  {
+    "id": "eq_077640caff",
+    "figure": "figures/candidate_eq_077640caff.png",
+    "data": "spectra/eq_077640caff.csv"
+  },
+  {
+    "id": "eq_39707f302f",
+    "figure": "figures/candidate_eq_39707f302f.png",
+    "data": "spectra/eq_39707f302f.csv"
+  },
+  {
+    "id": "eq_cb5284d199",
+    "figure": "figures/candidate_eq_cb5284d199.png",
+    "data": "spectra/eq_cb5284d199.csv"
+  },
+  {
+    "id": "eq_4d8c19ed8d",
+    "figure": "figures/candidate_eq_4d8c19ed8d.png",
+    "data": "spectra/eq_4d8c19ed8d.csv"
+  },
+  {
+    "id": "eq_bc164c9d7f",
+    "figure": "figures/candidate_eq_bc164c9d7f.png",
+    "data": "spectra/eq_bc164c9d7f.csv"
+  },
+  {
+    "id": "eq_5d853fe7ec",
+    "figure": "figures/candidate_eq_5d853fe7ec.png",
+    "data": "spectra/eq_5d853fe7ec.csv"
+  },
+  {
+    "id": "eq_bffe84071e",
+    "figure": "figures/candidate_eq_bffe84071e.png",
+    "data": "spectra/eq_bffe84071e.csv"
+  },
+  {
+    "id": "eq_3f41b01328",
+    "figure": "figures/candidate_eq_3f41b01328.png",
+    "data": "spectra/eq_3f41b01328.csv"
+  },
+  {
+    "id": "eq_90127bcf07",
+    "figure": "figures/candidate_eq_90127bcf07.png",
+    "data": "spectra/eq_90127bcf07.csv"
+  },
+  {
+    "id": "eq_affd48f27a",
+    "figure": "figures/candidate_eq_affd48f27a.png",
+    "data": "spectra/eq_affd48f27a.csv"
+  },
+  {
+    "id": "fade_da73340a5c",
+    "figure": "figures/candidate_fade_da73340a5c.png",
+    "data": "spectra/fade_da73340a5c.csv"
+  },
+  {
+    "id": "fade_e90da2c7cc",
+    "figure": "figures/candidate_fade_e90da2c7cc.png",
+    "data": "spectra/fade_e90da2c7cc.csv"
+  },
+  {
+    "id": "fade_08a9ab5a45",
+    "figure": "figures/candidate_fade_08a9ab5a45.png",
+    "data": "spectra/fade_08a9ab5a45.csv"
+  },
+  {
+    "id": "wiener_5aa4666d23",
+    "figure": "figures/candidate_wiener_5aa4666d23.png",
+    "data": "spectra/wiener_5aa4666d23.csv"
+  },
+  {
+    "id": "wiener_59e522c88e",
+    "figure": "figures/candidate_wiener_59e522c88e.png",
+    "data": "spectra/wiener_59e522c88e.csv"
+  },
+  {
+    "id": "wiener_45706eb65c",
+    "figure": "figures/candidate_wiener_45706eb65c.png",
+    "data": "spectra/wiener_45706eb65c.csv"
+  },
+  {
+    "id": "wiener_96fab183f7",
+    "figure": "figures/candidate_wiener_96fab183f7.png",
+    "data": "spectra/wiener_96fab183f7.csv"
+  },
+  {
+    "id": "gtcrn_3a5016e41f",
+    "figure": "figures/candidate_gtcrn_3a5016e41f.png",
+    "data": "spectra/gtcrn_3a5016e41f.csv"
+  },
+  {
+    "id": "gtcrn_9fe407749f",
+    "figure": "figures/candidate_gtcrn_9fe407749f.png",
+    "data": "spectra/gtcrn_9fe407749f.csv"
+  },
+  {
+    "id": "gtcrn_99f79226d9",
+    "figure": "figures/candidate_gtcrn_99f79226d9.png",
+    "data": "spectra/gtcrn_99f79226d9.csv"
+  },
+  {
+    "id": "gtcrn_b5d70f96e1",
+    "figure": "figures/candidate_gtcrn_b5d70f96e1.png",
+    "data": "spectra/gtcrn_b5d70f96e1.csv"
+  },
+  {
+    "id": "declick_31c1fd84df",
+    "figure": "figures/candidate_declick_31c1fd84df.png",
+    "data": "spectra/declick_31c1fd84df.csv"
+  },
+  {
+    "id": "compact_256dad48e1",
+    "figure": "figures/candidate_compact_256dad48e1.png",
+    "data": "spectra/compact_256dad48e1.csv"
+  },
+  {
+    "id": "compact_fbabd4b324",
+    "figure": "figures/candidate_compact_fbabd4b324.png",
+    "data": "spectra/compact_fbabd4b324.csv"
+  },
+  {
+    "id": "fade_fdf8f80832",
+    "figure": "figures/candidate_fade_fdf8f80832.png",
+    "data": "spectra/fade_fdf8f80832.csv"
+  },
+  {
+    "id": "fade_b7e82281dc",
+    "figure": "figures/candidate_fade_b7e82281dc.png",
+    "data": "spectra/fade_b7e82281dc.csv"
+  },
+  {
+    "id": "fade_5e96213ed2",
+    "figure": "figures/candidate_fade_5e96213ed2.png",
+    "data": "spectra/fade_5e96213ed2.csv"
+  },
+  {
+    "id": "wiener_8e383e72d2",
+    "figure": "figures/candidate_wiener_8e383e72d2.png",
+    "data": "spectra/wiener_8e383e72d2.csv"
+  },
+  {
+    "id": "wiener_84dad52ee1",
+    "figure": "figures/candidate_wiener_84dad52ee1.png",
+    "data": "spectra/wiener_84dad52ee1.csv"
+  },
+  {
+    "id": "wiener_106a0555bb",
+    "figure": "figures/candidate_wiener_106a0555bb.png",
+    "data": "spectra/wiener_106a0555bb.csv"
+  },
+  {
+    "id": "wiener_edc6a2ec08",
+    "figure": "figures/candidate_wiener_edc6a2ec08.png",
+    "data": "spectra/wiener_edc6a2ec08.csv"
+  },
+  {
+    "id": "gtcrn_ce5111417f",
+    "figure": "figures/candidate_gtcrn_ce5111417f.png",
+    "data": "spectra/gtcrn_ce5111417f.csv"
+  },
+  {
+    "id": "gtcrn_431f437c02",
+    "figure": "figures/candidate_gtcrn_431f437c02.png",
+    "data": "spectra/gtcrn_431f437c02.csv"
+  },
+  {
+    "id": "gtcrn_111fa03835",
+    "figure": "figures/candidate_gtcrn_111fa03835.png",
+    "data": "spectra/gtcrn_111fa03835.csv"
+  },
+  {
+    "id": "gtcrn_dbc407bda2",
+    "figure": "figures/candidate_gtcrn_dbc407bda2.png",
+    "data": "spectra/gtcrn_dbc407bda2.csv"
+  },
+  {
+    "id": "declick_939eeb2641",
+    "figure": "figures/candidate_declick_939eeb2641.png",
+    "data": "spectra/declick_939eeb2641.csv"
+  },
+  {
+    "id": "compact_cdfdf380ba",
+    "figure": "figures/candidate_compact_cdfdf380ba.png",
+    "data": "spectra/compact_cdfdf380ba.csv"
+  },
+  {
+    "id": "compact_ebe56a8e89",
+    "figure": "figures/candidate_compact_ebe56a8e89.png",
+    "data": "spectra/compact_ebe56a8e89.csv"
+  },
+  {
+    "id": "compress_c0ecf65754",
+    "figure": "figures/candidate_compress_c0ecf65754.png",
+    "data": "spectra/compress_c0ecf65754.csv"
+  },
+  {
+    "id": "compress_7695e093bc",
+    "figure": "figures/candidate_compress_7695e093bc.png",
+    "data": "spectra/compress_7695e093bc.csv"
+  },
+  {
+    "id": "compress_392be3ce4a",
+    "figure": "figures/candidate_compress_392be3ce4a.png",
+    "data": "spectra/compress_392be3ce4a.csv"
+  },
+  {
+    "id": "compress_2d25df93f0",
+    "figure": "figures/candidate_compress_2d25df93f0.png",
+    "data": "spectra/compress_2d25df93f0.csv"
+  },
+  {
+    "id": "compress_45a86c9128",
+    "figure": "figures/candidate_compress_45a86c9128.png",
+    "data": "spectra/compress_45a86c9128.csv"
+  },
+  {
+    "id": "compress_e6c8baaa91",
+    "figure": "figures/candidate_compress_e6c8baaa91.png",
+    "data": "spectra/compress_e6c8baaa91.csv"
+  },
+  {
+    "id": "deess_293c6db098",
+    "figure": "figures/candidate_deess_293c6db098.png",
+    "data": "spectra/deess_293c6db098.csv"
+  },
+  {
+    "id": "deess_28ea6118cc",
+    "figure": "figures/candidate_deess_28ea6118cc.png",
+    "data": "spectra/deess_28ea6118cc.csv"
+  },
+  {
+    "id": "deess_93e9ef9561",
+    "figure": "figures/candidate_deess_93e9ef9561.png",
+    "data": "spectra/deess_93e9ef9561.csv"
+  },
+  {
+    "id": "plc_7b089a8b86",
+    "figure": "figures/candidate_plc_7b089a8b86.png",
+    "data": "spectra/plc_7b089a8b86.csv"
+  },
+  {
+    "id": "plc_2151d8457f",
+    "figure": "figures/candidate_plc_2151d8457f.png",
+    "data": "spectra/plc_2151d8457f.csv"
+  },
+  {
+    "id": "plc_de5c772207",
+    "figure": "figures/candidate_plc_de5c772207.png",
+    "data": "spectra/plc_de5c772207.csv"
+  },
+  {
+    "id": "wpe_96411e7f51",
+    "figure": "figures/candidate_wpe_96411e7f51.png",
+    "data": "spectra/wpe_96411e7f51.csv"
+  },
+  {
+    "id": "wpe_9f029a02a1",
+    "figure": "figures/candidate_wpe_9f029a02a1.png",
+    "data": "spectra/wpe_9f029a02a1.csv"
+  },
+  {
+    "id": "wpe_877f97b87a",
+    "figure": "figures/candidate_wpe_877f97b87a.png",
+    "data": "spectra/wpe_877f97b87a.csv"
+  },
+  {
+    "id": "wpe_da2cde2687",
+    "figure": "figures/candidate_wpe_da2cde2687.png",
+    "data": "spectra/wpe_da2cde2687.csv"
+  },
+  {
+    "id": "chain_50fa0527a7",
+    "figure": "figures/candidate_chain_50fa0527a7.png",
+    "data": "spectra/chain_50fa0527a7.csv"
+  },
+  {
+    "id": "chain_c406e42aab",
+    "figure": "figures/candidate_chain_c406e42aab.png",
+    "data": "spectra/chain_c406e42aab.csv"
+  },
+  {
+    "id": "chain_380b73fc8c",
+    "figure": "figures/candidate_chain_380b73fc8c.png",
+    "data": "spectra/chain_380b73fc8c.csv"
+  },
+  {
+    "id": "chain_23ed06628c",
+    "figure": "figures/candidate_chain_23ed06628c.png",
+    "data": "spectra/chain_23ed06628c.csv"
+  },
+  {
+    "id": "chain_ef7d460e0a",
+    "figure": "figures/candidate_chain_ef7d460e0a.png",
+    "data": "spectra/chain_ef7d460e0a.csv"
+  },
+  {
+    "id": "chain_994fffcc9b",
+    "figure": "figures/candidate_chain_994fffcc9b.png",
+    "data": "spectra/chain_994fffcc9b.csv"
+  },
+  {
+    "id": "chain_10eb1807ba",
+    "figure": "figures/candidate_chain_10eb1807ba.png",
+    "data": "spectra/chain_10eb1807ba.csv"
+  },
+  {
+    "id": "chain_8e6093c8bc",
+    "figure": "figures/candidate_chain_8e6093c8bc.png",
+    "data": "spectra/chain_8e6093c8bc.csv"
+  },
+  {
+    "id": "chain_330f8da978",
+    "figure": "figures/candidate_chain_330f8da978.png",
+    "data": "spectra/chain_330f8da978.csv"
+  },
+  {
+    "id": "chain_0ab9aa482c",
+    "figure": "figures/candidate_chain_0ab9aa482c.png",
+    "data": "spectra/chain_0ab9aa482c.csv"
+  },
+  {
+    "id": "chain_c1d5ac6408",
+    "figure": "figures/candidate_chain_c1d5ac6408.png",
+    "data": "spectra/chain_c1d5ac6408.csv"
+  },
+  {
+    "id": "eq_272601123e",
+    "figure": "figures/candidate_eq_272601123e.png",
+    "data": "spectra/eq_272601123e.csv"
+  },
+  {
+    "id": "eq_a2facecb17",
+    "figure": "figures/candidate_eq_a2facecb17.png",
+    "data": "spectra/eq_a2facecb17.csv"
+  },
+  {
+    "id": "eq_f276a8bf87",
+    "figure": "figures/candidate_eq_f276a8bf87.png",
+    "data": "spectra/eq_f276a8bf87.csv"
+  },
+  {
+    "id": "eq_b84e7c4cbf",
+    "figure": "figures/candidate_eq_b84e7c4cbf.png",
+    "data": "spectra/eq_b84e7c4cbf.csv"
+  },
+  {
+    "id": "eq_db81ec9851",
+    "figure": "figures/candidate_eq_db81ec9851.png",
+    "data": "spectra/eq_db81ec9851.csv"
+  },
+  {
+    "id": "eq_45bdbad247",
+    "figure": "figures/candidate_eq_45bdbad247.png",
+    "data": "spectra/eq_45bdbad247.csv"
+  }
+]

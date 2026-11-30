@@ -1,0 +1,44 @@
+[
+  {
+    "event": "Start transient",
+    "time_s": 0.2485,
+    "method": "input",
+    "hf_2khz_1ms_peak_rms_dbfs": -19.632945315808676,
+    "change_vs_input_db": 0.0
+  },
+  {
+    "event": "Start transient",
+    "time_s": 0.2485,
+    "method": "selective_declick",
+    "hf_2khz_1ms_peak_rms_dbfs": -21.931456456640607,
+    "change_vs_input_db": -2.2985111408319305
+  },
+  {
+    "event": "Start transient",
+    "time_s": 0.2485,
+    "method": "selective_hf_transient",
+    "hf_2khz_1ms_peak_rms_dbfs": -27.30939124624844,
+    "change_vs_input_db": -7.676445930439762
+  },
+  {
+    "event": "End transient",
+    "time_s": 18.5605,
+    "method": "input",
+    "hf_2khz_1ms_peak_rms_dbfs": -22.29170716033561,
+    "change_vs_input_db": 0.0
+  },
+  {
+    "event": "End transient",
+    "time_s": 18.5605,
+    "method": "selective_declick",
+    "hf_2khz_1ms_peak_rms_dbfs": -23.010117440327473,
+    "change_vs_input_db": -0.7184102799918648
+  },
+  {
+    "event": "End transient",
+    "time_s": 18.5605,
+    "method": "selective_hf_transient",
+    "hf_2khz_1ms_peak_rms_dbfs": -32.04388136798068,
+    "change_vs_input_db": -9.752174207645073
+  }
+]

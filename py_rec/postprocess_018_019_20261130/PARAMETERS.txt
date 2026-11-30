@@ -1,0 +1,55 @@
+离线处理参数说明
+
+所有参数都是在 spp_capture_018 / 019 已录好的声音上追加；录音内原有的滤波并未移除。不能直接把整份配方当成固件配置覆盖进去。
+
+eq.hp：附加 2 阶 Butterworth 高通的 −3 dB 频率，单位 Hz；0 为旁路。
+eq.peq.fc：附加峰形均衡器中心频率，Hz。
+eq.peq.q：品质因数，越大覆盖频带越窄。低频处带宽可粗略理解为 fc/Q；这不是精确的全频段 Hz 带宽换算。
+eq.peq.gain：中心增益，dB；负值削减，正值增强；null 表示旁路该段。
+eq.shelf.fc：高频棚架的过渡中心频率，Hz；该频点增益约为最终高频增益的一半（以 dB 计），不是普通低通的截止频率。
+eq.shelf.gain：高频棚架最终增益，dB；采用 RBJ S=1 形式。
+eq.presence.fc / gain：存在感峰形增强的中心频率 / dB 增益，Q 固定为 1。
+eq.inverse_cap：针对 3 点滑动平均幅度衰减的有限逆补偿增益上限，dB；0 为关闭。无法恢复 5.333 kHz 零点，也不是完整相位逆滤波。
+eq.lp：附加 2 阶 Butterworth 低通的 −3 dB 频率，Hz；0 为旁路。
+
+静态 EQ 使用离线零相位 FFT 幅度处理；在补零缺口两侧分段、反射补边。它与实时 IIR 的相位、状态、延迟不同。
+
+kind=wiener：频谱减噪近似软掩码。
+strength：噪声功率估计的扣除强度，越大越强；可能损伤弱辅音。
+floor_db：掩码最小幅度增益，dB；−12 dB 比 −6 dB 允许更深的削减。
+
+kind=gtcrn：神经降噪。
+wet：处理声比例，0 为原音、1 为全处理；与原音按样本线性混合。已检查模型输出和输入无整样本延迟。
+
+kind=compress：语音动态压缩。
+threshold：处理链当前增益下的阈值，dBFS，发生在最后的响度匹配之前。
+ratio：超过阈值部分的压缩比，例如 2 表示 2:1。
+attack_ms / release_ms：增益包络的预看及平滑时间，默认约 10 / 120 ms。平滑的是增益包络，没有再次滑动平均音频波形。
+
+kind=deess：动态削减过强的 2.5 kHz 以上成分。
+amount：抑制指数强度，越大越强；只对相对高频占比偏高的窗起作用。
+
+kind=declick：仅替换达到局部异常阈值的孤立 1～2 样本脉冲。
+replaced_impulse_samples：实际替换样本数，属于结果，不是参数。不能据此把所有真实语音瞬态都当成脉冲噪声。
+
+kind=fade：只在补零缺口两侧对有效音频做正弦平方淡入淡出。
+fade_ms：每侧淡化时长，ms；越长越平滑，但也会削弱紧邻缺口的语音。
+
+kind=plc：对短缺口做周期重复加衰减的合成掩蔽。
+max_ms：允许合成掩蔽的最大缺口长度，ms；更长的缺口仍保留零。
+此方法合成的是邻近音色，不是原来丢失的音节，不能算内容恢复。
+
+kind=compact：删除缺口，仅用于 ASR 前端对照。
+crossfade_ms：拼接有效片段时的交叉淡化长度，ms；输出时长会改变，不能与保留原时长的模型 MOS 当作同等条件排名。
+
+kind=wpe：单通道加权预测去混响。
+taps：预测抽头数量，单位为 STFT 帧。
+delay：预测延迟，单位为 STFT 帧；本实现帧移 128 样本，即 8 ms。
+wet：去混响声的混合比例；每段连续有效音频分别处理，过短片段旁路，数值失败会记录 fallback。
+
+kind=chain：按 steps 列表顺序执行多个处理；处理顺序固定，不能随意交换后仍视为同一配方。
+
+最后响度匹配：恒定增益目标 −23 LUFS，真峰值不超过 −1.5 dBTP；不依靠播放响度制造改善。
+all_scores_and_parameters.csv 中的 screening_dnsmos_* 使用 3 s 步进；full_dnsmos_* 为入围的 1 s 步进复核，未复核者留空。分数是模型估计，不是主观听评。
+
+文件对应：每种配方的 candidate_id 对应 audio/018 与 audio/019 中同名 WAV，以及 figures/candidate_ID.png、spectra/ID.csv。all_parameters.json 保存全部实际配方。recommended 中是方便试听的副本，原始结果仍完整保留。

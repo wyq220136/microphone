@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "00_original_exact",
+    "kind": "source",
+    "label": "Original exact PCM32",
+    "family": "control"
+  },
+  {
+    "id": "01_loudness_control",
+    "kind": "gain",
+    "label": "Only loudness matching",
+    "family": "control"
+  },
+  {
+    "id": "eq_8f7793c841",
+    "label": "Best spectral proxy: hp",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 416976,
+    "spectral_proxy_score": 63.66381262066689
+  },
+  {
+    "id": "eq_70de11c888",
+    "label": "Best spectral proxy: peq",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 550,
+        "q": 0.5,
+        "gain": -6
+      },
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 116144,
+    "spectral_proxy_score": 46.52144357852471
+  },
+  {
+    "id": "eq_456571c295",
+    "label": "Best spectral proxy: shelf",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 1344,
+    "spectral_proxy_score": 30.896771798279282
+  },
+  {
+    "id": "eq_aec0e332d5",
+    "label": "Best spectral proxy: presence",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 96,
+    "spectral_proxy_score": 49.760181359361
+  },
+  {
+    "id": "eq_e723231d2c",
+    "label": "Best spectral proxy: inverse_cap",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 0
+    },
+    "grid_id": 12,
+    "spectral_proxy_score": 33.06350421766289
+  },
+  {
+    "id": "eq_e986a96ed9",
+    "label": "Best spectral proxy: lp",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 0,
+    "spectral_proxy_score": 63.87271360285629
+  },
+  {
+    "id": "eq_a365ca9aec",
+    "label": "Best spectral proxy: peq_shelf",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 18480,
+    "spectral_proxy_score": 28.530453794248658
+  },
+  {
+    "id": "eq_d795057c67",
+    "label": "Best spectral proxy: peq_shelf_inverse",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 0
+    },
+    "grid_id": 18268,
+    "spectral_proxy_score": 27.611441157644073
+  },
+  {
+    "id": "eq_7182bcee7c",
+    "label": "Best spectral proxy: full_eq",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 435918,
+    "spectral_proxy_score": 25.197517443706055
+  },
+  {
+    "id": "eq_d8fd68529b",
+    "label": "Global diverse rank 2",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 485422,
+    "spectral_proxy_score": 26.324651756252806
+  },
+  {
+    "id": "eq_a8c45bb08a",
+    "label": "Global diverse rank 3",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 435539,
+    "spectral_proxy_score": 26.52305920733319
+  },
+  {
+    "id": "eq_ab9f7d3dcd",
+    "label": "Global diverse rank 4",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 460670,
+    "spectral_proxy_score": 26.930877493520835
+  },
+  {
+    "id": "eq_9504b9ecdc",
+    "label": "Global diverse rank 5",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 529214,
+    "spectral_proxy_score": 27.147637168300136
+  },
+  {
+    "id": "eq_828e90ceb3",
+    "label": "Global diverse rank 6",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 435775,
+    "spectral_proxy_score": 27.148910144360396
+  },
+  {
+    "id": "eq_cabf8a3ab1",
+    "label": "Global diverse rank 7",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 485438,
+    "spectral_proxy_score": 27.26241365621613
+  },
+  {
+    "id": "eq_b0583a1242",
+    "label": "Global diverse rank 8",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "grid_id": 435914,
+    "spectral_proxy_score": 27.41760562983175
+  },
+  {
+    "id": "eq_d1b09e9c0c",
+    "label": "Global diverse rank 9",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 435934,
+    "spectral_proxy_score": 27.471320422596126
+  },
+  {
+    "id": "eq_f82ca6a800",
+    "label": "Global diverse rank 10",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 298718,
+    "spectral_proxy_score": 27.56485885661858
+  },
+  {
+    "id": "eq_dcca2eae1e",
+    "label": "Global diverse rank 11",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 159167,
+    "spectral_proxy_score": 27.61257355885037
+  },
+  {
+    "id": "eq_379479ac2f",
+    "label": "Global diverse rank 12",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 484751,
+    "spectral_proxy_score": 27.816253610580482
+  },
+  {
+    "id": "eq_47d006bdde",
+    "label": "Global diverse rank 13",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 0.5,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 420686,
+    "spectral_proxy_score": 27.850158039235154
+  },
+  {
+    "id": "eq_8041843443",
+    "label": "Global diverse rank 14",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 298915,
+    "spectral_proxy_score": 27.919003355048527
+  },
+  {
+    "id": "eq_8408596e5a",
+    "label": "Global diverse rank 15",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 371182,
+    "spectral_proxy_score": 28.02789590615804
+  },
+  {
+    "id": "eq_96f4f16980",
+    "label": "Global diverse rank 16",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 371198,
+    "spectral_proxy_score": 28.034443229601806
+  },
+  {
+    "id": "eq_ac0c03b2de",
+    "label": "Global diverse rank 17",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 487374,
+    "spectral_proxy_score": 28.076225142772934
+  },
+  {
+    "id": "eq_1c9317e6f1",
+    "label": "Global diverse rank 18",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 435807,
+    "spectral_proxy_score": 28.09629122751474
+  },
+  {
+    "id": "eq_34f5efca13",
+    "label": "Global diverse rank 19",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 435358,
+    "spectral_proxy_score": 28.17493226304755
+  },
+  {
+    "id": "eq_fdbaf6481c",
+    "label": "Global diverse rank 20",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 550,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 553966,
+    "spectral_proxy_score": 28.203074880548876
+  },
+  {
+    "id": "eq_11359a48fa",
+    "label": "Global coverage 1",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 550,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 267696,
+    "spectral_proxy_score": 49.68615052511161
+  },
+  {
+    "id": "eq_7bdf0a3ee9",
+    "label": "Global coverage 2",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6
+      },
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 509983,
+    "spectral_proxy_score": 31.06857423151718
+  },
+  {
+    "id": "eq_e80f953448",
+    "label": "Global coverage 3",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 460142,
+    "spectral_proxy_score": 37.59942473651787
+  },
+  {
+    "id": "eq_982244c99a",
+    "label": "Global coverage 4",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 350,
+        "q": 0.5,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 1500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 6
+      },
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "grid_id": 70628,
+    "spectral_proxy_score": 53.30530033033945
+  },
+  {
+    "id": "eq_4a4f8f6f36",
+    "label": "Global coverage 5",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 450,
+        "q": 1,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 6,
+      "lp": 7500
+    },
+    "grid_id": 385275,
+    "spectral_proxy_score": 36.98543217225351
+  },
+  {
+    "id": "eq_d9d215c3da",
+    "label": "Global coverage 6",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 6
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 344579,
+    "spectral_proxy_score": 34.91360028277841
+  },
+  {
+    "id": "eq_b04e809cab",
+    "label": "Global coverage 7",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 3,
+      "lp": 7500
+    },
+    "grid_id": 431095,
+    "spectral_proxy_score": 33.54548664751761
+  },
+  {
+    "id": "eq_7f3872d263",
+    "label": "Global coverage 8",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 350,
+        "q": 1,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 3,
+      "lp": 7500
+    },
+    "grid_id": 224647,
+    "spectral_proxy_score": 32.289152504467864
+  },
+  {
+    "id": "eq_8268aa8a07",
+    "label": "Global coverage 9",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 550,
+        "q": 0.5,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 6
+      },
+      "inverse_cap": 6,
+      "lp": 0
+    },
+    "grid_id": 538232,
+    "spectral_proxy_score": 34.07073714791844
+  },
+  {
+    "id": "eq_f0addeb05e",
+    "label": "Global coverage 10",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 550,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 134195,
+    "spectral_proxy_score": 35.870116012478974
+  },
+  {
+    "id": "eq_80ba9f5a07",
+    "label": "Global coverage 11",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 3,
+      "lp": 6000
+    },
+    "grid_id": 206742,
+    "spectral_proxy_score": 52.20129150291414
+  },
+  {
+    "id": "eq_0dc69b0a9a",
+    "label": "Global coverage 12",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": null,
+      "shelf": {
+        "fc": 3500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6
+      },
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "grid_id": 279028,
+    "spectral_proxy_score": 50.58549656472066
+  },
+  {
+    "id": "eq_0d0bca1a31",
+    "label": "Global coverage 13",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 240,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 7500
+    },
+    "grid_id": 37771,
+    "spectral_proxy_score": 34.10508526152194
+  },
+  {
+    "id": "eq_96be1a57fb",
+    "label": "Global coverage 14",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 1500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 476304,
+    "spectral_proxy_score": 40.29996978087434
+  },
+  {
+    "id": "eq_2b5a022c78",
+    "label": "Global coverage 15",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "grid_id": 88826,
+    "spectral_proxy_score": 34.40310212903102
+  },
+  {
+    "id": "eq_5159b6a175",
+    "label": "Global coverage 16",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 162495,
+    "spectral_proxy_score": 34.7972829402612
+  },
+  {
+    "id": "eq_42e8ca41b7",
+    "label": "Bounded MA3 inverse 3 dB",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "grid_id": 4,
+    "spectral_proxy_score": 50.64233384070368
+  },
+  {
+    "id": "eq_acdea29d6e",
+    "label": "Bounded MA3 inverse 6 dB",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 0
+    },
+    "grid_id": 8,
+    "spectral_proxy_score": 39.69139518788742
+  }
+]

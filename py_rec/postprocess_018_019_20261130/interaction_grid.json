@@ -1,0 +1,47 @@
+{
+  "base_eq": {
+    "hp": 100,
+    "peq": {
+      "fc": 180,
+      "q": 2,
+      "gain": -6
+    },
+    "shelf": {
+      "fc": 4500,
+      "gain": 9.0
+    },
+    "presence": {
+      "fc": 2000,
+      "gain": 6.0
+    },
+    "inverse_cap": 9,
+    "lp": 6000
+  },
+  "frozen_stage_parameters": [
+    {
+      "kind": "wpe",
+      "taps": 3,
+      "delay": 2,
+      "wet": 0.5
+    },
+    {
+      "kind": "wiener",
+      "strength": 0.5,
+      "floor_db": -6
+    },
+    {
+      "kind": "compress",
+      "ratio": 1.5,
+      "threshold": -24
+    },
+    {
+      "kind": "fade",
+      "fade_ms": 2
+    }
+  ],
+  "on_off_configs": 16,
+  "existing_identity_and_single_stage": 5,
+  "new_multistage_configs": 11,
+  "voice_body_controls": 6,
+  "order": "EQ -> WPE -> noise reduction -> compressor -> edge fades"
+}

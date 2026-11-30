@@ -1,0 +1,564 @@
+[
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_50fa0527a7"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wiener,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_c406e42aab"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wiener,compress",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_380b73fc8c"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wiener,compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_23ed06628c"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_ef7d460e0a"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,compress",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_994fffcc9b"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_10eb1807ba"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_8e6093c8bc"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_330f8da978"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener,compress",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_0ab9aa482c"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener,compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_c1d5ac6408"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": null,
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_272601123e"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 350,
+        "q": 1.75,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_a2facecb17"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_f276a8bf87"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_b84e7c4cbf"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 550,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_db81ec9851"
+  },
+  {
+    "kind": "eq",
+    "label": "Conservative HF compensation, no extra low PEQ",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "id": "eq_45bdbad247"
+  }
+]

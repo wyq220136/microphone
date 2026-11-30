@@ -1,0 +1,165 @@
+{
+  "total_unique_configs": 555968,
+  "feasible_configs": 471780,
+  "spectral_proxy_global_minimum": 25.197517443706055,
+  "spectral_proxy_baseline": 63.87271360285629,
+  "best_grid_id": 435918,
+  "best_config": {
+    "hp": 100,
+    "peq": {
+      "fc": 180,
+      "q": 2,
+      "gain": -6
+    },
+    "shelf": {
+      "fc": 4500,
+      "gain": 12
+    },
+    "presence": null,
+    "inverse_cap": 9,
+    "lp": 6000
+  },
+  "family_proxy_winners": {
+    "hp": {
+      "score": 63.66381262066689,
+      "id": 416976,
+      "eq": {
+        "hp": 100,
+        "peq": null,
+        "shelf": null,
+        "presence": null,
+        "inverse_cap": 0,
+        "lp": 0
+      }
+    },
+    "peq": {
+      "score": 46.52144357852471,
+      "id": 116144,
+      "eq": {
+        "hp": 0,
+        "peq": {
+          "fc": 550,
+          "q": 0.5,
+          "gain": -6
+        },
+        "shelf": null,
+        "presence": null,
+        "inverse_cap": 0,
+        "lp": 0
+      }
+    },
+    "shelf": {
+      "score": 30.896771798279282,
+      "id": 1344,
+      "eq": {
+        "hp": 0,
+        "peq": null,
+        "shelf": {
+          "fc": 3500,
+          "gain": 12
+        },
+        "presence": null,
+        "inverse_cap": 0,
+        "lp": 0
+      }
+    },
+    "presence": {
+      "score": 49.760181359361,
+      "id": 96,
+      "eq": {
+        "hp": 0,
+        "peq": null,
+        "shelf": null,
+        "presence": {
+          "fc": 4000,
+          "gain": 6
+        },
+        "inverse_cap": 0,
+        "lp": 0
+      }
+    },
+    "inverse_cap": {
+      "score": 33.06350421766289,
+      "id": 12,
+      "eq": {
+        "hp": 0,
+        "peq": null,
+        "shelf": null,
+        "presence": null,
+        "inverse_cap": 9,
+        "lp": 0
+      }
+    },
+    "lp": {
+      "score": 63.87271360285629,
+      "id": 0,
+      "eq": {
+        "hp": 0,
+        "peq": null,
+        "shelf": null,
+        "presence": null,
+        "inverse_cap": 0,
+        "lp": 0
+      }
+    },
+    "peq_shelf": {
+      "score": 28.530453794248658,
+      "id": 18480,
+      "eq": {
+        "hp": 0,
+        "peq": {
+          "fc": 180,
+          "q": 2,
+          "gain": -6
+        },
+        "shelf": {
+          "fc": 3500,
+          "gain": 12
+        },
+        "presence": null,
+        "inverse_cap": 0,
+        "lp": 0
+      }
+    },
+    "peq_shelf_inverse": {
+      "score": 27.611441157644073,
+      "id": 18268,
+      "eq": {
+        "hp": 0,
+        "peq": {
+          "fc": 180,
+          "q": 2,
+          "gain": -6
+        },
+        "shelf": {
+          "fc": 3500,
+          "gain": 6
+        },
+        "presence": null,
+        "inverse_cap": 9,
+        "lp": 0
+      }
+    },
+    "full_eq": {
+      "score": 25.197517443706055,
+      "id": 435918,
+      "eq": {
+        "hp": 100,
+        "peq": {
+          "fc": 180,
+          "q": 2,
+          "gain": -6
+        },
+        "shelf": {
+          "fc": 4500,
+          "gain": 12
+        },
+        "presence": null,
+        "inverse_cap": 9,
+        "lp": 6000
+      }
+    }
+  },
+  "selected_for_actual_asr_mos": 46,
+  "seconds": 7.672000000020489
+}

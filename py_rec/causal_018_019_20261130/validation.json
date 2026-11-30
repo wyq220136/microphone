@@ -1,0 +1,288 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "method": "iir",
+      "check": "block_invariance",
+      "block": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "iir",
+      "check": "block_invariance",
+      "block": 37,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "iir",
+      "check": "block_invariance",
+      "block": 256,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "iir",
+      "check": "block_invariance",
+      "block": 1024,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "iir",
+      "check": "future_change_invariance",
+      "prefix": 101,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "iir",
+      "check": "future_change_invariance",
+      "prefix": 999,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "iir",
+      "check": "future_change_invariance",
+      "prefix": 2501,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_linear513",
+      "check": "block_invariance",
+      "block": 1,
+      "max_abs_error": 4.85722573273506e-17
+    },
+    {
+      "method": "fir_linear513",
+      "check": "block_invariance",
+      "block": 37,
+      "max_abs_error": 1.734723475976807e-17
+    },
+    {
+      "method": "fir_linear513",
+      "check": "block_invariance",
+      "block": 256,
+      "max_abs_error": 1.3877787807814457e-17
+    },
+    {
+      "method": "fir_linear513",
+      "check": "block_invariance",
+      "block": 1024,
+      "max_abs_error": 1.734723475976807e-17
+    },
+    {
+      "method": "fir_linear513",
+      "check": "future_change_invariance",
+      "prefix": 101,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_linear513",
+      "check": "future_change_invariance",
+      "prefix": 999,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_linear513",
+      "check": "future_change_invariance",
+      "prefix": 2501,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_min257",
+      "check": "block_invariance",
+      "block": 1,
+      "max_abs_error": 1.3877787807814457e-17
+    },
+    {
+      "method": "fir_min257",
+      "check": "block_invariance",
+      "block": 37,
+      "max_abs_error": 1.3877787807814457e-17
+    },
+    {
+      "method": "fir_min257",
+      "check": "block_invariance",
+      "block": 256,
+      "max_abs_error": 2.0816681711721685e-17
+    },
+    {
+      "method": "fir_min257",
+      "check": "block_invariance",
+      "block": 1024,
+      "max_abs_error": 1.3877787807814457e-17
+    },
+    {
+      "method": "fir_min257",
+      "check": "future_change_invariance",
+      "prefix": 101,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_min257",
+      "check": "future_change_invariance",
+      "prefix": 999,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_min257",
+      "check": "future_change_invariance",
+      "prefix": 2501,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_min513",
+      "check": "block_invariance",
+      "block": 1,
+      "max_abs_error": 2.0816681711721685e-17
+    },
+    {
+      "method": "fir_min513",
+      "check": "block_invariance",
+      "block": 37,
+      "max_abs_error": 1.734723475976807e-17
+    },
+    {
+      "method": "fir_min513",
+      "check": "block_invariance",
+      "block": 256,
+      "max_abs_error": 2.0816681711721685e-17
+    },
+    {
+      "method": "fir_min513",
+      "check": "block_invariance",
+      "block": 1024,
+      "max_abs_error": 2.0816681711721685e-17
+    },
+    {
+      "method": "fir_min513",
+      "check": "future_change_invariance",
+      "prefix": 101,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_min513",
+      "check": "future_change_invariance",
+      "prefix": 999,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "fir_min513",
+      "check": "future_change_invariance",
+      "prefix": 2501,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "declick",
+      "check": "block_invariance",
+      "block": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "declick",
+      "check": "block_invariance",
+      "block": 37,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "declick",
+      "check": "block_invariance",
+      "block": 256,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "declick",
+      "check": "block_invariance",
+      "block": 1024,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "declick",
+      "check": "future_change_invariance",
+      "prefix": 101,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "declick",
+      "check": "future_change_invariance",
+      "prefix": 999,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "declick",
+      "check": "future_change_invariance",
+      "prefix": 2501,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "transient",
+      "check": "block_invariance",
+      "block": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "transient",
+      "check": "block_invariance",
+      "block": 37,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "transient",
+      "check": "block_invariance",
+      "block": 256,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "transient",
+      "check": "block_invariance",
+      "block": 1024,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "transient",
+      "check": "future_change_invariance",
+      "prefix": 101,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "transient",
+      "check": "future_change_invariance",
+      "prefix": 999,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "transient",
+      "check": "future_change_invariance",
+      "prefix": 2501,
+      "max_abs_error": 0.0
+    },
+    {
+      "method": "iir",
+      "check": "float32_relative_rms_error",
+      "value": 1.5767894108308769e-06
+    },
+    {
+      "method": "fir_linear513",
+      "check": "float32_relative_rms_error",
+      "value": 1.1254873193434272e-07
+    },
+    {
+      "method": "fir_min257",
+      "check": "float32_relative_rms_error",
+      "value": 8.308980685612142e-08
+    },
+    {
+      "method": "fir_min513",
+      "check": "float32_relative_rms_error",
+      "value": 8.218378068998987e-08
+    },
+    {
+      "check": "injected_single_impulse",
+      "count": 1,
+      "delay_samples": 4
+    },
+    {
+      "check": "unmodified_3400hz_sine_declick",
+      "rms_error_after_delay_alignment": 0.0,
+      "flagged_samples": 0
+    }
+  ],
+  "protected_sources_unchanged": true
+}

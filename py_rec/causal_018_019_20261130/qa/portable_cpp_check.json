@@ -1,0 +1,22 @@
+[
+  {
+    "method": "iir",
+    "cpp_vs_python_float32_relative_rms_error": 2.3845102532504825e-06,
+    "compiler": "g++ -std=c++11 -O2 (host, not ESP32)"
+  },
+  {
+    "method": "fir_min257",
+    "cpp_vs_python_float32_relative_rms_error": 4.1056014765672444e-07,
+    "compiler": "g++ -std=c++11 -O2 (host, not ESP32)"
+  },
+  {
+    "method": "fir_min513",
+    "cpp_vs_python_float32_relative_rms_error": 5.71843429497676e-07,
+    "compiler": "g++ -std=c++11 -O2 (host, not ESP32)"
+  },
+  {
+    "method": "fir_linear513",
+    "cpp_vs_python_float32_relative_rms_error": 4.157077739819215e-07,
+    "compiler": "g++ -std=c++11 -O2 (host, not ESP32)"
+  }
+]

@@ -21,8 +21,8 @@ bool I2SSampler::begin() {
   config.mode = static_cast<i2s_mode_t>(I2S_MODE_MASTER | I2S_MODE_RX);
   config.sample_rate = I2SConfig::CAPTURE_SAMPLE_RATE;
   config.bits_per_sample = I2S_BITS_PER_SAMPLE_32BIT;
-  // 接收新麦克风的右声道时隙，32位槽中保留PCM24有效数据。
-  config.channel_format = I2S_CHANNEL_FMT_ONLY_RIGHT;
+  // 接收新麦克风的左声道时隙，32位槽中保留PCM24有效数据。
+  config.channel_format = I2S_CHANNEL_FMT_ONLY_LEFT;
   config.communication_format = I2S_COMM_FORMAT_I2S;
   config.intr_alloc_flags = ESP_INTR_FLAG_LEVEL1;
   config.dma_buf_count = I2SConfig::DMA_BUF_COUNT;
@@ -53,7 +53,7 @@ bool I2SSampler::begin() {
 
   i2s_zero_dma_buffer(I2SConfig::PORT);
   ready_ = true;
-  Serial.printf("I2S ready: %lu Hz, transport output: %lu Hz, read_timeout=%lums, BCLK=%d WS=%d SD=%d, channel=RIGHT MCLK=disabled\n",
+  Serial.printf("I2S ready: %lu Hz, transport output: %lu Hz, read_timeout=%lums, BCLK=%d WS=%d SD=%d, channel=LEFT MCLK=disabled\n",
                 static_cast<unsigned long>(I2SConfig::CAPTURE_SAMPLE_RATE),
                 static_cast<unsigned long>(AudioConfig::SAMPLE_RATE),
                 static_cast<unsigned long>(I2SConfig::READ_TIMEOUT_MS),

@@ -1,0 +1,4622 @@
+[
+  {
+    "recording": 18,
+    "method": "input",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/input_fixed.wav",
+    "matched_path": "audio/018/input_matched.wav",
+    "fixed_sha256": "aac9fb77d71a1efba39cb0096fbc5f3a77b87ce11c2b781058b554ea96ce08e6",
+    "matched_sha256": "0cc0b6db59fbbe42837dc8296f8e8fafeb7031f3cfd5e70a92196e8982651e76",
+    "fixed_peak": 0.021366213773017114,
+    "listening_normalization": {
+      "input_lufs": -47.59,
+      "input_true_peak_dbtp": -33.4,
+      "gain_db": 24.590000000000003,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -8.809999999999995,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "offline_reference",
+    "causal_processing": false,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/offline_reference_fixed.wav",
+    "matched_path": "audio/018/offline_reference_matched.wav",
+    "fixed_sha256": "6f5b5ed48ed98c35e44364d202e4d16d63e4ddf0ca7772a6b8b6879c596bfd3a",
+    "matched_sha256": "6f5b5ed48ed98c35e44364d202e4d16d63e4ddf0ca7772a6b8b6879c596bfd3a",
+    "fixed_peak": 0.45443403720855713,
+    "listening_normalization": {
+      "input_lufs": -23.0,
+      "input_true_peak_dbtp": -6.83,
+      "gain_db": 0.0,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -6.83,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "iir",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/iir_fixed.wav",
+    "matched_path": "audio/018/iir_matched.wav",
+    "fixed_sha256": "39648a7bfcff2bcd6153cf072de597e46b500e9df232460c1cd081f3bff97d82",
+    "matched_sha256": "ae74bfd367d619299c11af45ca5c6bf70ae5432682b5d18f660a37c7dc70efb8",
+    "fixed_peak": 0.015325442685072362,
+    "listening_normalization": {
+      "input_lufs": -52.78,
+      "input_true_peak_dbtp": -36.29,
+      "gain_db": 29.78,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -6.509999999999998,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "fir_linear513",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 256,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/fir_linear513_fixed.wav",
+    "matched_path": "audio/018/fir_linear513_matched.wav",
+    "fixed_sha256": "d1bef2876e285def460670f1f0a856b2ed1645e6932d9fdf6e23fae07ced28b4",
+    "matched_sha256": "763a92daa46384e18fc333a58d13a843fb480bf810cd9312b1e3bfc122b430d4",
+    "fixed_peak": 0.015595973821442712,
+    "listening_normalization": {
+      "input_lufs": -52.38,
+      "input_true_peak_dbtp": -36.11,
+      "gain_db": 29.380000000000003,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -6.729999999999997,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "fir_min257",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/fir_min257_fixed.wav",
+    "matched_path": "audio/018/fir_min257_matched.wav",
+    "fixed_sha256": "5eb628407c83506962144cd026f84189313bfe303b305c58f6e1918863bcad3d",
+    "matched_sha256": "c0e0adb5dc548599effb805dbedbf918ffd594a071d1fcee6f6066f22fea56b1",
+    "fixed_peak": 0.015329120445799772,
+    "listening_normalization": {
+      "input_lufs": -52.25,
+      "input_true_peak_dbtp": -36.29,
+      "gain_db": 29.25,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -7.039999999999999,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "fir_min513",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/fir_min513_fixed.wav",
+    "matched_path": "audio/018/fir_min513_matched.wav",
+    "fixed_sha256": "cc5eb74dae39a2528fde20c234f0156b1a4438a80e191437948e265f1e6db20c",
+    "matched_sha256": "a2003c5d695df3101856c7945ce62c8781653403d5b919dc5d0eba86d4fcd078",
+    "fixed_peak": 0.015583462232190452,
+    "listening_normalization": {
+      "input_lufs": -52.6,
+      "input_true_peak_dbtp": -36.15,
+      "gain_db": 29.6,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -6.549999999999997,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "declick_only",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 4,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/declick_only_fixed.wav",
+    "matched_path": "audio/018/declick_only_matched.wav",
+    "fixed_sha256": "19349832c8d6fe540b0587cd26a6bf86fdafd31454bb706ed1b59683f1a62db4",
+    "matched_sha256": "c9ce4ac4a60930bbd2755e667fbddf0a659a9abd8bb6f9b6d318f15909c4cfd3",
+    "fixed_peak": 0.021366213773017114,
+    "listening_normalization": {
+      "input_lufs": -47.59,
+      "input_true_peak_dbtp": -33.4,
+      "gain_db": 24.590000000000003,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -8.809999999999995,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "transient_only",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/transient_only_fixed.wav",
+    "matched_path": "audio/018/transient_only_matched.wav",
+    "fixed_sha256": "12ef4bec2eaf9f88b89dd3c8d75dc0eac9d066aca2c21d254bc3a6ab23186c2c",
+    "matched_sha256": "eff3e719c8ff24d43076bc918d97a8b916fc999cbc275b1dc84b8f43c9b8683b",
+    "fixed_peak": 0.021366213773017114,
+    "listening_normalization": {
+      "input_lufs": -47.59,
+      "input_true_peak_dbtp": -33.4,
+      "gain_db": 24.590000000000003,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -8.809999999999995,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 414,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "iir_declick",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 4,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/iir_declick_fixed.wav",
+    "matched_path": "audio/018/iir_declick_matched.wav",
+    "fixed_sha256": "fdc2805bd2254005975606bfbef70cf9423c74ba783c99080249ca0556d5d0f5",
+    "matched_sha256": "edee356d5c402503b35f8b189dfc16b3f0ebbb0d133013f352218a707c849532",
+    "fixed_peak": 0.015325442685072362,
+    "listening_normalization": {
+      "input_lufs": -52.77,
+      "input_true_peak_dbtp": -36.29,
+      "gain_db": 29.770000000000003,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -6.519999999999996,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 18,
+    "method": "iir_transient",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 506084,
+    "tail_flush_samples": 1024,
+    "length_samples": 507108,
+    "source_gaps": [
+      [
+        5472,
+        6080
+      ]
+    ],
+    "fixed_path": "audio/018/iir_transient_fixed.wav",
+    "matched_path": "audio/018/iir_transient_matched.wav",
+    "fixed_sha256": "27937b9aabde48c37a379ea4fc6025406a855793b76a83bec42e173edbd28cee",
+    "matched_sha256": "6581193e4f1cb878a8af92f09abe9f6a504d3e0df1d9ac7a74e31e511780340d",
+    "fixed_peak": 0.015325442685072093,
+    "listening_normalization": {
+      "input_lufs": -52.78,
+      "input_true_peak_dbtp": -36.29,
+      "gain_db": 29.78,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -6.509999999999998,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 414,
+    "common_listening_lufs_target": -23.0
+  },
+  {
+    "recording": 19,
+    "method": "input",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/input_fixed.wav",
+    "matched_path": "audio/019/input_matched.wav",
+    "fixed_sha256": "75fe55dd54d388814b17b24cb4dcb0c9c31378041671de6cb38e9344b5edce8e",
+    "matched_sha256": "9d27f980decc5bfcf78a4b53f1a1b588d92ef3db289e54b476258ec413e3e13e",
+    "fixed_peak": 0.023107618232062924,
+    "listening_normalization": {
+      "input_lufs": -48.34,
+      "input_true_peak_dbtp": -32.66,
+      "gain_db": 20.340000000000003,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -12.319999999999993,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "offline_reference",
+    "causal_processing": false,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/offline_reference_fixed.wav",
+    "matched_path": "audio/019/offline_reference_matched.wav",
+    "fixed_sha256": "87c5ac22343dbbe8785a7791b1332570afc91a2e21998728763170d6a7f74bc2",
+    "matched_sha256": "0758ac1341e0f0386af540c179eb8544eecf7ed826270493d6e89958fa50285d",
+    "fixed_peak": 0.7670118808746338,
+    "listening_normalization": {
+      "input_lufs": -23.0,
+      "input_true_peak_dbtp": -2.06,
+      "gain_db": -5.0,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -7.0600000000000005,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "iir",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/iir_fixed.wav",
+    "matched_path": "audio/019/iir_matched.wav",
+    "fixed_sha256": "d304c7f8ab3203f8b094a2def805b811b89bae870bf21dca6cad0900bd30b7cd",
+    "matched_sha256": "857762d935a9345e2a53f49d323fb5084fd6027e4d07a79ec2eb01cf3b1a2195",
+    "fixed_peak": 0.03317815981577597,
+    "listening_normalization": {
+      "input_lufs": -53.43,
+      "input_true_peak_dbtp": -27.3,
+      "gain_db": 25.43,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -1.870000000000001,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "fir_linear513",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 256,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/fir_linear513_fixed.wav",
+    "matched_path": "audio/019/fir_linear513_matched.wav",
+    "fixed_sha256": "2a1816f2804fbeaf5e9cacbdb9cd4b83a7a1a92f38dfcd55ec478085e2dea4e7",
+    "matched_sha256": "8b9befdcbe6dc446a7da0b7a287d85073ea7e6c9552bff66df1b85157e39d6f3",
+    "fixed_peak": 0.028361037178901507,
+    "listening_normalization": {
+      "input_lufs": -52.76,
+      "input_true_peak_dbtp": -28.9,
+      "gain_db": 24.759999999999998,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -4.140000000000001,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "fir_min257",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/fir_min257_fixed.wav",
+    "matched_path": "audio/019/fir_min257_matched.wav",
+    "fixed_sha256": "b986d57de7f5468a93d07d9a5554fbc296a8343affc78e0d0a99bd62d6ce65b6",
+    "matched_sha256": "a975765c2eeb525c6a5da30d1de824dcf12830e38dc6bd2645da77177bbd4246",
+    "fixed_peak": 0.03081265032411655,
+    "listening_normalization": {
+      "input_lufs": -52.81,
+      "input_true_peak_dbtp": -27.8,
+      "gain_db": 24.810000000000002,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -2.9899999999999984,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "fir_min513",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/fir_min513_fixed.wav",
+    "matched_path": "audio/019/fir_min513_matched.wav",
+    "fixed_sha256": "caad54effec39dac56ef4548255b00a91f591eab774255e04b4a43ff3687d3ce",
+    "matched_sha256": "17b71ebef9dee5a5488ada09ab91ec598cf489198dba14174b017614de65685f",
+    "fixed_peak": 0.031930815206440366,
+    "listening_normalization": {
+      "input_lufs": -53.23,
+      "input_true_peak_dbtp": -27.56,
+      "gain_db": 25.229999999999997,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -2.330000000000002,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "declick_only",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 4,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/declick_only_fixed.wav",
+    "matched_path": "audio/019/declick_only_matched.wav",
+    "fixed_sha256": "0cbce5291e01bc3b9391b2b356bedce0fd657918e7f5848e42b3c39a6c512f97",
+    "matched_sha256": "21f1d1e87039fbbd5c0d0c543f3980a8ddac0b25aeaaa12026ef61e611d81766",
+    "fixed_peak": 0.02170742084668375,
+    "listening_normalization": {
+      "input_lufs": -48.34,
+      "input_true_peak_dbtp": -33.23,
+      "gain_db": 20.340000000000003,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -12.889999999999993,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 33,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "transient_only",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/transient_only_fixed.wav",
+    "matched_path": "audio/019/transient_only_matched.wav",
+    "fixed_sha256": "8c51e8e96ce646884ca8519ac45dd3d7c6d0c75f2be9c491e601b135c0ff7b4c",
+    "matched_sha256": "c6f308669a02c2082cccee5c9236fcbedd40fb4b1742793ee86ece32b2ab9903",
+    "fixed_peak": 0.023103472224781776,
+    "listening_normalization": {
+      "input_lufs": -48.34,
+      "input_true_peak_dbtp": -32.66,
+      "gain_db": 20.340000000000003,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -12.319999999999993,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 6790,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "iir_declick",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 4,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/iir_declick_fixed.wav",
+    "matched_path": "audio/019/iir_declick_matched.wav",
+    "fixed_sha256": "ef3e44e410df615ad72f40ef3598cb694a7d665335d43ed00ba3ea9f189bc95f",
+    "matched_sha256": "121bc7fc67ae806593238a72d5afae51f076adc543297739817675f2b1c683ee",
+    "fixed_peak": 0.03317815981577619,
+    "listening_normalization": {
+      "input_lufs": -53.45,
+      "input_true_peak_dbtp": -27.3,
+      "gain_db": 25.450000000000003,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -1.8499999999999979,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 33,
+    "transient_attenuated_samples": 0,
+    "common_listening_lufs_target": -28.0
+  },
+  {
+    "recording": 19,
+    "method": "iir_transient",
+    "causal_processing": true,
+    "algorithmic_delay_samples": 0,
+    "source_samples": 551912,
+    "tail_flush_samples": 1024,
+    "length_samples": 552936,
+    "source_gaps": [
+      [
+        8284,
+        18316
+      ],
+      [
+        21660,
+        22952
+      ],
+      [
+        26296,
+        27284
+      ],
+      [
+        31236,
+        32680
+      ],
+      [
+        36024,
+        37088
+      ],
+      [
+        40736,
+        41876
+      ],
+      [
+        45524,
+        47804
+      ],
+      [
+        51452,
+        54188
+      ],
+      [
+        57836,
+        60800
+      ],
+      [
+        64448,
+        68476
+      ],
+      [
+        72124,
+        74632
+      ],
+      [
+        78280,
+        81852
+      ],
+      [
+        85500,
+        88236
+      ],
+      [
+        91884,
+        93328
+      ],
+      [
+        96976,
+        99484
+      ],
+      [
+        103132,
+        105868
+      ],
+      [
+        109516,
+        113012
+      ],
+      [
+        116660,
+        118712
+      ],
+      [
+        122360,
+        125096
+      ],
+      [
+        128744,
+        130948
+      ],
+      [
+        134596,
+        136572
+      ],
+      [
+        140220,
+        142196
+      ],
+      [
+        145844,
+        147592
+      ],
+      [
+        151240,
+        153520
+      ],
+      [
+        157168,
+        159676
+      ],
+      [
+        163324,
+        164996
+      ],
+      [
+        168644,
+        169860
+      ],
+      [
+        173508,
+        174724
+      ],
+      [
+        178372,
+        179588
+      ],
+      [
+        183236,
+        184984
+      ],
+      [
+        188632,
+        190380
+      ],
+      [
+        194332,
+        196004
+      ],
+      [
+        199348,
+        201628
+      ],
+      [
+        205276,
+        206720
+      ],
+      [
+        210368,
+        210824
+      ],
+      [
+        214776,
+        216220
+      ],
+      [
+        219564,
+        220856
+      ],
+      [
+        224504,
+        225416
+      ],
+      [
+        229064,
+        230584
+      ],
+      [
+        234232,
+        235448
+      ],
+      [
+        239096,
+        240768
+      ],
+      [
+        244416,
+        245936
+      ],
+      [
+        249584,
+        251028
+      ],
+      [
+        254676,
+        256120
+      ],
+      [
+        259768,
+        261288
+      ],
+      [
+        264936,
+        266152
+      ],
+      [
+        269800,
+        271016
+      ],
+      [
+        274664,
+        276108
+      ],
+      [
+        279756,
+        280972
+      ],
+      [
+        284620,
+        285836
+      ],
+      [
+        289180,
+        290700
+      ],
+      [
+        294044,
+        295032
+      ],
+      [
+        298376,
+        299668
+      ],
+      [
+        303012,
+        304000
+      ],
+      [
+        307648,
+        308864
+      ],
+      [
+        312512,
+        314032
+      ],
+      [
+        317680,
+        319656
+      ],
+      [
+        323304,
+        324520
+      ],
+      [
+        328168,
+        329612
+      ],
+      [
+        333260,
+        334476
+      ],
+      [
+        338124,
+        339872
+      ],
+      [
+        343520,
+        344736
+      ],
+      [
+        348384,
+        349600
+      ],
+      [
+        353248,
+        354464
+      ],
+      [
+        358112,
+        359860
+      ],
+      [
+        363508,
+        364724
+      ],
+      [
+        368372,
+        370348
+      ],
+      [
+        373996,
+        376048
+      ],
+      [
+        379696,
+        381824
+      ],
+      [
+        385472,
+        386688
+      ],
+      [
+        390336,
+        393376
+      ],
+      [
+        397024,
+        398772
+      ],
+      [
+        402420,
+        406144
+      ],
+      [
+        409792,
+        412604
+      ],
+      [
+        416252,
+        418988
+      ],
+      [
+        422636,
+        425144
+      ],
+      [
+        428792,
+        430464
+      ],
+      [
+        434112,
+        435632
+      ],
+      [
+        439280,
+        440952
+      ],
+      [
+        444600,
+        446120
+      ],
+      [
+        449768,
+        451744
+      ],
+      [
+        455392,
+        458128
+      ],
+      [
+        461776,
+        464816
+      ],
+      [
+        468464,
+        470668
+      ],
+      [
+        474316,
+        476824
+      ],
+      [
+        480472,
+        481688
+      ],
+      [
+        485336,
+        486552
+      ],
+      [
+        490200,
+        491416
+      ],
+      [
+        495064,
+        496280
+      ],
+      [
+        499928,
+        500612
+      ],
+      [
+        504260,
+        505476
+      ],
+      [
+        509124,
+        510340
+      ],
+      [
+        513988,
+        515204
+      ],
+      [
+        518852,
+        520600
+      ],
+      [
+        524248,
+        525692
+      ],
+      [
+        529340,
+        530556
+      ],
+      [
+        534204,
+        535420
+      ],
+      [
+        539068,
+        540284
+      ],
+      [
+        543932,
+        545148
+      ],
+      [
+        548796,
+        550012
+      ]
+    ],
+    "fixed_path": "audio/019/iir_transient_fixed.wav",
+    "matched_path": "audio/019/iir_transient_matched.wav",
+    "fixed_sha256": "58180a687d832268f299ae7aed2d8c0b20bee6163f2e8861be8319130ee63d88",
+    "matched_sha256": "c446d0afe5308aa72d4dd83fd0fe383648035b54e18fc7bc57ec6dad2b2052f4",
+    "fixed_peak": 0.024715047043325184,
+    "listening_normalization": {
+      "input_lufs": -53.44,
+      "input_true_peak_dbtp": -30.68,
+      "gain_db": 25.439999999999998,
+      "output_lufs_estimate": -28.0,
+      "output_true_peak_estimate": -5.240000000000002,
+      "target_lufs": -28.0,
+      "headroom_limited": false
+    },
+    "loudness_normalization_is_offline": true,
+    "declick_changed_samples": 0,
+    "transient_attenuated_samples": 6790,
+    "common_listening_lufs_target": -28.0
+  }
+]

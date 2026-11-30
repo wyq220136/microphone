@@ -1,0 +1,88 @@
+{"stage": "combinations", "candidate": 1, "total": 17, "id": "chain_50fa0527a7", "cer18": 0.1212, "cer19": 0.5195, "mos18": 2.434, "mos19": 1.553, "utility": 0.4726}
+{"stage": "combinations", "candidate": 2, "total": 17, "id": "chain_c406e42aab", "cer18": 0.1364, "cer19": 0.5195, "mos18": 2.447, "mos19": 1.56, "utility": 0.4795}
+{"stage": "combinations", "candidate": 3, "total": 17, "id": "chain_380b73fc8c", "cer18": 0.1364, "cer19": 0.5455, "mos18": 2.445, "mos19": 1.596, "utility": 0.4909}
+{"stage": "combinations", "candidate": 4, "total": 17, "id": "chain_23ed06628c", "cer18": 0.1212, "cer19": 0.5584, "mos18": 2.446, "mos19": 1.558, "utility": 0.4916}
+{"stage": "combinations", "candidate": 5, "total": 17, "id": "chain_ef7d460e0a", "cer18": 0.1364, "cer19": 0.5455, "mos18": 2.426, "mos19": 1.542, "utility": 0.4943}
+{"stage": "combinations", "candidate": 6, "total": 17, "id": "chain_994fffcc9b", "cer18": 0.1212, "cer19": 0.5455, "mos18": 2.424, "mos19": 1.539, "utility": 0.4876}
+{"stage": "combinations", "candidate": 7, "total": 17, "id": "chain_10eb1807ba", "cer18": 0.1212, "cer19": 0.5714, "mos18": 2.425, "mos19": 1.541, "utility": 0.4998}
+{"stage": "combinations", "candidate": 8, "total": 17, "id": "chain_8e6093c8bc", "cer18": 0.1061, "cer19": 0.5065, "mos18": 2.442, "mos19": 1.566, "utility": 0.4586}
+{"stage": "combinations", "candidate": 9, "total": 17, "id": "chain_330f8da978", "cer18": 0.1364, "cer19": 0.5584, "mos18": 2.442, "mos19": 1.554, "utility": 0.4998}
+{"stage": "combinations", "candidate": 10, "total": 17, "id": "chain_0ab9aa482c", "cer18": 0.1364, "cer19": 0.5325, "mos18": 2.44, "mos19": 1.566, "utility": 0.4868}
+{"stage": "combinations", "candidate": 11, "total": 17, "id": "chain_c1d5ac6408", "cer18": 0.1364, "cer19": 0.5584, "mos18": 2.441, "mos19": 1.554, "utility": 0.4999}
+{"stage": "combinations", "candidate": 12, "total": 17, "id": "eq_272601123e", "cer18": 0.1364, "cer19": 0.5584, "mos18": 2.291, "mos19": 1.55, "utility": 0.5062}
+{"stage": "combinations", "candidate": 13, "total": 17, "id": "eq_a2facecb17", "cer18": 0.1212, "cer19": 0.5714, "mos18": 2.357, "mos19": 1.583, "utility": 0.5008}
+{"stage": "combinations", "candidate": 14, "total": 17, "id": "eq_f276a8bf87", "cer18": 0.1212, "cer19": 0.5974, "mos18": 2.197, "mos19": 1.52, "utility": 0.5238}
+{"stage": "combinations", "candidate": 15, "total": 17, "id": "eq_b84e7c4cbf", "cer18": 0.1515, "cer19": 0.6364, "mos18": 2.249, "mos19": 1.533, "utility": 0.5557}
+{"stage": "combinations", "candidate": 16, "total": 17, "id": "eq_db81ec9851", "cer18": 0.1364, "cer19": 0.6364, "mos18": 2.268, "mos19": 1.542, "utility": 0.547}
+{"stage": "combinations", "candidate": 17, "total": 17, "id": "eq_45bdbad247", "cer18": 0.1212, "cer19": 0.5844, "mos18": 2.261, "mos19": 1.536, "utility": 0.5131}
+{
+  "completed_candidates": 143,
+  "top": [
+    {
+      "candidate_id": "compact_cdfdf380ba",
+      "label": "ASR-only Joint EQ gap compaction 0 ms",
+      "kind": "compact",
+      "utility": 0.4193087011788843,
+      "mean_cer": 0.3170995670995671,
+      "cer18": 0.16666666666666666,
+      "cer19": 0.4675324675324675,
+      "mean_sig": 2.8727467010434427,
+      "mean_ovrl": 2.5720249469736283
+    },
+    {
+      "candidate_id": "eq_2fec14a12f",
+      "label": "Actual CER/MOS refinement",
+      "kind": "eq",
+      "utility": 0.44999363726850994,
+      "mean_cer": 0.29978354978354976,
+      "cer18": 0.10606060606060606,
+      "cer19": 0.4935064935064935,
+      "mean_sig": 2.2290555705813575,
+      "mean_ovrl": 2.0156922422946395
+    },
+    {
+      "candidate_id": "compact_ebe56a8e89",
+      "label": "ASR-only Joint EQ gap compaction 4 ms",
+      "kind": "compact",
+      "utility": 0.4566677490716352,
+      "mean_cer": 0.3517316017316017,
+      "cer18": 0.19696969696969696,
+      "cer19": 0.5064935064935064,
+      "mean_sig": 2.830503739064151,
+      "mean_ovrl": 2.546092577435013
+    },
+    {
+      "candidate_id": "chain_8e6093c8bc",
+      "label": "Finite interaction grid: wpe,wiener",
+      "kind": "chain",
+      "utility": 0.4586233365552412,
+      "mean_cer": 0.30627705627705626,
+      "cer18": 0.10606060606060606,
+      "cer19": 0.5064935064935064,
+      "mean_sig": 2.187566635986142,
+      "mean_ovrl": 2.003776357059235
+    },
+    {
+      "candidate_id": "wiener_8e383e72d2",
+      "label": "Joint EQ + Wiener 0.5/-6",
+      "kind": "wiener",
+      "utility": 0.4626063679183897,
+      "mean_cer": 0.31277056277056275,
+      "cer18": 0.10606060606060606,
+      "cer19": 0.5194805194805194,
+      "mean_sig": 2.2320884795206406,
+      "mean_ovrl": 2.0220163917836853
+    },
+    {
+      "candidate_id": "wiener_106a0555bb",
+      "label": "Joint EQ + Wiener 1.5/-6",
+      "kind": "wiener",
+      "utility": 0.4632261847090605,
+      "mean_cer": 0.31385281385281383,
+      "cer18": 0.12121212121212122,
+      "cer19": 0.5064935064935064,
+      "mean_sig": 2.23869994910785,
+      "mean_ovrl": 2.026965779485983
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "status": "complete",
+  "source_files": [
+    18,
+    19
+  ],
+  "confirmed_capture": {
+    "moving_average_samples": 3,
+    "peq_center_hz": 350,
+    "peq_bandwidth_hz": 200,
+    "peq_gain_db": -6
+  },
+  "reference": "018 matches supplied paragraph 1; 019 matches paragraph 2, based on obvious content correspondence; verbatim references saved separately.",
+  "global_grid": {
+    "hp_hz": [
+      0,
+      50,
+      70,
+      100
+    ],
+    "peq_fc_hz": [
+      180,
+      240,
+      300,
+      350,
+      450,
+      550
+    ],
+    "peq_q": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "peq_gain_db": [
+      -6,
+      -3,
+      0,
+      3,
+      6
+    ],
+    "shelf_fc_hz": [
+      1500,
+      2500,
+      3500,
+      4500
+    ],
+    "shelf_gain_db": [
+      0,
+      3,
+      6,
+      9,
+      12
+    ],
+    "presence_fc_hz": [
+      2000,
+      3000,
+      4000
+    ],
+    "presence_gain_db": [
+      0,
+      3,
+      6
+    ],
+    "inverse_ma3_max_boost_db": [
+      0,
+      3,
+      6,
+      9
+    ],
+    "lp_hz": [
+      0,
+      4500,
+      6000,
+      7500
+    ]
+  },
+  "search_policy": "Deduplicate identity filters. Exhaustively enumerate the bounded static EQ grid with a spectral-shape-and-gain-penalty screening objective. Export full grid scores. Validate diverse global candidates and category winners with actual local SenseVoice CER and DNSMOS, then refine joint and category winners. No claim of a mathematical global optimum over all possible audio algorithms or of globally minimal CER over unevaluated grid points.",
+  "families": [
+    "loudness control",
+    "HP/LP",
+    "parametric EQ",
+    "high shelf",
+    "presence EQ",
+    "bounded MA3 inverse compensation",
+    "noise reduction Wiener",
+    "neural GTCRN dry/wet",
+    "speech dynamics compression",
+    "dynamic HF attenuation",
+    "isolated impulse suppression",
+    "gap-edge fades",
+    "short-gap pitch concealment",
+    "ASR-only missing-region compaction"
+  ],
+  "export_policy": "Every fully rendered/model-evaluated candidate exported as PCM24 WAV for both files; screened frequency responses stored as compressed score table and reproducible parameter grid. Listening candidates use -23 LUFS with -1.5 dBTP ceiling; actual achieved levels recorded. Original audio and firmware read-only.",
+  "validity_limits": "019 contains lost content. No EQ or concealment restores the missing words. GT recordings are independent takes, used only as a spectral-shape prior; no PESQ/STOI/SI-SDR. DNSMOS is a model estimate, not human MOS. Both files used for tuning, so results are in-sample and need new-recording validation.",
+  "evaluated_candidate_pairs": 143,
+  "exported_candidate_wavs": 286,
+  "full_validation_unique_wavs": 18,
+  "spectral_figures": 143,
+  "interaction_grid": "16 on/off configurations, 11 new multi-stage plus existing identity/singles; 6 additional voice-body controls"
+}

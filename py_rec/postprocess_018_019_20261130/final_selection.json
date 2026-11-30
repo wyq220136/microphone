@@ -1,0 +1,546 @@
+{
+  "common_balanced_candidate": "eq_2fec14a12f",
+  "common_conservative_candidate": "eq_45bdbad247",
+  "policy": "Balanced: common timeline-preserving, nonsynthetic minimum mean(CER + .04*(4-SIG) + .04*(4-OVRL)) at screening. ASR: lowest measured SenseVoice CER, quality tie-break. Quality: highest screening OVRL while CER <= baseline + .05; excludes compaction and synthetic PLC. Conservative: no additional HP or low PEQ. Scores are in-sample. Full-window quality is reported separately, not conflated with screening.",
+  "by_recording": {
+    "18": {
+      "balanced": {
+        "candidate_id": "eq_2fec14a12f",
+        "recipe": {
+          "kind": "eq",
+          "label": "Actual CER/MOS refinement",
+          "family": "eq_refinement",
+          "eq": {
+            "hp": 100,
+            "peq": {
+              "fc": 180,
+              "q": 2,
+              "gain": -6
+            },
+            "shelf": {
+              "fc": 4500,
+              "gain": 9.0
+            },
+            "presence": {
+              "fc": 2000,
+              "gain": 6.0
+            },
+            "inverse_cap": 9,
+            "lp": 6000
+          },
+          "id": "eq_2fec14a12f"
+        },
+        "cer": 0.10606060606060606,
+        "audio_path": "audio/018/eq_2fec14a12f.wav",
+        "duration_s": 31.63025,
+        "duration_change_s": 0.0,
+        "screening_dnsmos_ovrl": 2.4353721949640916,
+        "full_validation": {
+          "candidate_id": "eq_2fec14a12f",
+          "recording": 18,
+          "paraformer_text": "这次见面杭州冰箱的爱美本来是周末宅酒但待城边超字大厂房定好新家出发在入住的时候而记得来看了看我们带着孩子顺口说了一句给你们安排升级了短套嗯好",
+          "paraformer_cer": 0.3333333333333333,
+          "paraformer_cer_strict": 0.3333333333333333,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "这次见合州滨江的艾美，本来是周末宅酒电台常规操作，大厂房店好闲家出发办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。",
+            "这次见合州滨江的艾美，本来是周末宅酒电台常规操作，大厂房店好闲家出发办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。",
+            "这次见合州滨江的艾美，本来是周末宅酒电台常规操作，大厂房店好闲家出发办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.10606060606060606,
+            0.10606060606060606,
+            0.10606060606060606
+          ],
+          "sensevoice_repeat_cer_min": 0.10606060606060606,
+          "sensevoice_repeat_cer_max": 0.10606060606060606,
+          "dnsmos_sig": 2.731330127710077,
+          "dnsmos_bak": 3.8889234156923433,
+          "dnsmos_ovrl": 2.443640916849551,
+          "dnsmos_windows": 22,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.909946474162015,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 21.875
+        }
+      },
+      "asr": {
+        "candidate_id": "eq_6ee5102795",
+        "recipe": {
+          "kind": "eq",
+          "label": "Actual CER/MOS refinement",
+          "family": "eq_refinement",
+          "eq": {
+            "hp": 100,
+            "peq": {
+              "fc": 180,
+              "q": 2,
+              "gain": -6
+            },
+            "shelf": {
+              "fc": 4500,
+              "gain": 12
+            },
+            "presence": {
+              "fc": 2000,
+              "gain": 6.0
+            },
+            "inverse_cap": 9,
+            "lp": 6000
+          },
+          "id": "eq_6ee5102795"
+        },
+        "cer": 0.10606060606060606,
+        "audio_path": "audio/018/eq_6ee5102795.wav",
+        "duration_s": 31.63025,
+        "duration_change_s": 0.0,
+        "screening_dnsmos_ovrl": 2.4486403505791934,
+        "full_validation": {
+          "candidate_id": "eq_6ee5102795",
+          "recording": 18,
+          "paraformer_text": "这次见杭州冰江的爱美本来是周末宅酒但待城边超字大厂房定好新家出发但入住的时候而记的来看了看我们带着孩子顺口说了一句给你们安排升起了短套嗯好",
+          "paraformer_cer": 0.3181818181818182,
+          "paraformer_cer_strict": 0.3181818181818182,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "这次见合州滨江的艾美，本来是周末宅酒电台常规操作，大厂房店好钱家出发办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。",
+            "这次见合州滨江的艾美，本来是周末宅酒电台常规操作，大厂房店好钱家出发办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。",
+            "这次见合州滨江的艾美，本来是周末宅酒电台常规操作，大厂房店好钱家出发办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.10606060606060606,
+            0.10606060606060606,
+            0.10606060606060606
+          ],
+          "sensevoice_repeat_cer_min": 0.10606060606060606,
+          "sensevoice_repeat_cer_max": 0.10606060606060606,
+          "dnsmos_sig": 2.7422728215776053,
+          "dnsmos_bak": 3.892844570419711,
+          "dnsmos_ovrl": 2.4555566252706895,
+          "dnsmos_windows": 22,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.936195666139776,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 12.328000000008615
+        }
+      },
+      "quality": {
+        "candidate_id": "gtcrn_111fa03835",
+        "recipe": {
+          "kind": "gtcrn",
+          "label": "Joint EQ + GTCRN wet 0.75",
+          "eq": {
+            "hp": 100,
+            "peq": {
+              "fc": 180,
+              "q": 2,
+              "gain": -6
+            },
+            "shelf": {
+              "fc": 4500,
+              "gain": 9.0
+            },
+            "presence": {
+              "fc": 2000,
+              "gain": 6.0
+            },
+            "inverse_cap": 9,
+            "lp": 6000
+          },
+          "wet": 0.75,
+          "id": "gtcrn_111fa03835"
+        },
+        "cer": 0.15151515151515152,
+        "audio_path": "audio/018/gtcrn_111fa03835.wav",
+        "duration_s": 31.63025,
+        "duration_change_s": 0.0,
+        "screening_dnsmos_ovrl": 2.5095611334162555,
+        "full_validation": {
+          "candidate_id": "gtcrn_111fa03835",
+          "recording": 18,
+          "paraformer_text": "这次见面杭州滨江的爱美本来是周末才球但代城边超车大厂房定后先家出发在入住的时候而起的来看了看我们带着孩子是口说了一句给你们安排升起了短套嗯嗯",
+          "paraformer_cer": 0.3787878787878788,
+          "paraformer_cer_strict": 0.3787878787878788,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "这次见杭州滨江的艾美，本来是周末采酒电台常规操作，大厂房店后闲家出花办入住的时候，前台看了看，我们带着孩子试口说了一句，给你们安排升级了个套房。",
+            "这次见杭州滨江的艾美，本来是周末采酒电台常规操作，大厂房店后闲家出花办入住的时候，前台看了看，我们带着孩子试口说了一句，给你们安排升级了个套房。",
+            "这次见杭州滨江的艾美，本来是周末采酒电台常规操作，大厂房店后闲家出花办入住的时候，前台看了看，我们带着孩子试口说了一句，给你们安排升级了个套房。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.15151515151515152,
+            0.15151515151515152,
+            0.15151515151515152
+          ],
+          "sensevoice_repeat_cer_min": 0.15151515151515152,
+          "sensevoice_repeat_cer_max": 0.15151515151515152,
+          "dnsmos_sig": 2.785473065723524,
+          "dnsmos_bak": 3.970040994111748,
+          "dnsmos_ovrl": 2.5170747540936214,
+          "dnsmos_windows": 22,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.910774068398909,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 13.187000000005355
+        }
+      },
+      "conservative": {
+        "candidate_id": "eq_45bdbad247",
+        "recipe": {
+          "kind": "eq",
+          "label": "Conservative HF compensation, no extra low PEQ",
+          "family": "voice_body_control",
+          "eq": {
+            "hp": 0,
+            "peq": null,
+            "shelf": {
+              "fc": 4500,
+              "gain": 6
+            },
+            "presence": {
+              "fc": 2000,
+              "gain": 3
+            },
+            "inverse_cap": 6,
+            "lp": 6000
+          },
+          "id": "eq_45bdbad247"
+        },
+        "cer": 0.12121212121212122,
+        "audio_path": "audio/018/eq_45bdbad247.wav",
+        "duration_s": 31.63025,
+        "duration_change_s": 0.0,
+        "screening_dnsmos_ovrl": 2.2612891369823434,
+        "full_validation": {
+          "candidate_id": "eq_45bdbad247",
+          "recording": 18,
+          "paraformer_text": "这次见面杭州滨江的爱美本来是周末才酒但待城边超字大长房境好行家出发在入住的时候而起的来看了看我们带着孩子顺口说了一句给你们安排升级了反套嗯嗯",
+          "paraformer_cer": 0.3181818181818182,
+          "paraformer_cer_strict": 0.3181818181818182,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "这次见杭州滨江的艾美，本来是周末采酒电台常规操作，大厂房建好钱家出花办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。",
+            "这次见杭州滨江的艾美，本来是周末采酒电台常规操作，大厂房建好钱家出花办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。",
+            "这次见杭州滨江的艾美，本来是周末采酒电台常规操作，大厂房建好钱家出花办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升级了个套房。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.12121212121212122,
+            0.12121212121212122,
+            0.12121212121212122
+          ],
+          "sensevoice_repeat_cer_min": 0.12121212121212122,
+          "sensevoice_repeat_cer_max": 0.12121212121212122,
+          "dnsmos_sig": 2.5207479471556167,
+          "dnsmos_bak": 3.898230529799775,
+          "dnsmos_ovrl": 2.2490848708630926,
+          "dnsmos_windows": 22,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.6842204982584175,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 9.09299999999348
+        }
+      }
+    },
+    "19": {
+      "balanced": {
+        "candidate_id": "eq_2fec14a12f",
+        "recipe": {
+          "kind": "eq",
+          "label": "Actual CER/MOS refinement",
+          "family": "eq_refinement",
+          "eq": {
+            "hp": 100,
+            "peq": {
+              "fc": 180,
+              "q": 2,
+              "gain": -6
+            },
+            "shelf": {
+              "fc": 4500,
+              "gain": 9.0
+            },
+            "presence": {
+              "fc": 2000,
+              "gain": 6.0
+            },
+            "inverse_cap": 9,
+            "lp": 6000
+          },
+          "id": "eq_2fec14a12f"
+        },
+        "cer": 0.4935064935064935,
+        "audio_path": "audio/019/eq_2fec14a12f.wav",
+        "duration_s": 34.4945,
+        "duration_change_s": 0.0,
+        "screening_dnsmos_ovrl": 1.5960122896251872,
+        "full_validation": {
+          "candidate_id": "eq_2fec14a12f",
+          "recording": 19,
+          "paraformer_text": "需要滑动移动还为的手机就话屏下动了我是个双开门防围沙发我就震静了圣了半睛上了一小身于是皇后转了一圈呼我唱了功汗身间重动堂房往来家一路将悄九野花",
+          "paraformer_cer": 0.6753246753246753,
+          "paraformer_cer_strict": 0.6842105263157895,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "十着房中看到房门的手机，电话人惊动了，怎么是个双开门，房门上发，我就震静了这么大的饭边，睡了一天，真的是好站了一后，我插了风了，这前床头大，刚在家一来敲交急眼了，。",
+            "十着房中看到房门的手机，电话人惊动了，怎么是个双开门，房门上发，我就震静了这么大的饭边，睡了一天，真的是好站了一后，我插了风了，这前床头大，刚在家一来敲交急眼了，。",
+            "十着房中看到房门的手机，电话人惊动了，怎么是个双开门，房门上发，我就震静了这么大的饭边，睡了一天，真的是好站了一后，我插了风了，这前床头大，刚在家一来敲交急眼了，。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.4935064935064935,
+            0.4935064935064935,
+            0.4935064935064935
+          ],
+          "sensevoice_repeat_cer_min": 0.4935064935064935,
+          "sensevoice_repeat_cer_max": 0.4935064935064935,
+          "dnsmos_sig": 1.7008959929609904,
+          "dnsmos_bak": 3.4242405058595096,
+          "dnsmos_ovrl": 1.5968032058327042,
+          "dnsmos_windows": 25,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.7486001586914064,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 14.15600000001723
+        }
+      },
+      "asr": {
+        "candidate_id": "compact_cdfdf380ba",
+        "recipe": {
+          "kind": "compact",
+          "label": "ASR-only Joint EQ gap compaction 0 ms",
+          "eq": {
+            "hp": 100,
+            "peq": {
+              "fc": 180,
+              "q": 2,
+              "gain": -6
+            },
+            "shelf": {
+              "fc": 4500,
+              "gain": 9.0
+            },
+            "presence": {
+              "fc": 2000,
+              "gain": 6.0
+            },
+            "inverse_cap": 9,
+            "lp": 6000
+          },
+          "crossfade_ms": 0,
+          "id": "compact_cdfdf380ba"
+        },
+        "cer": 0.4675324675324675,
+        "audio_path": "audio/019/compact_cdfdf380ba.wav",
+        "duration_s": 23.0945,
+        "duration_change_s": -11.4,
+        "screening_dnsmos_ovrl": 2.657697449558712,
+        "full_validation": {
+          "candidate_id": "compact_cdfdf380ba",
+          "recording": 19,
+          "paraformer_text": "徐网络看到防蚊的时候又不能心心动了怎么是个双开门防蚊双开已经震惊了正常作心下一天吃的是很好站备前后以查的工作吃鸡从头逃房就在这里秋秋季野花",
+          "paraformer_cer": 0.7012987012987013,
+          "paraformer_cer_strict": 0.6973684210526315,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "1后看到房问的时，在经心动了，怎么是个收开来，房门烧开，我就震定了这么大的恶天，上了一休真的是好好站了一圈后我杀了帮忙，事情从头大方过来下一万加将近2万。",
+            "1后看到房问的时，在经心动了，怎么是个收开来，房门烧开，我就震定了这么大的恶天，上了一休真的是好好站了一圈后我杀了帮忙，事情从头大方过来下一万加将近2万。",
+            "1后看到房问的时，在经心动了，怎么是个收开来，房门烧开，我就震定了这么大的恶天，上了一休真的是好好站了一圈后我杀了帮忙，事情从头大方过来下一万加将近2万。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.4675324675324675,
+            0.4675324675324675,
+            0.4675324675324675
+          ],
+          "sensevoice_repeat_cer_min": 0.4675324675324675,
+          "sensevoice_repeat_cer_max": 0.4675324675324675,
+          "dnsmos_sig": 2.9592806797463114,
+          "dnsmos_bak": 3.8662934418925246,
+          "dnsmos_ovrl": 2.6503978084867734,
+          "dnsmos_windows": 14,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.8536262341908047,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 5.98499999998603
+        }
+      },
+      "quality": {
+        "candidate_id": "eq_4a4f8f6f36",
+        "recipe": {
+          "id": "eq_4a4f8f6f36",
+          "label": "Global coverage 5",
+          "kind": "eq",
+          "eq": {
+            "hp": 70,
+            "peq": {
+              "fc": 450,
+              "q": 1,
+              "gain": 6
+            },
+            "shelf": {
+              "fc": 2500,
+              "gain": 3
+            },
+            "presence": {
+              "fc": 4000,
+              "gain": 6
+            },
+            "inverse_cap": 6,
+            "lp": 7500
+          },
+          "grid_id": 385275,
+          "spectral_proxy_score": 36.98543217225351
+        },
+        "cer": 0.5844155844155844,
+        "audio_path": "audio/019/eq_4a4f8f6f36.wav",
+        "duration_s": 34.4945,
+        "duration_change_s": 0.0,
+        "screening_dnsmos_ovrl": 1.6396410527884195,
+        "full_validation": {
+          "candidate_id": "eq_4a4f8f6f36",
+          "recording": 19,
+          "paraformer_text": "只要房东不到房门的手机就不能一下公作我诗歌双开门防为沙发画墙看金了圣光在金上一条以间于是皇后唱了一圈后悔我唱了呼汗身间冲重弹徨断来家一路枪悄悄两万",
+          "paraformer_cer": 0.7402597402597403,
+          "paraformer_cer_strict": 0.7763157894736842,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "十着房后看到房门的时机，电话一惊，怎是个双开门，房门上饭，大就看见了这么大的客边睡了一圈的是站了一我了了这头大刚才叫了敲交急了，。",
+            "十着房后看到房门的时机，电话一惊，怎是个双开门，房门上饭，大就看见了这么大的客边睡了一圈的是站了一我了了这头大刚才叫了敲交急了，。",
+            "十着房后看到房门的时机，电话一惊，怎是个双开门，房门上饭，大就看见了这么大的客边睡了一圈的是站了一我了了这头大刚才叫了敲交急了，。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.5844155844155844,
+            0.5844155844155844,
+            0.5844155844155844
+          ],
+          "sensevoice_repeat_cer_min": 0.5844155844155844,
+          "sensevoice_repeat_cer_max": 0.5844155844155844,
+          "dnsmos_sig": 1.7429905276651239,
+          "dnsmos_bak": 3.484354155720543,
+          "dnsmos_ovrl": 1.6435917733744363,
+          "dnsmos_windows": 25,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.6711271476745604,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 14.030999999988126
+        }
+      },
+      "conservative": {
+        "candidate_id": "eq_45bdbad247",
+        "recipe": {
+          "kind": "eq",
+          "label": "Conservative HF compensation, no extra low PEQ",
+          "family": "voice_body_control",
+          "eq": {
+            "hp": 0,
+            "peq": null,
+            "shelf": {
+              "fc": 4500,
+              "gain": 6
+            },
+            "presence": {
+              "fc": 2000,
+              "gain": 3
+            },
+            "inverse_cap": 6,
+            "lp": 6000
+          },
+          "id": "eq_45bdbad247"
+        },
+        "cer": 0.5844155844155844,
+        "audio_path": "audio/019/eq_45bdbad247.wav",
+        "duration_s": 34.4945,
+        "duration_change_s": 0.0,
+        "screening_dnsmos_ovrl": 1.5359122576691957,
+        "full_validation": {
+          "candidate_id": "eq_45bdbad247",
+          "recording": 19,
+          "paraformer_text": "需要房络看到房管的手机就话影响不了我是个双开板成为双开我就看清了上了大心上了一条真于是皇后转了一圈后悔我唱了呼会事情重动堂房过来家一路将将江野望",
+          "paraformer_cer": 0.6233766233766234,
+          "paraformer_cer_strict": 0.6447368421052632,
+          "paraformer_chunk_seconds": 10,
+          "sensevoice_repeat_texts": [
+            "1月房后看到房门的手机，电话一惊了，怎是个双菜门，房门上飞，我就看见了这么大的碎边上了一圈的是站了一后我插了风了这前抽到大，刚才了敲交急眼了，。",
+            "1月房后看到房门的手机，电话一惊了，怎是个双菜门，房门上飞，我就看见了这么大的碎边上了一圈的是站了一后我插了风了这前抽到大，刚才了敲交急眼了，。",
+            "1月房后看到房门的手机，电话一惊了，怎是个双菜门，房门上飞，我就看见了这么大的碎边上了一圈的是站了一后我插了风了这前抽到大，刚才了敲交急眼了，。"
+          ],
+          "sensevoice_repeat_cer": [
+            0.5844155844155844,
+            0.5844155844155844,
+            0.5844155844155844
+          ],
+          "sensevoice_repeat_cer_min": 0.5844155844155844,
+          "sensevoice_repeat_cer_max": 0.5844155844155844,
+          "dnsmos_sig": 1.60605794145697,
+          "dnsmos_bak": 3.36100475301584,
+          "dnsmos_ovrl": 1.5225133089561667,
+          "dnsmos_windows": 25,
+          "dnsmos_stride_seconds": 1,
+          "dnsmos_p808": 2.6059008693695067,
+          "dnsmos_hop_policy": "Microsoft reference int(floor(seconds)-9.01)+1",
+          "seconds": 14.687999999994645
+        }
+      }
+    }
+  },
+  "recommended_copies": [
+    {
+      "path": "recommended/018_balanced.wav",
+      "candidate_id": "eq_2fec14a12f",
+      "recording": 18,
+      "sha256": "601e84166e53e2087393f2f5501b7d88a95796fd3f6e0d65f937fa46d5701f9b"
+    },
+    {
+      "path": "recommended/018_asr.wav",
+      "candidate_id": "eq_6ee5102795",
+      "recording": 18,
+      "sha256": "b8b86f2cdc828c694d45e3fa4cf30804e2cdceca0d5fe023c9cf645850cde4f1"
+    },
+    {
+      "path": "recommended/018_quality.wav",
+      "candidate_id": "gtcrn_111fa03835",
+      "recording": 18,
+      "sha256": "d987bd106255a3d00090257109d993782dc1db761c55e7e7b5702efe7964e6be"
+    },
+    {
+      "path": "recommended/018_conservative.wav",
+      "candidate_id": "eq_45bdbad247",
+      "recording": 18,
+      "sha256": "a18f37598a54947767dd186748fa99e8a4b124714ab96bd0f5ab5537db91534c"
+    },
+    {
+      "path": "recommended/018_input_matched.wav",
+      "candidate_id": "01_loudness_control",
+      "recording": 18,
+      "sha256": "6c86fab92046377c822a5d1b283d464e7dbbca5c0e22c5144bfa2cb51bb64090"
+    },
+    {
+      "path": "recommended/019_balanced.wav",
+      "candidate_id": "eq_2fec14a12f",
+      "recording": 19,
+      "sha256": "d3b1c9834b5aedf645bb0ee3a7661d25f54a7a37faba89ee33bf942f9af0313c"
+    },
+    {
+      "path": "recommended/019_asr.wav",
+      "candidate_id": "compact_cdfdf380ba",
+      "recording": 19,
+      "sha256": "89d2a8d3db0eae2a8845f6852e04f5c190772555ba8356b167fffd2361dbd8b5"
+    },
+    {
+      "path": "recommended/019_quality.wav",
+      "candidate_id": "eq_4a4f8f6f36",
+      "recording": 19,
+      "sha256": "49577b349774d651ec72f0fa3fee419dfce1034ce9967588bd4736883b9f990e"
+    },
+    {
+      "path": "recommended/019_conservative.wav",
+      "candidate_id": "eq_45bdbad247",
+      "recording": 19,
+      "sha256": "ae3d8772d36e80898c796c8570114461b4a5c10ca402149fce13b3a817494a6a"
+    },
+    {
+      "path": "recommended/019_input_matched.wav",
+      "candidate_id": "01_loudness_control",
+      "recording": 19,
+      "sha256": "149d03d2d6ca6c53b496dd29666c3e1776b070093d909a1c6900b16295d095c5"
+    }
+  ]
+}

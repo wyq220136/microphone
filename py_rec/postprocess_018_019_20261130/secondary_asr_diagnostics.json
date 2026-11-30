@@ -1,0 +1,31 @@
+[
+  {
+    "id": "01_loudness_control",
+    "n_samples": 506084,
+    "text": "",
+    "cer": 1.0
+  },
+  {
+    "id": "01_loudness_control",
+    "n_samples": 160000,
+    "text": "这次见面杭州滨江的爱美本来是周末才子",
+    "cer": 0.803030303030303
+  },
+  {
+    "id": "eq_2fec14a12f",
+    "n_samples": 506084,
+    "text": "",
+    "cer": 1.0
+  },
+  {
+    "id": "eq_2fec14a12f",
+    "n_samples": 160000,
+    "text": "这次见面杭州冰箱的爱美本来是周末宅酒",
+    "cer": 0.8181818181818182
+  },
+  {
+    "id": "model_distributed_test_wav",
+    "sr": 16000,
+    "text": "对我做了介绍啊那么我想说的是呢大家如果对我的研究感兴趣呢嗯"
+  }
+]

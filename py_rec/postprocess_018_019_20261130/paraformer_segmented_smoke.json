@@ -1,0 +1,38 @@
+[
+  {
+    "id": "01_loudness_control",
+    "n": 18,
+    "text": "这次见面杭州滨江的爱美本来是周末才子但代长规抽字大长皇帝好行家出发办入住的时候而去的还看了看我们带着孩子顺口说了一句给你们安排升级了反套嗯好",
+    "cer": 0.3181818181818182,
+    "errors": 21,
+    "reference_characters": 66,
+    "hypothesis_characters": 70
+  },
+  {
+    "id": "eq_2fec14a12f",
+    "n": 18,
+    "text": "这次见面杭州冰箱的爱美本来是周末宅酒但待城边超字大厂房定好新家出发在入住的时候而记得来看了看我们带着孩子顺口说了一句给你们安排升级了短套嗯好",
+    "cer": 0.3333333333333333,
+    "errors": 22,
+    "reference_characters": 66,
+    "hypothesis_characters": 70
+  },
+  {
+    "id": "01_loudness_control",
+    "n": 19,
+    "text": "需要房东看到房管的手机无法影响工作我诗歌双开门方文沙发万墙更金光上光在金沙一条青于是皇后串了一圈呼我唱了功话事情重重逃房断来家一路将九九演花",
+    "cer": 0.7792207792207793,
+    "errors": 60,
+    "reference_characters": 77,
+    "hypothesis_characters": 70
+  },
+  {
+    "id": "eq_2fec14a12f",
+    "n": 19,
+    "text": "需要滑动移动还为的手机就话屏下动了我是个双开门防围沙发我就震静了圣了半睛上了一小身于是皇后转了一圈呼我唱了功汗身间重动堂房往来家一路将悄九野花",
+    "cer": 0.6753246753246753,
+    "errors": 52,
+    "reference_characters": 77,
+    "hypothesis_characters": 71
+  }
+]

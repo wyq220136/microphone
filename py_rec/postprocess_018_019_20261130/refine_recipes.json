@@ -1,0 +1,731 @@
+[
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_24bee14610"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_39a80f269b"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_ff516b974e"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_c0cb5c701c"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_2fec14a12f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 6000
+    },
+    "id": "eq_034087af17"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 3,
+      "lp": 6000
+    },
+    "id": "eq_bda1e7782a"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "id": "eq_be4f92aa31"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 12,
+      "lp": 6000
+    },
+    "id": "eq_4a08a19969"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 150.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_f9982f65ab"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_1717ff7561"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_a9728e65e7"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_7217a8b10f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_6ee5102795"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 6000
+    },
+    "id": "eq_523b841c60"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 3,
+      "lp": 6000
+    },
+    "id": "eq_15b5f0e374"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "id": "eq_e06fbe516a"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 12,
+      "lp": 6000
+    },
+    "id": "eq_aaff0f97d7"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 150.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_dccc7be509"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_bc8a5947a1"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9.0
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_d36c98f134"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12.0
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_825798e13b"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6.0
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_077640caff"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3.0
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_39707f302f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "id": "eq_cb5284d199"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 0
+    },
+    "id": "eq_4d8c19ed8d"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 0
+    },
+    "id": "eq_bc164c9d7f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 12,
+      "lp": 0
+    },
+    "id": "eq_5d853fe7ec"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 150.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_bffe84071e"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 240.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_3f41b01328"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_90127bcf07"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12.0
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_affd48f27a"
+  }
+]

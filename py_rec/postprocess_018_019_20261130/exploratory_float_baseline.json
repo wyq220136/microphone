@@ -1,0 +1,52 @@
+{
+  "18": {
+    "text": "这次见杭州滨江的艾美，本来是周末采酒电台常规操作大厂房建好钱家春花办入住的时候，前台看了看我们带着孩子顺口说了一句，给你们安排升值了个套房。",
+    "cer": 0.15151515151515152,
+    "errors": 10,
+    "reference_characters": 66,
+    "hypothesis_characters": 66,
+    "cer_strict": 0.15151515151515152,
+    "normalization": {
+      "input_lufs": -26.63,
+      "input_true_peak_dbtp": -12.4,
+      "gain_db": 3.629999999999999,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -8.770000000000001,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "dnsmos_sig": 2.4774418172249533,
+    "dnsmos_bak": 3.918081775980828,
+    "dnsmos_ovrl": 2.2190404814072564,
+    "dnsmos_windows": 23,
+    "dnsmos_stride_seconds": 1,
+    "asr_seconds": 2.234000000025844,
+    "gap_count": 1,
+    "gap_fraction": 0.0012013815888271512
+  },
+  "19": {
+    "text": "取着而过看到房门的瞬间，电话一惊，怎是个双开门房门上飞在就看见了正大的坐边上了一圈的站了一我了了手到大刚一敲交急电了，。",
+    "cer": 0.6233766233766234,
+    "errors": 48,
+    "reference_characters": 77,
+    "hypothesis_characters": 56,
+    "cer_strict": 0.631578947368421,
+    "normalization": {
+      "input_lufs": -27.41,
+      "input_true_peak_dbtp": -11.66,
+      "gain_db": 4.41,
+      "output_lufs_estimate": -23.0,
+      "output_true_peak_estimate": -7.25,
+      "target_lufs": -23,
+      "headroom_limited": false
+    },
+    "dnsmos_sig": 1.6077712702939984,
+    "dnsmos_bak": 3.36194941068733,
+    "dnsmos_ovrl": 1.5291320681317502,
+    "dnsmos_windows": 26,
+    "dnsmos_stride_seconds": 1,
+    "asr_seconds": 2.437000000005355,
+    "gap_count": 100,
+    "gap_fraction": 0.33048746901679976
+  }
+}

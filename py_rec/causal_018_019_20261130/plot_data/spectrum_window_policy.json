@@ -1,0 +1,20 @@
+{
+  "18": {
+    "total_frames": 1973,
+    "gap_margin_samples": 512,
+    "gapfree_with_margin": 1963,
+    "selected_louder60_frames": 1178,
+    "nfft": 1024,
+    "hop": 256,
+    "analysis_only_delay_alignment": true
+  },
+  "19": {
+    "total_frames": 2152,
+    "gap_margin_samples": 512,
+    "gapfree_with_margin": 620,
+    "selected_louder60_frames": 372,
+    "nfft": 1024,
+    "hop": 256,
+    "analysis_only_delay_alignment": true
+  }
+}

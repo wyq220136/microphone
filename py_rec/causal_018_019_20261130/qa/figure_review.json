@@ -1,0 +1,19 @@
+{
+  "source_preflight": "PASS, no FAIL; warnings reviewed",
+  "panels": {
+    "01a": "Fixed target and all causal magnitudes nearly coincide, no curve clipping; overlapping curves expected and quantified by error panel.",
+    "01b": "Shows all approximation errors; same 120–7000 Hz band used in metadata.",
+    "01c": "Linear FIR delay versus variable IIR/min-phase delay; no uncertainty bars because deterministic curves.",
+    "02a/02b": "Same input windows per recording, anchored PSD; fixed delay aligned for analysis only; all main lobes included in vertical limits.",
+    "03a/03b": "Historical source waveforms and same-gain selective controls; no missing points; direct evidence for two events only.",
+    "03c/03d": "Identical causal analysis highpass, 1 ms RMS; not a perceptual listening metric.",
+    "04a/04b": "All compared methods and both gain policies; no invented CI for two single takes."
+  },
+  "warnings_reviewed": [
+    "PNG 300 dpi previews plus editable SVG/PDF; no journal TIFF requested.",
+    "183 mm width is computed at runtime.",
+    "Random vectors occur exclusively in portable numeric unit checks, never plotted as recorded data.",
+    "All log powers/magnitudes guarded by positive floors."
+  ],
+  "human_listening_test_performed": false
+}

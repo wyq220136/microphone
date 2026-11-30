@@ -1,0 +1,18 @@
+{
+  "说明": "仅用于已录音频的软件模拟，不修改固件。所有 EQ 都追加在已经过固件处理的录音上。",
+  "sample_rate": 16000,
+  "block_size": 76,
+  "block_size_说明": "每次输入的采样点数；状态跨块保留，修改此值不应改变结果。",
+  "target_eq": {"hp": 100, "peq": {"fc": 180, "q": 2, "gain": -6}, "presence": {"fc": 2000, "gain": 6}, "shelf": {"fc": 4500, "gain": 9}, "inverse_cap": 9, "lp": 6000},
+  "target_eq_说明": "复现上一版 balanced 的目标幅频响应：hp/lp 单位 Hz、均二阶；peq/presence 的 fc 是中心频率、q 是品质因数、gain 单位 dB；presence 的 Q 固定为 1；shelf 为高频搁架；inverse_cap 为 3 点滑均补偿的最大目标提升 dB。",
+  "runtime_pre_gain_db": -21,
+  "runtime_pre_gain_db_说明": "所有实时路径统一使用固定预衰减，预留浮点输出转 PCM 的余量；不分析未来音量，不使用整段 AGC。另导出便于试听的整段恒定响度匹配副本，该副本的增益测量是离线步骤。",
+  "fir_linear_taps": 513,
+  "fir_linear_taps_说明": "线性相位 FIR 抽头数；513 点在 16 kHz 下群延迟为 16 ms。抽头越多通常拟合更准但计算量和延迟越大。",
+  "fir_minimum_taps": [257, 513],
+  "fir_minimum_taps_说明": "低延迟最小相位 FIR 的抽头数；不是固定群延迟，实际各频率群延迟和幅度拟合误差另行输出。",
+  "declick": {"threshold_ratio": 10, "minimum_residual": 0.012, "background_ms": 20, "warmup_ms": 50, "maximum_width_samples": 2},
+  "declick_说明": "总共 4 点（0.25 ms）固定延迟的选择性爆点修补：2 点构造中值参考，另 2 点确认事件持续时间。只修补持续 1~2 点、明显偏离 5 点中值且超过过去残差背景 threshold_ratio 倍的异常点；minimum_residual 是归一化 PCM 幅度阈值；background_ms 是残差背景跟踪时常。正常点只延迟，不做中值平滑。maximum_width_samples 当前实现限定为 2。该检测器对辅音可能误判，不能直接当作确定噪声标签。",
+  "transient": {"split_hz": 2200, "threshold_ratio_db": 15, "absolute_floor_dbfs": -30, "baseline_ms": 30, "attack_ms": 0.08, "release_ms": 4, "maximum_event_ms": 3, "maximum_reduction_db": 9},
+  "transient_说明": "因果选择性高频瞬态抑制：高频残差短时幅度超过过去背景和绝对阈值才降低该残差增益；低频支路保留，未触发时两支路精确相加为原信号。split_hz 为分支低通截止，threshold_ratio_db 为突发判据，absolute_floor_dbfs 为最低触发幅度，baseline_ms 为历史背景时常，attack/release 为衰减建立/恢复时常，maximum_event_ms 限制连续抑制时长，maximum_reduction_db 为最大高频削减。不是固定低通，不能保证完全保留所有合法辅音。"
+}

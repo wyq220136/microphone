@@ -1,0 +1,3168 @@
+[
+  {
+    "id": "00_original_exact",
+    "kind": "source",
+    "label": "Original exact PCM32",
+    "family": "control"
+  },
+  {
+    "id": "01_loudness_control",
+    "kind": "gain",
+    "label": "Only loudness matching",
+    "family": "control"
+  },
+  {
+    "id": "eq_8f7793c841",
+    "label": "Best spectral proxy: hp",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 416976,
+    "spectral_proxy_score": 63.66381262066689
+  },
+  {
+    "id": "eq_70de11c888",
+    "label": "Best spectral proxy: peq",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 550,
+        "q": 0.5,
+        "gain": -6
+      },
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 116144,
+    "spectral_proxy_score": 46.52144357852471
+  },
+  {
+    "id": "eq_456571c295",
+    "label": "Best spectral proxy: shelf",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 1344,
+    "spectral_proxy_score": 30.896771798279282
+  },
+  {
+    "id": "eq_aec0e332d5",
+    "label": "Best spectral proxy: presence",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 96,
+    "spectral_proxy_score": 49.760181359361
+  },
+  {
+    "id": "eq_e723231d2c",
+    "label": "Best spectral proxy: inverse_cap",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 0
+    },
+    "grid_id": 12,
+    "spectral_proxy_score": 33.06350421766289
+  },
+  {
+    "id": "eq_e986a96ed9",
+    "label": "Best spectral proxy: lp",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 0,
+    "spectral_proxy_score": 63.87271360285629
+  },
+  {
+    "id": "eq_a365ca9aec",
+    "label": "Best spectral proxy: peq_shelf",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 18480,
+    "spectral_proxy_score": 28.530453794248658
+  },
+  {
+    "id": "eq_d795057c67",
+    "label": "Best spectral proxy: peq_shelf_inverse",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 0
+    },
+    "grid_id": 18268,
+    "spectral_proxy_score": 27.611441157644073
+  },
+  {
+    "id": "eq_7182bcee7c",
+    "label": "Best spectral proxy: full_eq",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 435918,
+    "spectral_proxy_score": 25.197517443706055
+  },
+  {
+    "id": "eq_d8fd68529b",
+    "label": "Global diverse rank 2",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 485422,
+    "spectral_proxy_score": 26.324651756252806
+  },
+  {
+    "id": "eq_a8c45bb08a",
+    "label": "Global diverse rank 3",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 435539,
+    "spectral_proxy_score": 26.52305920733319
+  },
+  {
+    "id": "eq_ab9f7d3dcd",
+    "label": "Global diverse rank 4",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 460670,
+    "spectral_proxy_score": 26.930877493520835
+  },
+  {
+    "id": "eq_9504b9ecdc",
+    "label": "Global diverse rank 5",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 529214,
+    "spectral_proxy_score": 27.147637168300136
+  },
+  {
+    "id": "eq_828e90ceb3",
+    "label": "Global diverse rank 6",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 435775,
+    "spectral_proxy_score": 27.148910144360396
+  },
+  {
+    "id": "eq_cabf8a3ab1",
+    "label": "Global diverse rank 7",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 485438,
+    "spectral_proxy_score": 27.26241365621613
+  },
+  {
+    "id": "eq_b0583a1242",
+    "label": "Global diverse rank 8",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "grid_id": 435914,
+    "spectral_proxy_score": 27.41760562983175
+  },
+  {
+    "id": "eq_d1b09e9c0c",
+    "label": "Global diverse rank 9",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 435934,
+    "spectral_proxy_score": 27.471320422596126
+  },
+  {
+    "id": "eq_f82ca6a800",
+    "label": "Global diverse rank 10",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 298718,
+    "spectral_proxy_score": 27.56485885661858
+  },
+  {
+    "id": "eq_dcca2eae1e",
+    "label": "Global diverse rank 11",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 159167,
+    "spectral_proxy_score": 27.61257355885037
+  },
+  {
+    "id": "eq_379479ac2f",
+    "label": "Global diverse rank 12",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 484751,
+    "spectral_proxy_score": 27.816253610580482
+  },
+  {
+    "id": "eq_47d006bdde",
+    "label": "Global diverse rank 13",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 0.5,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 420686,
+    "spectral_proxy_score": 27.850158039235154
+  },
+  {
+    "id": "eq_8041843443",
+    "label": "Global diverse rank 14",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 298915,
+    "spectral_proxy_score": 27.919003355048527
+  },
+  {
+    "id": "eq_8408596e5a",
+    "label": "Global diverse rank 15",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 371182,
+    "spectral_proxy_score": 28.02789590615804
+  },
+  {
+    "id": "eq_96f4f16980",
+    "label": "Global diverse rank 16",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 371198,
+    "spectral_proxy_score": 28.034443229601806
+  },
+  {
+    "id": "eq_ac0c03b2de",
+    "label": "Global diverse rank 17",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 487374,
+    "spectral_proxy_score": 28.076225142772934
+  },
+  {
+    "id": "eq_1c9317e6f1",
+    "label": "Global diverse rank 18",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 435807,
+    "spectral_proxy_score": 28.09629122751474
+  },
+  {
+    "id": "eq_34f5efca13",
+    "label": "Global diverse rank 19",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 435358,
+    "spectral_proxy_score": 28.17493226304755
+  },
+  {
+    "id": "eq_fdbaf6481c",
+    "label": "Global diverse rank 20",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 550,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 553966,
+    "spectral_proxy_score": 28.203074880548876
+  },
+  {
+    "id": "eq_11359a48fa",
+    "label": "Global coverage 1",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 550,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 267696,
+    "spectral_proxy_score": 49.68615052511161
+  },
+  {
+    "id": "eq_7bdf0a3ee9",
+    "label": "Global coverage 2",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6
+      },
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 509983,
+    "spectral_proxy_score": 31.06857423151718
+  },
+  {
+    "id": "eq_e80f953448",
+    "label": "Global coverage 3",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "grid_id": 460142,
+    "spectral_proxy_score": 37.59942473651787
+  },
+  {
+    "id": "eq_982244c99a",
+    "label": "Global coverage 4",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 350,
+        "q": 0.5,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 1500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 6
+      },
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "grid_id": 70628,
+    "spectral_proxy_score": 53.30530033033945
+  },
+  {
+    "id": "eq_4a4f8f6f36",
+    "label": "Global coverage 5",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 450,
+        "q": 1,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 6,
+      "lp": 7500
+    },
+    "grid_id": 385275,
+    "spectral_proxy_score": 36.98543217225351
+  },
+  {
+    "id": "eq_d9d215c3da",
+    "label": "Global coverage 6",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 6
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 344579,
+    "spectral_proxy_score": 34.91360028277841
+  },
+  {
+    "id": "eq_b04e809cab",
+    "label": "Global coverage 7",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 3,
+      "lp": 7500
+    },
+    "grid_id": 431095,
+    "spectral_proxy_score": 33.54548664751761
+  },
+  {
+    "id": "eq_7f3872d263",
+    "label": "Global coverage 8",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 350,
+        "q": 1,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 3,
+      "lp": 7500
+    },
+    "grid_id": 224647,
+    "spectral_proxy_score": 32.289152504467864
+  },
+  {
+    "id": "eq_8268aa8a07",
+    "label": "Global coverage 9",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 550,
+        "q": 0.5,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": {
+        "fc": 3000,
+        "gain": 6
+      },
+      "inverse_cap": 6,
+      "lp": 0
+    },
+    "grid_id": 538232,
+    "spectral_proxy_score": 34.07073714791844
+  },
+  {
+    "id": "eq_f0addeb05e",
+    "label": "Global coverage 10",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 550,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 7500
+    },
+    "grid_id": 134195,
+    "spectral_proxy_score": 35.870116012478974
+  },
+  {
+    "id": "eq_80ba9f5a07",
+    "label": "Global coverage 11",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 300,
+        "q": 2,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 6
+      },
+      "inverse_cap": 3,
+      "lp": 6000
+    },
+    "grid_id": 206742,
+    "spectral_proxy_score": 52.20129150291414
+  },
+  {
+    "id": "eq_0dc69b0a9a",
+    "label": "Global coverage 12",
+    "kind": "eq",
+    "eq": {
+      "hp": 70,
+      "peq": null,
+      "shelf": {
+        "fc": 3500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6
+      },
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "grid_id": 279028,
+    "spectral_proxy_score": 50.58549656472066
+  },
+  {
+    "id": "eq_0d0bca1a31",
+    "label": "Global coverage 13",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 240,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 7500
+    },
+    "grid_id": 37771,
+    "spectral_proxy_score": 34.10508526152194
+  },
+  {
+    "id": "eq_96be1a57fb",
+    "label": "Global coverage 14",
+    "kind": "eq",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 300,
+        "q": 1,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 1500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "grid_id": 476304,
+    "spectral_proxy_score": 40.29996978087434
+  },
+  {
+    "id": "eq_2b5a022c78",
+    "label": "Global coverage 15",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9
+      },
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "grid_id": 88826,
+    "spectral_proxy_score": 34.40310212903102
+  },
+  {
+    "id": "eq_5159b6a175",
+    "label": "Global coverage 16",
+    "kind": "eq",
+    "eq": {
+      "hp": 50,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": 6
+      },
+      "shelf": {
+        "fc": 2500,
+        "gain": 3
+      },
+      "presence": {
+        "fc": 4000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 7500
+    },
+    "grid_id": 162495,
+    "spectral_proxy_score": 34.7972829402612
+  },
+  {
+    "id": "eq_42e8ca41b7",
+    "label": "Bounded MA3 inverse 3 dB",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "grid_id": 4,
+    "spectral_proxy_score": 50.64233384070368
+  },
+  {
+    "id": "eq_acdea29d6e",
+    "label": "Bounded MA3 inverse 6 dB",
+    "kind": "eq",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": null,
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 0
+    },
+    "grid_id": 8,
+    "spectral_proxy_score": 39.69139518788742
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_23155f0098"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_a8ce44e547"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_a9728e65e7"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 6.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_24bee14610"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_39a80f269b"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_ff516b974e"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_c0cb5c701c"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_2fec14a12f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 6000
+    },
+    "id": "eq_034087af17"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 3,
+      "lp": 6000
+    },
+    "id": "eq_bda1e7782a"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "id": "eq_be4f92aa31"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 12,
+      "lp": 6000
+    },
+    "id": "eq_4a08a19969"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 150.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_f9982f65ab"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_1717ff7561"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3.0
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_7217a8b10f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_6ee5102795"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 0,
+      "lp": 6000
+    },
+    "id": "eq_523b841c60"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 3,
+      "lp": 6000
+    },
+    "id": "eq_15b5f0e374"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "id": "eq_e06fbe516a"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 12,
+      "lp": 6000
+    },
+    "id": "eq_aaff0f97d7"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 150.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_dccc7be509"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 240.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_bc8a5947a1"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 9.0
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_d36c98f134"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12.0
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_825798e13b"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6.0
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_077640caff"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -3.0
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_39707f302f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 3,
+      "lp": 0
+    },
+    "id": "eq_cb5284d199"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 6,
+      "lp": 0
+    },
+    "id": "eq_4d8c19ed8d"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 0
+    },
+    "id": "eq_bc164c9d7f"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 12,
+      "lp": 0
+    },
+    "id": "eq_5d853fe7ec"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 150.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_bffe84071e"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 0,
+      "peq": {
+        "fc": 240.0,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 3500,
+        "gain": 12
+      },
+      "presence": null,
+      "inverse_cap": 0,
+      "lp": 0
+    },
+    "id": "eq_3f41b01328"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_90127bcf07"
+  },
+  {
+    "kind": "eq",
+    "label": "Actual CER/MOS refinement",
+    "family": "eq_refinement",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 12.0
+      },
+      "presence": null,
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_affd48f27a"
+  },
+  {
+    "kind": "fade",
+    "label": "Original + gap-edge fade 2 ms",
+    "eq": {},
+    "fade_ms": 2,
+    "id": "fade_da73340a5c"
+  },
+  {
+    "kind": "fade",
+    "label": "Original + gap-edge fade 4 ms",
+    "eq": {},
+    "fade_ms": 4,
+    "id": "fade_e90da2c7cc"
+  },
+  {
+    "kind": "fade",
+    "label": "Original + gap-edge fade 8 ms",
+    "eq": {},
+    "fade_ms": 8,
+    "id": "fade_08a9ab5a45"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 0.5/-6",
+    "eq": {},
+    "strength": 0.5,
+    "floor_db": -6,
+    "id": "wiener_5aa4666d23"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 0.5/-12",
+    "eq": {},
+    "strength": 0.5,
+    "floor_db": -12,
+    "id": "wiener_59e522c88e"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 1.5/-6",
+    "eq": {},
+    "strength": 1.5,
+    "floor_db": -6,
+    "id": "wiener_45706eb65c"
+  },
+  {
+    "kind": "wiener",
+    "label": "Original + Wiener 1.5/-12",
+    "eq": {},
+    "strength": 1.5,
+    "floor_db": -12,
+    "id": "wiener_96fab183f7"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 0.25",
+    "eq": {},
+    "wet": 0.25,
+    "id": "gtcrn_3a5016e41f"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 0.5",
+    "eq": {},
+    "wet": 0.5,
+    "id": "gtcrn_9fe407749f"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 0.75",
+    "eq": {},
+    "wet": 0.75,
+    "id": "gtcrn_99f79226d9"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Original + GTCRN wet 1.0",
+    "eq": {},
+    "wet": 1.0,
+    "id": "gtcrn_b5d70f96e1"
+  },
+  {
+    "kind": "declick",
+    "label": "Original + isolated impulse removal",
+    "eq": {},
+    "id": "declick_31c1fd84df"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Original gap compaction 0 ms",
+    "eq": {},
+    "crossfade_ms": 0,
+    "id": "compact_256dad48e1"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Original gap compaction 4 ms",
+    "eq": {},
+    "crossfade_ms": 4,
+    "id": "compact_fbabd4b324"
+  },
+  {
+    "kind": "fade",
+    "label": "Joint EQ + gap-edge fade 2 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "fade_ms": 2,
+    "id": "fade_fdf8f80832"
+  },
+  {
+    "kind": "fade",
+    "label": "Joint EQ + gap-edge fade 4 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "fade_ms": 4,
+    "id": "fade_b7e82281dc"
+  },
+  {
+    "kind": "fade",
+    "label": "Joint EQ + gap-edge fade 8 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "fade_ms": 8,
+    "id": "fade_5e96213ed2"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 0.5/-6",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 0.5,
+    "floor_db": -6,
+    "id": "wiener_8e383e72d2"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 0.5/-12",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 0.5,
+    "floor_db": -12,
+    "id": "wiener_84dad52ee1"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 1.5/-6",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 1.5,
+    "floor_db": -6,
+    "id": "wiener_106a0555bb"
+  },
+  {
+    "kind": "wiener",
+    "label": "Joint EQ + Wiener 1.5/-12",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "strength": 1.5,
+    "floor_db": -12,
+    "id": "wiener_edc6a2ec08"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 0.25",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 0.25,
+    "id": "gtcrn_ce5111417f"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 0.5,
+    "id": "gtcrn_431f437c02"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 0.75",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 0.75,
+    "id": "gtcrn_111fa03835"
+  },
+  {
+    "kind": "gtcrn",
+    "label": "Joint EQ + GTCRN wet 1.0",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "wet": 1.0,
+    "id": "gtcrn_dbc407bda2"
+  },
+  {
+    "kind": "declick",
+    "label": "Joint EQ + isolated impulse removal",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "declick_939eeb2641"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Joint EQ gap compaction 0 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "crossfade_ms": 0,
+    "id": "compact_cdfdf380ba"
+  },
+  {
+    "kind": "compact",
+    "label": "ASR-only Joint EQ gap compaction 4 ms",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "crossfade_ms": 4,
+    "id": "compact_ebe56a8e89"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 1.5/-30",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 1.5,
+    "threshold": -30,
+    "id": "compress_c0ecf65754"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 1.5/-24",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 1.5,
+    "threshold": -24,
+    "id": "compress_7695e093bc"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 2.0/-30",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 2.0,
+    "threshold": -30,
+    "id": "compress_392be3ce4a"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 2.0/-24",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 2.0,
+    "threshold": -24,
+    "id": "compress_2d25df93f0"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 3.0/-30",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 3.0,
+    "threshold": -30,
+    "id": "compress_45a86c9128"
+  },
+  {
+    "kind": "compress",
+    "label": "Joint EQ + compression 3.0/-24",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "ratio": 3.0,
+    "threshold": -24,
+    "id": "compress_e6c8baaa91"
+  },
+  {
+    "kind": "deess",
+    "label": "Joint EQ + HF dynamics 0.25",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "amount": 0.25,
+    "id": "deess_293c6db098"
+  },
+  {
+    "kind": "deess",
+    "label": "Joint EQ + HF dynamics 0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "amount": 0.5,
+    "id": "deess_28ea6118cc"
+  },
+  {
+    "kind": "deess",
+    "label": "Joint EQ + HF dynamics 0.75",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "amount": 0.75,
+    "id": "deess_93e9ef9561"
+  },
+  {
+    "kind": "plc",
+    "label": "Synthetic short-gap pitch concealment <= 40 ms",
+    "eq": {},
+    "max_ms": 40,
+    "fade_ms": 2,
+    "id": "plc_7b089a8b86"
+  },
+  {
+    "kind": "plc",
+    "label": "Synthetic short-gap pitch concealment <= 80 ms",
+    "eq": {},
+    "max_ms": 80,
+    "fade_ms": 2,
+    "id": "plc_2151d8457f"
+  },
+  {
+    "kind": "plc",
+    "label": "Synthetic short-gap pitch concealment <= 120 ms",
+    "eq": {},
+    "max_ms": 120,
+    "fade_ms": 2,
+    "id": "plc_de5c772207"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 3/2/0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 3,
+    "delay": 2,
+    "wet": 0.5,
+    "id": "wpe_96411e7f51"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 5/3/0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 5,
+    "delay": 3,
+    "wet": 0.5,
+    "id": "wpe_9f029a02a1"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 5/3/1.0",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 5,
+    "delay": 3,
+    "wet": 1.0,
+    "id": "wpe_877f97b87a"
+  },
+  {
+    "kind": "wpe",
+    "label": "Joint EQ + WPE 8/3/0.5",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "taps": 8,
+    "delay": 3,
+    "wet": 0.5,
+    "id": "wpe_da2cde2687"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_50fa0527a7"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wiener,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_c406e42aab"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wiener,compress",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_380b73fc8c"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wiener,compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_23ed06628c"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_ef7d460e0a"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,compress",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_994fffcc9b"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_10eb1807ba"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_8e6093c8bc"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_330f8da978"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener,compress",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_0ab9aa482c"
+  },
+  {
+    "kind": "chain",
+    "label": "Finite interaction grid: wpe,wiener,compress,fade",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 180,
+        "q": 2,
+        "gain": -6
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "steps": [
+      {
+        "kind": "wpe",
+        "taps": 3,
+        "delay": 2,
+        "wet": 0.5
+      },
+      {
+        "kind": "wiener",
+        "strength": 0.5,
+        "floor_db": -6
+      },
+      {
+        "kind": "compress",
+        "ratio": 1.5,
+        "threshold": -24
+      },
+      {
+        "kind": "fade",
+        "fade_ms": 2
+      }
+    ],
+    "family": "interaction_grid",
+    "id": "chain_c1d5ac6408"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": null,
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_272601123e"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 350,
+        "q": 1.75,
+        "gain": 3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_a2facecb17"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 350,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_f276a8bf87"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 450,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_b84e7c4cbf"
+  },
+  {
+    "kind": "eq",
+    "label": "Voice-body control: protect low main lobe",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 100,
+      "peq": {
+        "fc": 550,
+        "q": 2,
+        "gain": -3
+      },
+      "shelf": {
+        "fc": 4500,
+        "gain": 9.0
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 6.0
+      },
+      "inverse_cap": 9,
+      "lp": 6000
+    },
+    "id": "eq_db81ec9851"
+  },
+  {
+    "kind": "eq",
+    "label": "Conservative HF compensation, no extra low PEQ",
+    "family": "voice_body_control",
+    "eq": {
+      "hp": 0,
+      "peq": null,
+      "shelf": {
+        "fc": 4500,
+        "gain": 6
+      },
+      "presence": {
+        "fc": 2000,
+        "gain": 3
+      },
+      "inverse_cap": 6,
+      "lp": 6000
+    },
+    "id": "eq_45bdbad247"
+  }
+]

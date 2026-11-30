@@ -5,6 +5,12 @@
 #include "cfg.h"
 
 namespace {
+int32_t clipPcm24(float sample) {
+  if (sample > 8388607.0f) return 8388607;
+  if (sample < -8388608.0f) return -8388608;
+  return static_cast<int32_t>(sample);
+}
+
 struct PeqCoefficients {
   float b0, b1, b2, a1, a2;
 };
@@ -38,6 +44,12 @@ void AudioProcessor::reset() {
   }
   peqState_[0] = 0.0f;
   peqState_[1] = 0.0f;
+  causalFilter_.reset();
+  for (int32_t &sample : movingAverageHistory_) {
+    sample = 0;
+  }
+  movingAveragePosition_ = 0;
+  movingAverageSum_ = 0;
   for (int32_t &sample : filterHistory_) {
     sample = 0;
   }
@@ -45,29 +57,34 @@ void AudioProcessor::reset() {
 }
 
 // 将 I2S 左对齐原始值缩放为 24 位样本后进行一阶 DC 阻断。
-int32_t AudioProcessor::processRawSample(int32_t raw) {
+float AudioProcessor::processRawSample(int32_t raw) {
   const int32_t scaled = raw >> AudioConfig::RAW_SHIFT;
   const int64_t filtered = static_cast<int64_t>(scaled) - previousInput_ +
       (previousOutput_ - (previousOutput_ >> AudioConfig::DC_BLOCK_SHIFT));
   previousInput_ = scaled;
 
-  if (AudioConfig::ENABLE_CAVITY_EQ) {
-    // PCM24 输入的 DC 中间值可用 int32_t 容纳；避免在预衰减/EQ 前削波。
-    previousOutput_ = static_cast<int32_t>(filtered);
-    return applyCavityEq(previousOutput_);
-  }
-
-  if (filtered > 8388607) {
+  const bool needsFloatHeadroom=AudioConfig::ENABLE_CAVITY_EQ ||
+      AudioConfig::CAUSAL_EQ_MODE!=0 || AudioConfig::ENABLE_TRANSIENT_SUPPRESSION;
+  if (needsFloatHeadroom) {
+    // 所有 EQ 完成后才转回 PCM24，避免中间级先削波或多次量化。
+    previousOutput_=static_cast<int32_t>(filtered);
+  } else if (filtered > 8388607) {
     previousOutput_ = 8388607;
   } else if (filtered < -8388608) {
     previousOutput_ = -8388608;
   } else {
     previousOutput_ = static_cast<int32_t>(filtered);
   }
-  return previousOutput_;
+  float sample=static_cast<float>(previousOutput_);
+  if (AudioConfig::ENABLE_TRANSIENT_SUPPRESSION) {
+    sample=8388608.0f*causalFilter_.suppressTransient(sample/8388608.0f);
+  }
+  if (AudioConfig::CAUSAL_EQ_MODE!=0) sample*=AudioConfig::CAUSAL_EQ_PRE_GAIN;
+  if (AudioConfig::ENABLE_CAVITY_EQ) sample=applyCavityEq(sample);
+  return sample;
 }
 
-int32_t AudioProcessor::applyCavityEq(int32_t input) {
+float AudioProcessor::applyCavityEq(float input) {
   // 16 kHz，行格式为 b0, b1, b2, a1, a2（a0=1）。
   // 对应试听 strong_both：70 Hz HP2、1.5 kHz +3 dB 高架、
   // 50 Hz HP4（两个二阶节）、3 kHz +6 dB 高架；高架斜率 S=1。
@@ -83,7 +100,7 @@ int32_t AudioProcessor::applyCavityEq(int32_t input) {
       {1.529673716654436f, -0.991109008783589f, 0.377499291051119f,
        -0.268258973596950f, 0.184322972518916f},
   };
-  float sample = static_cast<float>(input) * AudioConfig::CAVITY_EQ_PRE_GAIN;
+  float sample = input * AudioConfig::CAVITY_EQ_PRE_GAIN;
   for (size_t i = 0; i < EQ_SECTION_COUNT; ++i) {
     const float *c = sos[i];
     float *state = eqState_[i];
@@ -98,9 +115,20 @@ int32_t AudioProcessor::applyCavityEq(int32_t input) {
     peqState_[1] = kCavityPeq.b2 * sample - kCavityPeq.a2 * value;
     sample = value;
   }
-  if (sample > 8388607.0f) return 8388607;
-  if (sample < -8388608.0f) return -8388608;
-  return static_cast<int32_t>(sample);
+  return sample;
+}
+
+// 每点只移除窗口最旧值、加入当前值，计算量不随窗口长度增长。
+// 64 位滚动和避免 PCM24 多点累加溢出；平均值保持在输入的 PCM24 范围内。
+int32_t AudioProcessor::movingAverageFilter(int32_t input) {
+  movingAverageSum_ -= movingAverageHistory_[movingAveragePosition_];
+  movingAverageHistory_[movingAveragePosition_] = input;
+  movingAverageSum_ += input;
+  movingAveragePosition_ =
+      (movingAveragePosition_ + 1) % AudioConfig::MOVING_AVERAGE_WINDOW_SAMPLES;
+  return static_cast<int32_t>(
+      movingAverageSum_ /
+      static_cast<int64_t>(AudioConfig::MOVING_AVERAGE_WINDOW_SAMPLES));
 }
 
 // 对最近五个 24 位输入点做 [1, 4, 6, 4, 1] / 16 加权平均。
@@ -121,8 +149,8 @@ int32_t AudioProcessor::antiAliasFilter(int32_t input) {
   return static_cast<int32_t>(value);
 }
 
-// 倍率1：逐点转换、去直流和可选 EQ，不经过降采样 FIR。
-// 倍率2：每个输入点都更新FIR，输出每组中最后一个滤波值，保持原算法。
+// 采集率下完成全部因果 DSP 后再转 PCM24；状态跨包保存，不改变输出点数。
+// 倍率2时再经过原抗混叠 FIR，并输出每组最后一个值。
 void AudioProcessor::convertToPcm24(const int32_t *input, size_t inputSamples,
                                     int32_t *output, size_t outputCapacity) {
   if (input == nullptr || output == nullptr) return;
@@ -134,7 +162,13 @@ void AudioProcessor::convertToPcm24(const int32_t *input, size_t inputSamples,
     int32_t sample = 0;
     // 只访问当前完整输入组；倍率1的最后一帧不再多读一个样本。
     for (size_t j = 0; j < AudioConfig::DECIMATION_FACTOR; ++j) {
-      sample = processRawSample(input[inputIndex + j]);
+      float processed = processRawSample(input[inputIndex + j]);
+      if (AudioConfig::ENABLE_MOVING_AVERAGE &&
+          AudioConfig::MOVING_AVERAGE_WINDOW_SAMPLES > 1) {
+        processed = static_cast<float>(movingAverageFilter(clipPcm24(processed)));
+      }
+      processed=causalFilter_.equalize(processed);
+      sample=clipPcm24(processed);
       if (AudioConfig::DECIMATION_FACTOR > 1) {
         sample = antiAliasFilter(sample);
       }
