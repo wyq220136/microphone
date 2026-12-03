@@ -78,9 +78,9 @@ constexpr float CAVITY_EQ_PRE_GAIN = 0.2511886432f;
 // 带宽为半增益（当前 -3 dB）两频点间距，不是矩形截止范围。
 // ENABLE_CAVITY_PEQ=false 仅旁路 PEQ；总开关关闭时也会旁路 PEQ。
 constexpr bool ENABLE_CAVITY_PEQ = true;
-constexpr float CAVITY_PEQ_CENTER_HZ = 350.0f;
-constexpr float CAVITY_PEQ_BANDWIDTH_HZ = 200.0f;
-constexpr float CAVITY_PEQ_GAIN_DB = -6.0f;
+constexpr float CAVITY_PEQ_CENTER_HZ = 500.0f;
+constexpr float CAVITY_PEQ_BANDWIDTH_HZ = 300.0f;
+constexpr float CAVITY_PEQ_GAIN_DB = -10.0f;
 static_assert(CAVITY_PEQ_CENTER_HZ > 0.0f &&
                   CAVITY_PEQ_CENTER_HZ < I2SConfig::CAPTURE_SAMPLE_RATE / 2.0f,
               "PEQ center must be between zero and capture Nyquist");
