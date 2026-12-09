@@ -1,0 +1,153 @@
+{
+  "mapping": [
+    {
+      "audio_filename": "05_baseline.wav",
+      "response_image": "figures/filter_response/05_baseline.png",
+      "response_csv": "figures/filter_response/05_baseline.csv",
+      "legend": "05_baseline.wav",
+      "color": "#202c35",
+      "linestyle": "--",
+      "peq": {
+        "center_hz": 180.0,
+        "q": 2.0,
+        "gain_db": -6.0
+      }
+    },
+    {
+      "audio_filename": "05_180Hz_Q1_minus6dB.wav",
+      "response_image": "figures/filter_response/05_180Hz_Q1_minus6dB.png",
+      "response_csv": "figures/filter_response/05_180Hz_Q1_minus6dB.csv",
+      "legend": "05_180Hz_Q1_minus6dB.wav",
+      "color": "#0072b2",
+      "linestyle": "-",
+      "peq": {
+        "center_hz": 180.0,
+        "q": 1.0,
+        "gain_db": -6.0
+      }
+    },
+    {
+      "audio_filename": "05_180Hz_Q1_minus9dB.wav",
+      "response_image": "figures/filter_response/05_180Hz_Q1_minus9dB.png",
+      "response_csv": "figures/filter_response/05_180Hz_Q1_minus9dB.csv",
+      "legend": "05_180Hz_Q1_minus9dB.wav",
+      "color": "#d55e00",
+      "linestyle": "-.",
+      "peq": {
+        "center_hz": 180.0,
+        "q": 1.0,
+        "gain_db": -9.0
+      }
+    },
+    {
+      "audio_filename": "05_200Hz_Q1_minus6dB.wav",
+      "response_image": "figures/filter_response/05_200Hz_Q1_minus6dB.png",
+      "response_csv": "figures/filter_response/05_200Hz_Q1_minus6dB.csv",
+      "legend": "05_200Hz_Q1_minus6dB.wav",
+      "color": "#009e73",
+      "linestyle": "-",
+      "peq": {
+        "center_hz": 200.0,
+        "q": 1.0,
+        "gain_db": -6.0
+      }
+    },
+    {
+      "audio_filename": "05_200Hz_Q1_minus9dB.wav",
+      "response_image": "figures/filter_response/05_200Hz_Q1_minus9dB.png",
+      "response_csv": "figures/filter_response/05_200Hz_Q1_minus9dB.csv",
+      "legend": "05_200Hz_Q1_minus9dB.wav",
+      "color": "#8b4bb2",
+      "linestyle": ":",
+      "peq": {
+        "center_hz": 200.0,
+        "q": 1.0,
+        "gain_db": -9.0
+      }
+    },
+    {
+      "audio_filename": "06_baseline.wav",
+      "response_image": "figures/filter_response/06_baseline.png",
+      "response_csv": "figures/filter_response/06_baseline.csv",
+      "legend": "06_baseline.wav",
+      "color": "#202c35",
+      "linestyle": "--",
+      "peq": {
+        "center_hz": 180.0,
+        "q": 2.0,
+        "gain_db": -6.0
+      }
+    },
+    {
+      "audio_filename": "06_180Hz_Q1_minus6dB.wav",
+      "response_image": "figures/filter_response/06_180Hz_Q1_minus6dB.png",
+      "response_csv": "figures/filter_response/06_180Hz_Q1_minus6dB.csv",
+      "legend": "06_180Hz_Q1_minus6dB.wav",
+      "color": "#0072b2",
+      "linestyle": "-",
+      "peq": {
+        "center_hz": 180.0,
+        "q": 1.0,
+        "gain_db": -6.0
+      }
+    },
+    {
+      "audio_filename": "06_180Hz_Q1_minus9dB.wav",
+      "response_image": "figures/filter_response/06_180Hz_Q1_minus9dB.png",
+      "response_csv": "figures/filter_response/06_180Hz_Q1_minus9dB.csv",
+      "legend": "06_180Hz_Q1_minus9dB.wav",
+      "color": "#d55e00",
+      "linestyle": "-.",
+      "peq": {
+        "center_hz": 180.0,
+        "q": 1.0,
+        "gain_db": -9.0
+      }
+    },
+    {
+      "audio_filename": "06_200Hz_Q1_minus6dB.wav",
+      "response_image": "figures/filter_response/06_200Hz_Q1_minus6dB.png",
+      "response_csv": "figures/filter_response/06_200Hz_Q1_minus6dB.csv",
+      "legend": "06_200Hz_Q1_minus6dB.wav",
+      "color": "#009e73",
+      "linestyle": "-",
+      "peq": {
+        "center_hz": 200.0,
+        "q": 1.0,
+        "gain_db": -6.0
+      }
+    },
+    {
+      "audio_filename": "06_200Hz_Q1_minus9dB.wav",
+      "response_image": "figures/filter_response/06_200Hz_Q1_minus9dB.png",
+      "response_csv": "figures/filter_response/06_200Hz_Q1_minus9dB.csv",
+      "legend": "06_200Hz_Q1_minus9dB.wav",
+      "color": "#8b4bb2",
+      "linestyle": ":",
+      "peq": {
+        "center_hz": 200.0,
+        "q": 1.0,
+        "gain_db": -9.0
+      }
+    }
+  ],
+  "spectrum_input": "original_level/*.wav",
+  "spectrum_method": {
+    "method": "Welch",
+    "fs": 16000,
+    "nperseg": 2048,
+    "noverlap": 1536,
+    "window": "hann",
+    "detrend": "constant",
+    "scaling": "density",
+    "average": "mean",
+    "whole_recording": true,
+    "individual_normalization": false
+  },
+  "spectrum_images": [
+    "figures/spectrum/05_all_methods_spectrum.png",
+    "figures/spectrum/06_all_methods_spectrum.png",
+    "figures/spectrum/all_methods_spectrum.png"
+  ],
+  "audio_and_firmware_unchanged": true
+}

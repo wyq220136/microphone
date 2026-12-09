@@ -4,14 +4,14 @@
 `ESP32S3-ICS` 仅用于兼容既有电脑端配置，不代表目标芯片型号。
 
 固件从 ICS-43434 以 16 kHz、32 位 I2S 槽采集。当前`DECIMATION_FACTOR=1`，
-逐点转换、去直流、可选瞬态抑制、预衰减、腔体 EQ 和因果均衡后输出
+逐点转换、去直流、可选瞬态抑制、预衰减、腔体 EQ、原因果均衡和 tonal_v4 后输出
 16 kHz、单声道、PCM24，再打包发送；默认不经过滑动平均或降采样 FIR。
 倍率改回`2`时保留原五抽头低通和2:1降采样路径，输出采样率为I2S采样率的一半。
 
 腔体 EQ 默认启用，对应 `strong_both` 试听方案：70 Hz 二阶 Butterworth 高通、
 50 Hz 四阶 Butterworth 高通，以及 1.5 kHz +3 dB / 3 kHz +6 dB 两级高架（S=1）。
-高架之后增加 350 Hz PEQ，当前带宽 200 Hz、中心削减 -6 dB。
-带宽指半增益（-3 dB）两频点间距。
+高架之后增加 500 Hz PEQ，当前带宽 300 Hz、中心削减 -10 dB。
+带宽指半增益（-5 dB）两频点间距。
 共六个二阶节逐点运行，状态跨数据包保留，仅在新录音开始时重置，不需要整段缓存。
 PEQ 系数仅在启动时计算一次，额外状态占 8 字节；逐采样路径无动态内存分配。
 `cfg.h` 中 `AudioConfig::ENABLE_CAVITY_EQ=false` 关闭腔体 EQ；
@@ -20,19 +20,22 @@ PEQ 系数仅在启动时计算一次，额外状态占 8 字节；逐采样路�
 分别调整中心频率、带宽和增益，修改后重新编译；增益范围为 -24 至 0 dB。
 `CAVITY_EQ_PRE_GAIN=0.2511886432f` 为固定 -12 dB 预衰减，给最高 +9 dB 提升留出余量，
 新增因果均衡启用时还会提前施加 -9 dB 预衰减，两者合计 -21 dB。
+最新 tonal_v4 还在其自身输入处施加固定 -4 dB 余量，默认共 -25 dB 固定预衰减。
+这些预衰减之外还叠加频率相关的 EQ 增益。
 仅在全部均衡完成后转换到 PCM24 时限幅，不做整段 LUFS 匹配。
 系数针对 16 kHz I2S 采集，EQ 位于可选降采样之前；改变采集率须重新设计系数或关闭 EQ。
 
 新增发送前均衡默认 `SINGLEMIC_CAUSAL_EQ_MODE=1`，采用五个实时双二阶 IIR：
-100 Hz 二阶高通、180 Hz/Q2/-6 dB PEQ、2 kHz/Q1/+6 dB 峰值增强、
-4.5 kHz/+9 dB 高频搁架、6 kHz 二阶低通。原有腔体 EQ/350 Hz PEQ 保留。
+100 Hz 二阶高通、180 Hz/Q2/-6 dB PEQ、2 kHz/Q1/+3 dB 峰值增强、
+4.5 kHz/+6 dB 高频搁架、6 kHz 二阶低通。原有腔体 EQ/500 Hz PEQ 保留。
+为减轻高频瞬态突出，2 kHz 峰值和高频搁架均较原配置降低 3 dB。
 在 `cfg.h` 的中文参数区调整频点、Q、增益和预衰减；IIR 系数仅启动时计算。
 
 `SINGLEMIC_CAUSAL_EQ_MODE` 的可选值：
 
 | 值 | 实现 |
 | --- | --- |
-| 0 | 旁路新增均衡及其额外预衰减；原腔体 EQ 独立保留 |
+| 0 | 旁路这一级均衡及其 -9 dB 预衰减；腔体 EQ 和 tonal_v4 独立控制 |
 | 1 | 默认五个双二阶 IIR，无需前视，群延迟随频率变化 |
 | 2 | 257 点最小相位设计 FIR |
 | 3 | 513 点最小相位设计 FIR |
@@ -61,9 +64,55 @@ IIR 模式只需修改配置并重新编译，不需要运行生成器。
 新录音开始时补零重置，开头不足一个窗口时仍除以完整窗口长度。
 在 `cfg.h` 的中文参数区修改 `ENABLE_MOVING_AVERAGE` 开关和
 `MOVING_AVERAGE_WINDOW_SAMPLES` 窗口长度（1–64 点，1 点等同旁路），修改后重新编译。
-同时关闭新增均衡、瞬态抑制、腔体 EQ 和滑动平均可恢复原 DC 转换路径。
+同时关闭新增均衡、tonal_v4、瞬态抑制、腔体 EQ 和滑动平均可恢复原 DC 转换路径。
 16 kHz 下，4/5 点窗口的群延迟约为 0.094/0.125 ms，首个频谱零点分别为 4/3.2 kHz；
 它会削弱高频瞬态，也会削弱语音高频细节，与高架增强的叠加效果需通过录音比较。
+
+## 最新 tonal_v4 试听方案
+
+`SINGLEMIC_ENABLE_TONAL_V4=1` 默认启用最新上位机试听方案。
+它串联在原有均衡之后、最终 PCM24 限幅之前，使用与
+`real_1207/processed_tonal_v4_20261208` 相同的六个 float32 二阶节和顺序：
+
+| 顺序 | 新追加的处理 |
+| --- | --- |
+| 输入余量 | 固定 -4 dB，整条 v4 链只施加一次 |
+| 1 | 50 Hz / -4 dB 低架，S=1；50 Hz 处 -2 dB |
+| 2 | 70.711814 Hz / Q1.414009 / -12 dB PEQ；50–100 Hz 为半增益边界 |
+| 3–4 | 原 -18 dB 低频补偿的四阶 IIR，沿用已试听的精确拟合系数 |
+| 5 | 875.399554 Hz / Q1.904755 / +18 dB PEQ；约 678–1127 Hz 为半增益边界 |
+| 6 | 4 kHz / -6 dB 高频高架，S=1 |
+
+这里列出的增益是各独立级的参数，实际总响应为所有级的串联结果。
+v4 不追加 100 Hz 高通或 6 kHz 低通；原均衡中的 HP100/LP6000 保留，
+因为上位机处理的 raw 已包含它们。默认共 17 个二阶节，另有一阶 DC 阻断。
+不能用 v4 的六节替换原均衡，否则无法复现试听版的整体响应。
+
+实现为转置直接 II 型，逐点因果处理，无前视或整段缓存；
+新增滤波状态 48 字节、每秒约 49.6 万次乘法（16 kHz），采样循环无三角函数、
+幂函数和动态分配。状态跨包保存，`AudioProcessor::reset()` 在新录音开始时清零。
+全程保留浮点直到最终 PCM24 量化；不对每段音频单独归一化。
+相对“先保存 PCM24 再上位机处理”，固件省掉一次中间量化；
+固定余量使用 float32，因此与离线 WAV 存在极小的舍入差异。
+
+设置 `SINGLEMIC_ENABLE_TONAL_V4=0` 可恢复加入 v4 前的处理链。
+原 `SINGLEMIC_CAUSAL_EQ_MODE` 仍只控制原五节均衡及其替代 FIR。
+精确系数位于 `tonal_v4_coefficients.h`，生成源和试听参数归档在
+`tools/tonal_v4_reference.json`。使用下列命令再生/校验和验证；
+不依赖外部录音也可运行前两项验证：
+
+```powershell
+python singlemic/tools/generate_tonal_v4.py --check
+python singlemic/tools/verify_tonal_v4.py
+python singlemic/tools/verify_tonal_v4.py --recordings D:/HomeGuard/real_1207
+python singlemic/tools/verify_causal_firmware.py
+```
+
+v4 验证编译实际 C++ DSP，检查系数、SciPy 一致性、稳定性、跨包状态、
+同实例重置、因果性、旁路、容量保护和原 EQ 后的实际接入位置。
+指定录音目录后还逐段对比此前 10 个 v4 WAV，并核对输入及参考文件哈希。
+原模式 0–4 回归在关闭 v4 的隔离构建中运行，避免改变旧旁路测试的含义。
+ESP32 发布编译仍使用下文 `build-release.ps1`，主机验证不替代板上录音验证。
 
 传输层可在编译时选择：
 
@@ -83,7 +132,9 @@ singlemic/
 ├── I2SSampler.h/.cpp             I2S采集
 ├── causal_audio_filter.h/.cpp    发送前因果 IIR/FIR、可选高频瞬态抑制
 ├── causal_fir_coefficients.h     FIR 系数及配置一致性检查
-├── tools/                       FIR 系数生成器及主机 DSP 验证
+├── tonal_v4_filter.h             最新试听方案的六节因果 IIR 与 -4 dB 余量
+├── tonal_v4_coefficients.h       与上位机 v4 对应的精确 float32 系数
+├── tools/                       FIR/v4 系数生成器、试听参数归档及主机 DSP 验证
 ├── audio_processor.h/.cpp        PCM24 DSP与降采样
 ├── packet_protocol.h/.cpp        公共包头、CRC与无损压缩
 ├── active_transport.h            编译时传输选择
@@ -179,6 +230,7 @@ ICS-43434
   -> causal EQ pre-gain (-9 dB, when enabled)
   -> optional cavity EQ (-12 dB pre-gain + HP + high shelves + PEQ)
   -> causal EQ: 5 SOS IIR (default), or minimum/linear-phase FIR
+  -> tonal_v4: fixed -4 dB + 6 SOS IIR (default: on)
   -> PCM24 clipping (legacy moving average: default off)
   -> factor=1: one-to-one; factor=2: anti-alias FIR + 2:1 decimation
   -> 16 kHz / mono / PCM24

@@ -45,6 +45,7 @@ void AudioProcessor::reset() {
   peqState_[0] = 0.0f;
   peqState_[1] = 0.0f;
   causalFilter_.reset();
+  tonalV4Filter_.reset();
   for (int32_t &sample : movingAverageHistory_) {
     sample = 0;
   }
@@ -64,7 +65,8 @@ float AudioProcessor::processRawSample(int32_t raw) {
   previousInput_ = scaled;
 
   const bool needsFloatHeadroom=AudioConfig::ENABLE_CAVITY_EQ ||
-      AudioConfig::CAUSAL_EQ_MODE!=0 || AudioConfig::ENABLE_TRANSIENT_SUPPRESSION;
+      AudioConfig::CAUSAL_EQ_MODE!=0 || AudioConfig::ENABLE_TRANSIENT_SUPPRESSION ||
+      AudioConfig::ENABLE_TONAL_V4;
   if (needsFloatHeadroom) {
     // 所有 EQ 完成后才转回 PCM24，避免中间级先削波或多次量化。
     previousOutput_=static_cast<int32_t>(filtered);
@@ -168,6 +170,8 @@ void AudioProcessor::convertToPcm24(const int32_t *input, size_t inputSamples,
         processed = static_cast<float>(movingAverageFilter(clipPcm24(processed)));
       }
       processed=causalFilter_.equalize(processed);
+      // raw 录音中已包含上面的原 EQ；追加同一 v4 链后再统一量化/限幅。
+      processed=tonalV4Filter_.process(processed);
       sample=clipPcm24(processed);
       if (AudioConfig::DECIMATION_FACTOR > 1) {
         sample = antiAliasFilter(sample);

@@ -1,0 +1,223 @@
+{
+  "method": "Host-only forward causal float32 SOS tonal correction v4",
+  "fixed_headroom_db": -4.0,
+  "low_band_peq": {
+    "half_gain_edges_hz": [
+      50,
+      100
+    ],
+    "center_hz": 70.71181409457346,
+    "q": 1.4140091083875024,
+    "gain_db": -12
+  },
+  "mid_band_peq": {
+    "half_gain_edges_hz": [
+      677.9608869653364,
+      1127.378379466917
+    ],
+    "center_hz": 875.3995542005093,
+    "q": 1.9047551783056138,
+    "gain_db": 18,
+    "shift_hz": 100
+  },
+  "high_shelf": {
+    "frequency_hz": 4000,
+    "gain_db": -6,
+    "S": 1
+  },
+  "sub50Hz_low_shelf": {
+    "frequency_hz": 50,
+    "gain_db": -4,
+    "S": 1
+  },
+  "sos_float32": [
+    [
+      0.9968013763427734,
+      -1.9689346551895142,
+      0.9724348187446594,
+      1.0,
+      -1.9688464403152466,
+      0.9693243503570557
+    ],
+    [
+      0.9856132864952087,
+      -1.9608184099197388,
+      0.9759612679481506,
+      1.0,
+      -1.9608184099197388,
+      0.9615745544433594
+    ],
+    [
+      1.0618294477462769,
+      -1.7151119709014893,
+      0.6772554516792297,
+      1.0,
+      -1.6933159828186035,
+      0.7608808279037476
+    ],
+    [
+      0.8276306390762329,
+      -1.548112154006958,
+      0.7320314049720764,
+      1.0,
+      -1.5376112461090088,
+      0.5701630115509033
+    ],
+    [
+      1.2113248109817505,
+      -1.8256721496582031,
+      0.7278034090995789,
+      1.0,
+      -1.8256721496582031,
+      0.9391282796859741
+    ],
+    [
+      0.7079457640647888,
+      0.1426974982023239,
+      0.12655538320541382,
+      1.0,
+      -0.20156556367874146,
+      0.1787642240524292
+    ]
+  ],
+  "stages": [
+    {
+      "name": "50Hz_low_shelf_minus4dB_S1",
+      "sos": [
+        [
+          0.9968013552661402,
+          -1.9689346720676104,
+          0.9724348410545637,
+          1.0,
+          -1.9688464923261122,
+          0.9693243760622025
+        ]
+      ]
+    },
+    {
+      "name": "50_100Hz_bell_minus12dB",
+      "sos": [
+        [
+          0.9856133029561184,
+          -1.9608183513872466,
+          0.9759612727703499,
+          1.0,
+          -1.9608183513872466,
+          0.9615745757264682
+        ]
+      ]
+    },
+    {
+      "name": "retained_LFminus18dB_IIR4",
+      "sos": [
+        [
+          1.0618294477462769,
+          -1.7151119709014893,
+          0.6772554516792297,
+          1.0,
+          -1.6933159828186035,
+          0.7608808279037476
+        ],
+        [
+          0.8276306390762329,
+          -1.548112154006958,
+          0.7320314049720764,
+          1.0,
+          -1.5376112461090088,
+          0.5701630115509033
+        ]
+      ]
+    },
+    {
+      "name": "875Hz_presence_bell_plus18dB",
+      "sos": [
+        [
+          1.2113248346769145,
+          -1.8256721820409578,
+          0.7278034265378028,
+          1.0,
+          -1.8256721820409578,
+          0.9391282612147174
+        ]
+      ]
+    },
+    {
+      "name": "4000Hz_highshelf_minus6dB_S1",
+      "sos": [
+        [
+          0.7079457843841378,
+          0.14269749320318792,
+          0.12655537645215212,
+          1.0,
+          -0.20156556667305336,
+          0.17876422071253129
+        ]
+      ]
+    }
+  ],
+  "sample_rate_hz": 16000,
+  "source_manifest_sha256": "01657d15ccd872d5d759666fa0acd97a76e27ba8cb5f70012b4b7286fab6b239",
+  "host_reference_directory": "real_1207/processed_tonal_v4_20261208",
+  "reference_files": [
+    {
+      "source_filename": "1.wav",
+      "output_filename": "1_tonal_v4.wav",
+      "source_sha256": "c7ab30b536ace90ed60a1be9f8f4b2bbd43094674e123502458bd41f2a7de9f3",
+      "output_sha256": "19a779672dc663504fd45406b4fb52957f4fe2ad6c910b6b74506acdeb70eb6c"
+    },
+    {
+      "source_filename": "2.wav",
+      "output_filename": "2_tonal_v4.wav",
+      "source_sha256": "e4730e0873a02df314bfb8c98c961ea7f8250b3b7724ab3cfbf8042c5a3deb0d",
+      "output_sha256": "e14bb857121a578de2b48edbb1c18a476e53f50f21a4fe200d7f39f641346472"
+    },
+    {
+      "source_filename": "3.wav",
+      "output_filename": "3_tonal_v4.wav",
+      "source_sha256": "5d3dfb0f4b5b40bbd7ff08c005f5a03f4b4316754da9176fda574a01dcad1971",
+      "output_sha256": "0c7c05ec8a8fc8f4d5b3b6813450c2bad9410d17e37ff35b4473aefe5e88e5af"
+    },
+    {
+      "source_filename": "4.wav",
+      "output_filename": "4_tonal_v4.wav",
+      "source_sha256": "922335563d10c8b1a2c16e056518c2def8c89298baed67844b44743247d6ee2f",
+      "output_sha256": "efb1c1576fe4c39171168c381cdabb1364eac1d2016b2d95ca94c3e573164ca0"
+    },
+    {
+      "source_filename": "5.wav",
+      "output_filename": "5_tonal_v4.wav",
+      "source_sha256": "f90f771512e028b9e128ea697f85ca992fba05227f0973a40e0447f182670fb4",
+      "output_sha256": "625930bbb59deac2ebf1cc715eb65ab2549a28686487adc495e4bf5456c38849"
+    },
+    {
+      "source_filename": "6.wav",
+      "output_filename": "6_tonal_v4.wav",
+      "source_sha256": "123f2b2028b4dd07ff9841aaee7c05936bfade051b1ee53b1ee981c42ea4dafe",
+      "output_sha256": "26f01a78ff070c89f4e686c6c50c7c0cec0add5ddba79e91b63c496136a198c2"
+    },
+    {
+      "source_filename": "7.wav",
+      "output_filename": "7_tonal_v4.wav",
+      "source_sha256": "cde0294f14a950386bb783f0a706f88dcd514a28f74cbe634aa2a7015d567ce2",
+      "output_sha256": "af9364f078ca00d5282d770bf223b8cfb15463821baab8a163fb52493dc1451a"
+    },
+    {
+      "source_filename": "8.wav",
+      "output_filename": "8_tonal_v4.wav",
+      "source_sha256": "b33e75d53b1755a0b644f996eda88562c33b8b866723fe67d41e021a70117edf",
+      "output_sha256": "e76f508dd384891d20094831969072ec366c2d6c4e86d150732087578f3e769c"
+    },
+    {
+      "source_filename": "9.wav",
+      "output_filename": "9_tonal_v4.wav",
+      "source_sha256": "a9c07f1814e3e8bc1f0083b50a8c8fd2c9b2dd6e82e4c3e6654b7286c1f35887",
+      "output_sha256": "4a2892db7991b3e02e91d69de1a0a308c3212d58bedf87466bd09fc91c8708cf"
+    },
+    {
+      "source_filename": "10.wav",
+      "output_filename": "10_tonal_v4.wav",
+      "source_sha256": "78dfdd7864eccc59e979675f8ac8925f8d988bc7105152e8a7ceb9d24353030f",
+      "output_sha256": "6f124038760e107bd2809fa31d4cd94c124841bc2e9a3db8c39350b65a12500e"
+    }
+  ]
+}

@@ -6,6 +6,7 @@
 
 #include "cfg.h"
 #include "causal_audio_filter.h"
+#include "tonal_v4_filter.h"
 
 // 音频 DSP 层：把 I2S 的 32 位原始采样转换为传输协议使用的 24 位 PCM。
 class AudioProcessor {
@@ -35,6 +36,8 @@ class AudioProcessor {
   // 额外 PEQ 二阶节状态，同样跨包保留、随新录音清零。
   float peqState_[2] = {};
   CausalAudioFilter causalFilter_;
+  // 最新 v4 追加滤波；跨包连续，只在新录音开始时清零。
+  TonalV4Filter tonalV4Filter_;
   // 滑动平均历史跨包连续保存，每次新录音清零，不分配动态内存。
   int32_t movingAverageHistory_[AudioConfig::MOVING_AVERAGE_WINDOW_SAMPLES] = {};
   size_t movingAveragePosition_ = 0;

@@ -1,0 +1,89 @@
+{
+  "sample_rate": 16000,
+  "target": "05_LFminus18dB_HFkeep.wav",
+  "fits": [
+    {
+      "audio_filename": "05_LFminus18dB_causal_IIR4.wav",
+      "order": 4,
+      "biquads": 2,
+      "max_pole_radius": 0.9133707450214622,
+      "max_response_error_db_20_7900": 0.22251207207046164,
+      "rms_response_error_db_log_frequency": 0.07834031654618373,
+      "max_abs_highband_gain_db_1000_7900": 0.1429738120278978,
+      "group_delay_ms_min_max_80_1000": [
+        -0.8300234508377002,
+        0.3216768981247071
+      ],
+      "packet_boundary_invariant": true,
+      "causal_prefix_check": true,
+      "extra_state_bytes_float32": 16,
+      "multiply_ops_per_second": 160000,
+      "sos_float32": [
+        [
+          1.0618294477462769,
+          -1.7151119709014893,
+          0.6772554516792297,
+          1.0,
+          -1.6933159828186035,
+          0.7608808279037476
+        ],
+        [
+          0.8276306390762329,
+          -1.548112154006958,
+          0.7320314049720764,
+          1.0,
+          -1.5376112461090088,
+          0.5701630115509033
+        ]
+      ],
+      "max_response_error_vs_actual_fir_db": 0.22219623110795794
+    },
+    {
+      "audio_filename": "05_LFminus18dB_causal_IIR6.wav",
+      "order": 6,
+      "biquads": 3,
+      "max_pole_radius": 0.9309660830788468,
+      "max_response_error_db_20_7900": 0.151657720202933,
+      "rms_response_error_db_log_frequency": 0.04466322786156984,
+      "max_abs_highband_gain_db_1000_7900": 0.09976436365696242,
+      "group_delay_ms_min_max_80_1000": [
+        -0.8807404224628499,
+        0.3341622276850842
+      ],
+      "packet_boundary_invariant": true,
+      "causal_prefix_check": true,
+      "extra_state_bytes_float32": 24,
+      "multiply_ops_per_second": 240000,
+      "sos_float32": [
+        [
+          0.9601715803146362,
+          -1.741033673286438,
+          0.8149641752243042,
+          1.0,
+          -1.7240633964538574,
+          0.792106032371521
+        ],
+        [
+          0.979367196559906,
+          -1.8461971282958984,
+          0.8805186152458191,
+          1.0,
+          -1.8393851518630981,
+          0.8666978478431702
+        ],
+        [
+          0.9348515272140503,
+          -1.6272135972976685,
+          0.7052136659622192,
+          1.0,
+          -1.6208181381225586,
+          0.6464605927467346
+        ]
+      ],
+      "max_response_error_vs_actual_fir_db": 0.15275409108639026
+    }
+  ],
+  "shared_listening_gain_db": 22.69325883310621,
+  "firmware_changed": false,
+  "protected_files_unchanged": true
+}

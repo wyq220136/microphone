@@ -58,7 +58,11 @@ def main():
     checks=[];executables={}
     for mode in range(5):
         target=work/f'mode{mode}';target.mkdir(exist_ok=True)
-        for name in ['cfg.h','audio_processor.h','audio_processor.cpp','causal_audio_filter.h','causal_audio_filter.cpp','causal_fir_coefficients.h']:shutil.copy2(ROOT/name,target/name)
+        for name in ['cfg.h','audio_processor.h','audio_processor.cpp','causal_audio_filter.h','causal_audio_filter.cpp','causal_fir_coefficients.h','tonal_v4_filter.h','tonal_v4_coefficients.h']:shutil.copy2(ROOT/name,target/name)
+        # This suite checks the pre-v4 EQ and its legacy bypass contract.
+        # The default enabled v4 stage and full integration have a separate suite.
+        cfg=(target/'cfg.h').read_text(encoding='utf8').replace('#define SINGLEMIC_ENABLE_TONAL_V4 1','#define SINGLEMIC_ENABLE_TONAL_V4 0')
+        (target/'cfg.h').write_text(cfg,encoding='utf8')
         if mode==0:
             cfg=(target/'cfg.h').read_text(encoding='utf8').replace('constexpr bool ENABLE_MOVING_AVERAGE = false;','constexpr bool ENABLE_MOVING_AVERAGE = true;')
             (target/'cfg.h').write_text(cfg,encoding='utf8')

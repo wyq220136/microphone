@@ -1,0 +1,339 @@
+{
+  "old_peq": {
+    "center_hz": 180.0,
+    "q": 2.0,
+    "gain_db": -6.0
+  },
+  "replacement_variants": {
+    "180Hz_Q1_minus6dB": {
+      "center_hz": 180.0,
+      "q": 1.0,
+      "gain_db": -6.0
+    },
+    "180Hz_Q1_minus9dB": {
+      "center_hz": 180.0,
+      "q": 1.0,
+      "gain_db": -9.0
+    },
+    "200Hz_Q1_minus6dB": {
+      "center_hz": 200.0,
+      "q": 1.0,
+      "gain_db": -6.0
+    },
+    "200Hz_Q1_minus9dB": {
+      "center_hz": 200.0,
+      "q": 1.0,
+      "gain_db": -9.0
+    }
+  },
+  "method": "Causal SOS cascade H_new/H_old on already-filtered source recordings.",
+  "source_and_firmware_hashes_before": {
+    "D:\\HomeGuard\\microphone\\py_rec\\spp_capture_005.wav": "83c33cbbd064bc29e8da496bd4889f4f5eed30d6558f1aca6f45bb1383947525",
+    "D:\\HomeGuard\\microphone\\py_rec\\spp_capture_006.wav": "970c6f7eefb54452612ae4524bb3a0fd5b4911929ed55b910dd7b107cdbd31f2",
+    "D:\\HomeGuard\\microphone\\singlemic\\.gitignore": "6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b",
+    "D:\\HomeGuard\\microphone\\singlemic\\active_transport.h": "e2601b23d82f931f4392ba7fc771a65782080c80581fbfb9ebd0b84236bff19f",
+    "D:\\HomeGuard\\microphone\\singlemic\\app_controller.cpp": "d06138d7d47a1eb084f461be31b138b70e3d53724690895f05ee76820de037d3",
+    "D:\\HomeGuard\\microphone\\singlemic\\app_controller.h": "879c9677f05155654fc40762340466a5c36fdb3381addef2efc791385cffc0ec",
+    "D:\\HomeGuard\\microphone\\singlemic\\audio_processor.cpp": "29e303c0b4051a0bb0801376da070d11c3cc854503332044cf7e8b4896da0ac4",
+    "D:\\HomeGuard\\microphone\\singlemic\\audio_processor.h": "3647b94068faa87d601c5947a131bd230cf03d7a28cf067b124b73a4ca78d454",
+    "D:\\HomeGuard\\microphone\\singlemic\\ble_transport.cpp": "672769f08930e51ce6a45850705cce283f12a7665a53550795f118fa9aa71e1c",
+    "D:\\HomeGuard\\microphone\\singlemic\\ble_transport.h": "fc6b1509a4f671d93a5c7e2a9645a72a645876aba319446a38ec533849e25c77",
+    "D:\\HomeGuard\\microphone\\singlemic\\build-release.ps1": "b3f724b5ad9306b489dd2791e95f79509405d139b1b88d0bbdc2635d8d8c55c9",
+    "D:\\HomeGuard\\microphone\\singlemic\\build_opt.h": "e026fc12b0fbd0c35ecf193df8796d9d777975473855f8b5dfecd83958c0a15b",
+    "D:\\HomeGuard\\microphone\\singlemic\\button.cpp": "4ecb992c78b03a1cbd6fdfc6f8e39026c561b75fc9e38d9a3ddea9377f4202e0",
+    "D:\\HomeGuard\\microphone\\singlemic\\button.h": "34c4158dc57aec772bdb81336d0b4f03c80ce41d290f4de6c15b4b38622fe279",
+    "D:\\HomeGuard\\microphone\\singlemic\\causal_audio_filter.cpp": "e09585071bdc40f41d0fb55c79a36f1b7ff3dad0b1a916a6256d861dbd216c39",
+    "D:\\HomeGuard\\microphone\\singlemic\\causal_audio_filter.h": "df286065227613488b18f63c594e730cc4752306e13e8f0a5e789891b47c7d77",
+    "D:\\HomeGuard\\microphone\\singlemic\\causal_fir_coefficients.h": "f312b0c7108baf9b3406e8f1f57c7e0260cb14d2b93f5d610600f70b12e77452",
+    "D:\\HomeGuard\\microphone\\singlemic\\cfg.h": "398d8866e89be8850e35fff8fef690a10be00295b310dc82581a9692aca7d271",
+    "D:\\HomeGuard\\microphone\\singlemic\\fixed_pcm_source.h": "bc614a6097c73a5e2dc8542f7157e4c95222f07d773332416165a42a38fda63c",
+    "D:\\HomeGuard\\microphone\\singlemic\\I2SSampler.cpp": "6aca1fd05fb87d6c8a67713e1b3826ae2078fe14ff28d550657e7ed9c726b3bf",
+    "D:\\HomeGuard\\microphone\\singlemic\\I2SSampler.h": "56ca67f3653ad95e2fa0eb33d03307a52afe46e981d0eb1f3ad1467bd25fc324",
+    "D:\\HomeGuard\\microphone\\singlemic\\packet_protocol.cpp": "9ca20377b0298af3969687d9694e112a79124984844a324953d95bf2e293da79",
+    "D:\\HomeGuard\\microphone\\singlemic\\packet_protocol.h": "d309783874bd62ce3599c05ce4864004ec81ac40cc3d410eb15b19f0c7711961",
+    "D:\\HomeGuard\\microphone\\singlemic\\README.md": "ebc1e9309c3d5e629e31482ecce6bb4c5709dfd9e6df4163a5a4ed30f1f305b0",
+    "D:\\HomeGuard\\microphone\\singlemic\\reset_progress.cpp": "5a8048ba589971f01b99fd0443c32534264bbcf706053ab5ffe20c9e65b5d6c9",
+    "D:\\HomeGuard\\microphone\\singlemic\\reset_progress.h": "7e575de13361b6dd05debf2f9bf9609257a9b4a725326d33afa6d9da1b030de7",
+    "D:\\HomeGuard\\microphone\\singlemic\\sdkconfig": "4ba10b84bfa6264656d0c8018a6dc5c501463176fb3496dc88c658c8e2ff3a2c",
+    "D:\\HomeGuard\\microphone\\singlemic\\singlemic.ino": "c3acd27120d837b16ac2d20463a3be18a87c819d5b406f5dc13f96ff9576389c",
+    "D:\\HomeGuard\\microphone\\singlemic\\spp_transport.cpp": "ca8af491d887352e718522fbdaec7c5e5c20cabfb862dcd7d4a10a4c935e75d9",
+    "D:\\HomeGuard\\microphone\\singlemic\\spp_transport.h": "79050d8c92567996597b32a197253cd0dad5590055de0c1361de18f61a1a26c2",
+    "D:\\HomeGuard\\microphone\\singlemic\\task_cooperation.h": "e131f7a4d6f1b4d4addc8d200ef70111aa996b5df60eb1bf8ea46e1913835b71",
+    "D:\\HomeGuard\\microphone\\singlemic\\transport_atomic.h": "85176f69f3d409d06f0676f2956b4b4e8d5a44c2abca9ea52485b7f50c3da74b",
+    "D:\\HomeGuard\\microphone\\singlemic\\transport_channel.h": "126e6d16372e0a320d126facc044ae0f545a2338f4ef222c3cde57f538da5938",
+    "D:\\HomeGuard\\microphone\\singlemic\\transport_diagnostics.h": "9117895cde353acac9310cd430c4994b0e1d3ad0c33cadbcf258d4c40c3ff074"
+  },
+  "sources": [
+    {
+      "source": "D:\\HomeGuard\\microphone\\py_rec\\spp_capture_005.wav",
+      "sha256": "83c33cbbd064bc29e8da496bd4889f4f5eed30d6558f1aca6f45bb1383947525",
+      "sample_rate": 16000,
+      "samples": 529644,
+      "duration_s": 33.10275,
+      "shared_playback_gain_db": 22.69325883310621,
+      "versions": [
+        {
+          "name": "baseline",
+          "peak_original_level_dbfs": -23.69325883310621,
+          "peak_listening_dbfs": -1.0000000000000029
+        },
+        {
+          "name": "180Hz_Q1_minus6dB",
+          "peak_original_level_dbfs": -24.11976450557095,
+          "peak_listening_dbfs": -1.4265056724647416
+        },
+        {
+          "name": "180Hz_Q1_minus9dB",
+          "peak_original_level_dbfs": -25.3427561288532,
+          "peak_listening_dbfs": -2.64949729574699
+        },
+        {
+          "name": "200Hz_Q1_minus6dB",
+          "peak_original_level_dbfs": -24.094690853126895,
+          "peak_listening_dbfs": -1.4014320200206858
+        },
+        {
+          "name": "200Hz_Q1_minus9dB",
+          "peak_original_level_dbfs": -25.36441207881417,
+          "peak_listening_dbfs": -2.67115324570796
+        }
+      ]
+    },
+    {
+      "source": "D:\\HomeGuard\\microphone\\py_rec\\spp_capture_006.wav",
+      "sha256": "970c6f7eefb54452612ae4524bb3a0fd5b4911929ed55b910dd7b107cdbd31f2",
+      "sample_rate": 16000,
+      "samples": 419292,
+      "duration_s": 26.20575,
+      "shared_playback_gain_db": 25.00349888569708,
+      "versions": [
+        {
+          "name": "baseline",
+          "peak_original_level_dbfs": -26.00349888569708,
+          "peak_listening_dbfs": -1.0000000000000007
+        },
+        {
+          "name": "180Hz_Q1_minus6dB",
+          "peak_original_level_dbfs": -26.155703747871545,
+          "peak_listening_dbfs": -1.152204862174465
+        },
+        {
+          "name": "180Hz_Q1_minus9dB",
+          "peak_original_level_dbfs": -26.316449597286926,
+          "peak_listening_dbfs": -1.3129507115898453
+        },
+        {
+          "name": "200Hz_Q1_minus6dB",
+          "peak_original_level_dbfs": -26.199175117807947,
+          "peak_listening_dbfs": -1.1956762321108654
+        },
+        {
+          "name": "200Hz_Q1_minus9dB",
+          "peak_original_level_dbfs": -26.384866168634677,
+          "peak_listening_dbfs": -1.3813672829375967
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "180Hz_Q1_minus6dB": {
+      "max_complex_response_error": 6.861971538461654e-14,
+      "synthetic_relative_rms_error": 1.2164297206588156e-14,
+      "delta_sos": [
+        [
+          1.0122872077511214,
+          -1.9703758567166403,
+          0.9630213966915055,
+          1.0,
+          -1.9703758567166403,
+          0.9753086044426271
+        ],
+        [
+          0.9763005701331349,
+          -1.9002195361821597,
+          0.9286760805680778,
+          1.0,
+          -1.9002195361821597,
+          0.9049766507012128
+        ]
+      ]
+    },
+    "180Hz_Q1_minus9dB": {
+      "max_complex_response_error": 5.827158665090543e-14,
+      "synthetic_relative_rms_error": 1.0184884016968655e-14,
+      "delta_sos": [
+        [
+          1.0122872077511214,
+          -1.9703758567166403,
+          0.9630213966915055,
+          1.0,
+          -1.9703758567166403,
+          0.9753086044426271
+        ],
+        [
+          0.9638911686553148,
+          -1.8833521281121237,
+          0.9241758471750628,
+          1.0,
+          -1.8833521281121237,
+          0.8880670158303777
+        ]
+      ]
+    },
+    "200Hz_Q1_minus6dB": {
+      "max_complex_response_error": 6.844808715242396e-14,
+      "synthetic_relative_rms_error": 1.1304998898284523e-14,
+      "delta_sos": [
+        [
+          1.0122872077511214,
+          -1.9703758567166403,
+          0.9630213966915055,
+          1.0,
+          -1.9703758567166403,
+          0.9753086044426271
+        ],
+        [
+          0.9738104318370912,
+          -1.8891507611001561,
+          0.9211819583803673,
+          1.0,
+          -1.8891507611001561,
+          0.8949923902174587
+        ]
+      ]
+    },
+    "200Hz_Q1_minus9dB": {
+      "max_complex_response_error": 6.066838073031308e-14,
+      "synthetic_relative_rms_error": 1.0230542341420648e-14,
+      "delta_sos": [
+        [
+          1.0122872077511214,
+          -1.9703758567166403,
+          0.9630213966915055,
+          1.0,
+          -1.9703758567166403,
+          0.9753086044426271
+        ],
+        [
+          0.9601343357121382,
+          -1.8706369101471936,
+          0.91628695505053,
+          1.0,
+          -1.8706369101471936,
+          0.8764212907626683
+        ]
+      ]
+    }
+  },
+  "protected_files_unchanged": true,
+  "response_changes": [
+    {
+      "variant": "180Hz_Q1_minus6dB",
+      "frequencies_hz": [
+        80.0,
+        100.0,
+        150.0,
+        180.0,
+        200.0,
+        250.0,
+        300.0,
+        500.0,
+        1000.0,
+        4000.0
+      ],
+      "change_from_source_db": [
+        -0.9974927644489671,
+        -1.5021807799595077,
+        -1.3816929979310917,
+        -1.1475496851984192e-13,
+        -0.6769040173929306,
+        -1.9274191224816162,
+        -1.68712763708218,
+        -0.6508594033026339,
+        -0.15574971008727534,
+        -0.0060872701878644546
+      ]
+    },
+    {
+      "variant": "180Hz_Q1_minus9dB",
+      "frequencies_hz": [
+        80.0,
+        100.0,
+        150.0,
+        180.0,
+        200.0,
+        250.0,
+        300.0,
+        500.0,
+        1000.0,
+        4000.0
+      ],
+      "change_from_source_db": [
+        -1.8012993172568055,
+        -2.7303025597045165,
+        -3.9370570360598336,
+        -3.0000000000000684,
+        -3.504910928636461,
+        -3.91511435082128,
+        -3.1045322052623927,
+        -1.1828087838449275,
+        -0.2882772553744313,
+        -0.011350316911647874
+      ]
+    },
+    {
+      "variant": "200Hz_Q1_minus6dB",
+      "frequencies_hz": [
+        80.0,
+        100.0,
+        150.0,
+        180.0,
+        200.0,
+        250.0,
+        300.0,
+        500.0,
+        1000.0,
+        4000.0
+      ],
+      "change_from_source_db": [
+        -0.6982951740120522,
+        -1.0082826761135857,
+        -0.5631670588502039,
+        0.27452198027308483,
+        -0.9514259976661865,
+        -2.7664200643394703,
+        -2.39407986611707,
+        -0.8850230594741482,
+        -0.2063955520000392,
+        -0.00799602018562019
+      ]
+    },
+    {
+      "variant": "200Hz_Q1_minus9dB",
+      "frequencies_hz": [
+        80.0,
+        100.0,
+        150.0,
+        180.0,
+        200.0,
+        250.0,
+        300.0,
+        500.0,
+        1000.0,
+        4000.0
+      ],
+      "change_from_source_db": [
+        -1.3541944969108746,
+        -2.0146299302855546,
+        -2.7034071608828447,
+        -2.553484930970175,
+        -3.9514259976661466,
+        -5.15960070550098,
+        -4.118695637057998,
+        -1.5380401489979851,
+        -0.36987558333037107,
+        -0.014494670389164289
+      ]
+    }
+  ]
+}
