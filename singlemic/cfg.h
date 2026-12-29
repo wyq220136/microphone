@@ -46,7 +46,7 @@
 
 namespace I2SConfig {
 // 板载另一组麦克风：SCK/BCLK=GPIO5，WS=GPIO18，DATA=GPIO19。
-constexpr int BCLK_PIN = 5;
+constexpr int BCLK_PIN = 17;
 constexpr int WS_PIN = 18;
 constexpr int DATA_PIN = 19;
 constexpr i2s_port_t PORT = I2S_NUM_1;
@@ -58,7 +58,7 @@ constexpr uint32_t READ_TIMEOUT_MS = 25;
 }
 
 namespace IOConfig {
-constexpr int USER_KEY_1 = 12;
+constexpr int USER_KEY_1 = 14;
 constexpr int USER_KEY_2 = 13;
 constexpr uint32_t KEY_DEBOUNCE_MS = 35;
 // Key1: hold once for 3 seconds to open a 2-minute discovery window.

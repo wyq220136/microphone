@@ -6,7 +6,7 @@ SPP service. The COM port is a wireless Bluetooth connection; no USB cable is
 required.
 
 Example:
-  python spp_audio_receiver.py --output spp_capture.wav
+  python spp_audio_receiver.py --output spp_capture.wav --gain 2.0
 """
 
 from __future__ import annotations
@@ -48,8 +48,9 @@ MAX_PAYLOAD_BYTES = MAX_FRAMES_PER_PACKET * 3
 HEADER = struct.Struct("<2sBBHHIH")
 CRC = struct.Struct("<H")
 CRC_BYTES = CRC.size
-DEFAULT_BLUETOOTH_ADDRESS = "88:F1:55:B6:9D:DE"
-# DEFAULT_BLUETOOTH_ADDRESS = "8C:8C:29:1A:03:62"
+# DEFAULT_BLUETOOTH_ADDRESS = "88:F1:55:B6:9D:DE"
+DEFAULT_BLUETOOTH_ADDRESS = "8C:8C:29:1A:4E:9A"
+DEFAULT_GAIN = 2.0  # Linear amplitude multiplier; 2.0 is approximately +6 dB.
 
 
 def crc16_ccitt(data: bytes | bytearray | memoryview) -> int:
@@ -269,14 +270,16 @@ def decode_block_delta_pcm24(payload: bytes, frames: int) -> bytes:
     return bytes(decoded)
 
 
-def pcm24_to_pcm32(pcm24: bytes) -> bytes:
-    """Left-align signed PCM24 in PCM32, preserving normalized amplitude."""
+def pcm24_to_pcm32(pcm24: bytes, gain: float = 1.0) -> bytes:
+    """Apply linear gain with PCM24 saturation, then left-align in PCM32."""
     if len(pcm24) % 3:
         raise ValueError("PCM24 byte count is not sample aligned")
     pcm32 = bytearray((len(pcm24) // 3) * 4)
     for index in range(0, len(pcm24), 3):
         wire = int.from_bytes(pcm24[index:index + 3], "little")
         sample = wire - (1 << 24) if wire & (1 << 23) else wire
+        if gain != 1.0:
+            sample = round(max(-(1 << 23), min((1 << 23) - 1, sample * gain)))
         # Keep all 24 valid bits in the high bits of the 32-bit WAV sample.
         # Sign extension alone would lower playback amplitude by 256 (~48 dB).
         struct.pack_into("<i", pcm32, (index // 3) * 4, sample << 8)
@@ -342,8 +345,9 @@ class PacketStreamParser:
 
 
 class Capture:
-    def __init__(self, output: Path) -> None:
+    def __init__(self, output: Path, gain: float = DEFAULT_GAIN) -> None:
         self.output = output
+        self.gain = gain
         self.recording_index = 0
         self.segments_saved = 0
         self.segment_active = False
@@ -409,7 +413,7 @@ class Capture:
                 if payload_bytes != frames * channels * 3:
                     raise ValueError("unexpected raw PCM24 payload length")
                 pcm24 = payload
-            pcm32 = pcm24_to_pcm32(pcm24)
+            pcm32 = pcm24_to_pcm32(pcm24, self.gain)
         except ValueError as exc:
             print(f"Ignoring malformed audio packet: {exc}", file=sys.stderr)
             return
@@ -422,7 +426,7 @@ class Capture:
         if self.frames_per_packet is None:
             self.frames_per_packet = frames
             print(f"Audio stream: {sample_rate} Hz, {channels} channel, "
-                  f"32-bit WAV, {frames} frames/packet")
+                  f"32-bit WAV, {frames} frames/packet, gain={self.gain:g}x")
         elif frames != self.frames_per_packet:
             print("Ignoring packet with changed frame count", file=sys.stderr)
             return
@@ -755,6 +759,13 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "-o", "--output", type=Path, default=Path("spp_capture.wav")
     )
+    parser.add_argument(
+        "--gain",
+        type=float,
+        default=DEFAULT_GAIN,
+        help=f"linear audio gain applied to saved WAV; 1.0 = unchanged, "
+             f"2.0 = +6 dB (default: {DEFAULT_GAIN:g}); peaks are clipped",
+    )
     parser.add_argument("--reconnect-delay", type=float, default=1.0)
     parser.add_argument(
         "--stats-interval",
@@ -763,6 +774,8 @@ def parse_args() -> argparse.Namespace:
         help="seconds between Bluetooth receive-rate reports (default: 1.0)",
     )
     args = parser.parse_args()
+    if not math.isfinite(args.gain) or args.gain < 0:
+        parser.error("--gain must be finite and nonnegative")
     if not math.isfinite(args.stats_interval) or args.stats_interval <= 0:
         parser.error("--stats-interval must be finite and greater than zero")
     if not math.isfinite(args.reconnect_delay) or args.reconnect_delay <= 0:
@@ -772,7 +785,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    capture = Capture(args.output)
+    capture = Capture(args.output, args.gain)
     try:
         receive(args, capture)
     except KeyboardInterrupt:
